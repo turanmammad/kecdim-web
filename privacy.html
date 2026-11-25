@@ -33,7 +33,7 @@
     <strong>Keçdim</strong>
   </header>
   <h1>Məxfilik Siyasəti</h1>
-  <div class="date">Qüvvəyə minmə tarixi: 25 iyul 2026 · Son yenilənmə: 3 noyabr 2026</div>
+  <div class="date">Qüvvəyə minmə tarixi: 25 iyul 2026 · Son yenilənmə: 25 noyabr 2026</div>
 
   <p>Keçdim (“tətbiq”) imtahan hazırlığı üçün təhsil tətbiqidir. Bu siyasət hansı məlumatı topladığımızı,
      niyə topladığımızı və onu necə qoruduğumuzu izah edir. Məxfiliyinə hörmət edirik və məlumatını
@@ -43,8 +43,10 @@
   <div class="card">
   <ul>
     <li><b>Hesab məlumatı:</b> tətbiq açılanda avtomatik anonim identifikator yaradılır. Könüllü qeydiyyatdan
-        keçsən, <b>e-poçt ünvanın</b> saxlanılır (giriş e-poçta göndərilən birdəfəlik kodla olur, parol yoxdur).
-        Profildə istəsən <b>adını</b> yaza bilərsən.</li>
+        keçsən, <b>e-poçt ünvanın</b> saxlanılır. Giriş e-poçta göndərilən birdəfəlik kodla, <b>parolla</b>
+        və ya <b>Apple / Google hesabı</b> ilə olur. Apple və ya Google ilə girişdə həmin xidmətin bizə verdiyi
+        <b>ad</b> və <b>e-poçt</b> saxlanılır (Apple gizlədilmiş e-poçt da verə bilər). Profildə istəsən
+        <b>adını</b> yaza bilərsən.</li>
     <li><b>Təhsil fəaliyyəti:</b> sınaq nəticələrin, verdiyin cavablar, səhvlərin, ardıcıllıq (streak),
         seçdiyin imtahan və qeyd etdiyin imtahan tarixi.</li>
     <li><b>Bildiriş:</b> push bildirişləri göndərmək üçün cihazının bildiriş tokeni.</li>
@@ -52,6 +54,14 @@
         App Store və ya Google Play ilə, saytda bank kartı ilə (Kapital Bank) aparılır — kart məlumatın bizə
         gəlmir, onu yalnız ödəniş təchizatçısı emal edir.</li>
     <li><b>Sual bildirişləri:</b> sualda səhv bildirəndə yazdığın qısa qeyd.</li>
+    <li><b>İstifadə statistikası:</b> tətbiqdə gördüyün addımlar (məsələn, sınağa başlama və bitirmə,
+        Keçdim+ ekranının açılması, alış addımları) hesab identifikatoru ilə qeyd olunur. Qeyd yazılanda
+        sorğunun gəldiyi <b>ölkə</b> və şəbəkənin Google və ya Apple-a aid olub-olmadığı müəyyən edilir —
+        bu, mağazaların avtomatik test cihazlarını real istifadəçilərdən ayırmaq üçündür.
+        <b>IP ünvanının özü saxlanılmır.</b></li>
+    <li><b>Daxili reklam:</b> tətbiqdə yalnız Pro Tech-in öz məhsullarının tanıtımı göstərilir; göstərilmə və
+        kliklər hesab identifikatoru ilə sayılır. Kənar reklam şəbəkəsi və reklam identifikatoru (IDFA / AAID)
+        istifadə olunmur.</li>
     <li><b>Xəta hesabatları:</b> tətbiq çökəndə və ya xəta verəndə texniki məlumat (xəta mətni, cihaz modeli,
         əməliyyat sistemi versiyası). Ad, e-poçt və IP ünvanı bu hesabata qoşulmur.</li>
   </ul>
@@ -61,7 +71,7 @@
   <p>Məlumat yalnız: (1) təhsil xidmətini təqdim etmək, (2) irəliləyişini saxlamaq və cihazlar arasında
      sinxronlaşdırmaq, (3) istəsən xatırlatma bildirişləri göndərmək, (4) Keçdim+ abunəni aktivləşdirmək,
      (5) xətaları tapıb düzəltmək üçün istifadə olunur.
-     Məlumatını <b>satmırıq</b> və reklam məqsədilə istifadə etmirik.</p>
+     Məlumatını <b>satmırıq</b> və kənar reklam şəbəkələrinə vermirik.</p>
 
   <h2>Üçüncü tərəf xidmətləri</h2>
   <p>Xidməti işlətmək üçün etibarlı təchizatçılardan istifadə edirik:</p>
@@ -71,8 +81,24 @@
     <li><b>Apple App Store və Google Play</b> — tətbiqdaxili abunə ödənişi.</li>
     <li><b>Kapital Bank</b> — saytda kartla ödəniş.</li>
     <li><b>Sentry</b> — xəta hesabatları.</li>
+    <li><b>Apple və Google</b> — hesabla giriş (Sign in with Apple, Google ilə giriş).</li>
+    <li><b>PostHog</b> (Avropa İttifaqı serveri) — anonim məhsul statistikası; aktiv olduqda tətbiqdə
+        Parametrlər → «Anonim statistika paylaş» ilə söndürülə bilər.</li>
+    <li><b>Telegram</b> — yeni qeydiyyat və sual bildirişləri barədə xəbər yalnız komandamızın daxili kanalına gedir.</li>
+    <li><b>Google Analytics</b> — yalnız bu saytda (kecdim.pro-tech.az) ziyarət statistikası.</li>
   </ul>
-  <p>Tətbiqdə reklam şəbəkələri və ya üçüncü tərəf izləmə (tracking) vasitələri <b>yoxdur</b>.</p>
+  <p>Tətbiqdə kənar reklam şəbəkələri yoxdur və səni başqa şirkətlərin tətbiq və saytlarında
+     izləmirik (tracking).</p>
+
+  <h2>Məlumat harada saxlanılır</h2>
+  <p>Baza və autentifikasiya Supabase-in Avropa İttifaqındakı serverlərindədir (Almaniya, Frankfurt).
+     Xəta hesabatları Sentry-nin Almaniyadakı serverlərində saxlanılır. Push bildirişləri Google Firebase
+     vasitəsilə çatdırılır.</p>
+
+  <h2>Sənin hüquqların</h2>
+  <p>Məlumatınla tanış olmaq, səhvini düzəltmək, emalına razılığı geri götürmək və ya silinməsini istəmək üçün
+     hesabına bağlı e-poçtdan <a href="mailto:info@pro-tech.az">info@pro-tech.az</a> ünvanına yaz —
+     ən geci 30 gün ərzində cavab veririk.</p>
 
   <h2 id="hesab-silme">Məlumatın saxlanması və hesabın silinməsi</h2>
   <p>Məlumatın hesabın aktiv olduğu müddətdə saxlanılır. İstədiyin vaxt tətbiqin içindən
@@ -89,7 +115,8 @@
 
   <h2>Uşaqlar</h2>
   <p>Tətbiq imtahana hazırlaşan istifadəçilər üçün nəzərdə tutulub. 13 yaşdan kiçik uşaqlardan
-     bilərəkdən şəxsi məlumat toplamırıq.</p>
+     bilərəkdən şəxsi məlumat toplamırıq. 18 yaşadək istifadəçilər tətbiqdən valideynin və ya qanuni
+     nümayəndənin xəbəri ilə istifadə etməlidir.</p>
 
   <h2>Dəyişikliklər</h2>
   <p>Bu siyasəti zaman-zaman yeniləyə bilərik. Yenilənmə bu səhifədə dərc olunacaq.</p>
