@@ -834,6 +834,44 @@ MOBILE_CSS = """
 """
 
 
+AUDIT_TEXT_FIXES = {
+    # 3.27 iki çarpaz xətt = dayanma (və durma) qadağandır; 3.28 tək çəp xətt = durma qadağandır
+    "Bir çarpaz xətt dayanmağı, iki çarpaz xətt durmağı qadağan edir":
+        "Bir çəp xətt (3.28) durmağı, iki çarpaz xətt (3.27) həm dayanmağı, həm durmağı qadağan edir",
+    "bir çarpaz xətt dayanmanı, iki çarpaz xətt durmağı qadağan edir":
+        "bir çəp xətt (3.28) durmağı, iki çarpaz xətt (3.27) həm dayanmağı, həm durmağı qadağan edir",
+    "ƏN POPULYAR": "TÖVSİYƏ OLUNAN",
+}
+
+
+def fix_audit():
+    """Audit 25.11.2026 düzəlişləri (idempotent, hər build-dən sonra işləyir).
+
+    1) Ağ mətnli yaşıl düymələr: #16A34A üzərində ağ mətn 3.30:1 kontrast verir
+       (WCAG AA 4.5:1 tələb edir) → #15803D (5.02:1). #16A34A brend rəngi kimi
+       ikon, progress və ağ mətnsiz səthlərdə qalır.
+    2) Dayanma/durma izahı və «ƏN POPULYAR» mətni.
+    """
+    n = 0
+    style_re = re.compile(r'style="([^"]*)"')
+
+    def _style(m):
+        s = m.group(1)
+        if "background:#16A34A" in s and re.search(r"color:\s*#(?:FFF|FFFFFF|fff|ffffff)\b", s):
+            s = s.replace("background:#16A34A", "background:#15803D")
+        return f'style="{s}"'
+
+    for f in sorted(OUT.glob("*.html")):
+        t = f.read_text(encoding="utf-8")
+        out = style_re.sub(_style, t)
+        for a, b in AUDIT_TEXT_FIXES.items():
+            out = out.replace(a, b)
+        if out != t:
+            f.write_text(out, encoding="utf-8")
+            n += 1
+    return n
+
+
 def inject_mobile_css():
     n = 0
     block = f'<style id="kd-mobile">{MOBILE_CSS}</style>'
@@ -1042,6 +1080,7 @@ def post() -> None:
     px = fix_pricing()
     ck = inject_click_tracking()
     st = inject_store_links()
+    fa = fix_audit()      # audit: kontrast + dayanma/durma + ƏN POPULYAR
     mb = inject_mobile_css()
     nurl = write_sitemap()
     nl = write_llms_txt()
