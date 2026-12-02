@@ -121,7 +121,7 @@ PAGES = {
         "index.html",
         "Keçdim — Azərbaycanın imtahan hazırlığı platforması",
         "Sürücülük, buraxılış, Dövlət Qulluğu, MİQ, sertifikasiya və magistratura "
-        "imtahanlarına real formatda hazırlaş: 2 300+ izahlı sual, sınaq imtahanları, fərdi plan.",
+        "imtahanlarına real formatda hazırlaş: 5 000+ sual, sınaq imtahanları, fərdi plan.",
         "website"),
     "Keçdim Bloq.dc.html": (
         "bloq.html",
@@ -755,11 +755,11 @@ PLUS_HOWTO_HTML = (
 #     (esse/açıq sual YOXDUR, «AI qiymətləndirmə» funksiyası da yoxdur)
 #   exam_rules(miq): 60 sual, 9000 s, bölmələr miq_specialty(40×2, min 34) +
 #     miq_pedagogy(20×1, min 6), pass_score 40 — «məntiq» bölməsi YOXDUR
-#   aktiv imtahanlarda aktiv sual: 2379 → aşağı yuvarlaq «2 300+»
+#   aktiv imtahanlarda aktiv sual: 5097 (canlı DB, 02.12.2026; hamısı 5152) → aşağı yuvarlaq «5 000+»
 #     (sorğu: questions⋈topics⋈subjects⋈exams, status='active', t.is_active, e.is_active)
 #   offline hamı üçündür — Plus üstünlüyü DEYİL (yalnız «Reklamsız» Plus-dadır).
 # Sual sayı dəyişəndə QUESTIONS_LABEL-i yenilə (aşağı yuvarlaq, uydurma yox).
-QUESTIONS_LABEL = "2 300+"
+QUESTIONS_LABEL = "5 000+"
 
 FACT_PAIRS = [
     ("20 sual · 20 dəqiqə · keçid 17. Yol nişanları, üstünlük, manevr, cərimələr.",
@@ -770,7 +770,7 @@ FACT_PAIRS = [
      "60 sual · 150 dəqiqə. İxtisas + tədris metodikası, ixtisasına görə sual bazası; keçid 40 bal."),
     ('<div style="font:800 26px Manrope,sans-serif;color:#FFFFFF">2000+</div>',
      f'<div style="font:800 26px Manrope,sans-serif;color:#FFFFFF">{QUESTIONS_LABEL}</div>'),
-    ("hazırlaş: 2200+ izahlı sual", f"hazırlaş: {QUESTIONS_LABEL} izahlı sual"),
+    ("hazırlaş: 2200+ izahlı sual", f"hazırlaş: {QUESTIONS_LABEL} sual"),
     # Telefon maketi: «Günün sınağı» DYP formatındadır (10 sual)
     (">20 sual · real format<", ">10 sual · real format<"),
     (">12/20 →<", ">6/10 →<"),

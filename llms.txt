@@ -14,7 +14,7 @@
 - Magistratura — 95 sual, 3 saat 30 dəqiqə; məntiq, informatika, xarici dil (qapalı test sualları)
 - Buraxılış (11-ci sinif) — 56 sual, 3 saat; Azərbaycan dili, xarici dil, riyaziyyat
 
-Sual bazası: 2 300+ izahlı sual. Formatlar Keçdim-də modelləşdirilir; rəsmi qaydalar dəyişə bilər.
+Sual bazası: 5 000+ sual. Formatlar Keçdim-də modelləşdirilir; rəsmi qaydalar dəyişə bilər.
 
 ## Qiymət
 
