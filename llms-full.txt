@@ -1,0 +1,1286 @@
+# Keçdim — tam mətn
+
+> Keçdim — Azərbaycanda imtahanlara hazırlıq tətbiqi (iOS və Android, Azərbaycan dili). Real formatda sınaq imtahanları,
+> izahlı suallar, səhvlərin təkrarı. Müstəqil hazırlıq tətbiqidir — DİM, DYP və dövlət qurumları ilə rəsmi əlaqəsi yoxdur.
+> Sual bazası: 5 000+ sual. Məhsul sahibi: PROTECH SOLUTIONS GROUP, MMC (Protech), Bakı. Sayt: https://kecdim.az
+
+Qısa xəritə: https://kecdim.az/llms.txt · Sitemap: https://kecdim.az/sitemap.xml
+Yükləmə: App Store https://apps.apple.com/az/app/ke%C3%A7dim/id6793411739 · Google Play https://play.google.com/store/apps/details?id=az.kecdim
+
+## Qiymət
+
+- Pulsuz: tətbiq qeydiyyatsız işləyir, gündəlik pulsuz sual limiti, səhvlərin təkrarı həmişə pulsuz, offline həll.
+- Keçdim+ (saytda bank kartı ilə, birdəfəlik, avtomatik yenilənmir): 1 ay — 5,99 ₼ · 3 ay — 14,99 ₼ · 1 il — 35,99 ₼.
+- Keçdim+ tətbiqdə: App Store / Google Play abunəsi, avtomatik yenilənir; qiymət mağazada göstərilir.
+
+
+# İmtahanlar (tətbiqdəki sınaq formatı)
+
+## Sürücülük · DYP
+https://kecdim.az/imtahanlar/surucululuk-dyp
+
+Yol nişanları, nişanlanma, üstünlük, dayanma və durma, ilk tibbi yardım — hər sualın qayda istinadı ilə izahı.
+
+Format: 10 sual; 15 dəqiqə; ən çox 1 səhv.
+10 sual, 15 dəqiqə; ən çox 1 səhvə icazə var (keçmək üçün ən azı 9 düz cavab).
+
+Bölmələr:
+- Yol hərəkəti qaydaları: 10 sual
+
+Sual bankı: 500+ sual
+
+## Dövlət Qulluğu
+https://kecdim.az/imtahanlar/dovlet-qulluqu
+
+Qanunvericilik, məntiq, informatika və dil — alt-qrupuna uyğun sual bazası və fənlər üzrə hesabat.
+
+Format: 100 sual; 180 dəqiqə; AB · AC · BA · BB.
+100 sual, 180 dəqiqə. Sual bölgüsü bütün qruplarda eynidir.
+
+Bölmələr:
+- Qanunvericilik: 40 sual
+- Məntiq: 30 sual
+- İnformasiya texnologiyaları: 15 sual
+- Azərbaycan dili: 15 sual
+
+Sual bankı: 1200+ sual
+
+## MİQ · Müəllim
+https://kecdim.az/imtahanlar/miq
+
+İxtisas və metodika blokları ayrıca — keçid üçün hər iki şərtə nə qədər yaxın olduğunu görürsən.
+
+Format: 60 sual; 150 dəqiqə; keçid 40 bal.
+60 sual, 150 dəqiqə; maksimum 100 bal, keçid 40 bal (ixtisas bölməsində ≥34, metodikada ≥6).
+
+Bölmələr:
+- İxtisas fənni: 40 sual (hər sual 2 bal, ən azı 34 bal)
+- Tədris metodikası və təlim strategiyaları: 20 sual (hər sual 1 bal, ən azı 6 bal)
+
+Sual bankı: 2200+ sual
+
+## Magistratura
+https://kecdim.az/imtahanlar/magistratura
+
+Məntiq, informatika və xarici dil — vaxtı bloklara bölməyi sınaqlarda məşq edirsən.
+
+Format: 95 sual; 210 dəqiqə.
+95 sual, 210 dəqiqə (3 saat 30 dəqiqə).
+
+Bölmələr:
+- Məntiq: 50 sual
+- İnformatika: 25 sual
+- Xarici dil: 20 sual
+
+Sual bankı: 190+ sual — Xarici dil bankı. Məntiq və informatika Dövlət Qulluğu ilə paylaşılan bankdan gəlir.
+
+## Müəllim sertifikasiyası
+https://kecdim.az/imtahanlar/sertifikasiya
+
+Fənn bilikləri və metodika üzrə sınaqlar, zəif mövzular üzrə avtomatik məşq.
+
+Format: 60 sual; 120 dəqiqə; keçid 30 bal.
+60 sual, 120 dəqiqə; maksimum 60 bal, keçid 30 bal.
+
+Bölmələr:
+- İxtisas fənni: 50 sual
+- Tədris metodikası və təlim strategiyaları: 10 sual
+
+## Buraxılış — 11-ci sinif
+https://kecdim.az/imtahanlar/buraxilis
+
+Azərbaycan dili, riyaziyyat və xarici dil — DİM buraxılış formatında tam sınaqlar.
+
+Format: 56 sual; 180 dəqiqə; 3 fənn.
+56 sual, 180 dəqiqə (3 saat), 3 fənn.
+
+Bölmələr:
+- Azərbaycan dili: 20 sual
+- Xarici dil (ingilis): 23 sual
+- Riyaziyyat: 13 sual
+
+Sual bankı: 370+ sual
+
+## Taksi sürücüsü · DİM
+https://kecdim.az/imtahanlar/taksi
+
+Sərnişin daşımalarını tənzimləyən aktlar və sürücünün etik davranışı üzrə sınaq.
+
+Format: 20 sual; 60 dəqiqə; keçid 10 bal.
+20 sual, 60 dəqiqə; maksimum 20 bal, keçid 10 bal.
+
+Bölmələr:
+- Sərnişin daşımalarını tənzimləyən aktlar: 15 sual
+- Sürücünün etik davranışı: 5 sual
+
+Sual bankı: 220+ sual
+
+## IELTS hazırlığı
+https://kecdim.az/imtahanlar/ielts
+
+Oxu və akademik lüğət məşqi: Academic Vocabulary & Grammar və Reading sualları.
+
+Format: 20 sual; 25 dəqiqə; tətbiqdə sınaq formatı.
+Tətbiqdəki məşq sınağı: 20 sual, 25 dəqiqə. Bu, rəsmi IELTS imtahanının formatı deyil.
+
+Bölmələr:
+- Academic Vocabulary & Grammar: 14 sual
+- Reading: 6 sual
+
+Sual bankı: 100+ sual
+
+## TOEFL hazırlığı
+https://kecdim.az/imtahanlar/toefl
+
+2026 formatı: oxu və cümlə qurma. Vocabulary & Grammar, Reading, Writing & format bölmələri.
+
+Format: 16 sual; 20 dəqiqə; tətbiqdə sınaq formatı.
+Tətbiqdəki məşq sınağı: 16 sual, 20 dəqiqə. Bu, rəsmi TOEFL imtahanının formatı deyil.
+
+Bölmələr:
+- Vocabulary & Grammar: 8 sual
+- Reading: 4 sual
+- Writing & format: 4 sual
+
+Sual bankı: 90+ sual
+
+## TR-YÖS hazırlığı
+https://kecdim.az/imtahanlar/tr-yos
+
+Sayısal Yetenek və Temel Matematik bölmələri üzrə sınaq.
+
+Format: 24 sual; 30 dəqiqə; tətbiqdə sınaq formatı.
+Tətbiqdəki məşq sınağı: 24 sual, 30 dəqiqə. Bu, rəsmi YÖS imtahanının formatı deyil.
+
+Bölmələr:
+- Sayısal Yetenek: 12 sual
+- Temel Matematik: 12 sual
+
+Sual bankı: 130+ sual
+
+
+# Yol nişanları kataloqu (130 nişan, 6 qrup)
+https://kecdim.az/yol-nisanlari
+
+## Xəbərdarlıq nişanları (43)
+- 1.1 — Şlaqbaumlu dəmir yol keçidi: Şlaqbaumla təchiz olunmuş dəmiryol keçidinə yaxınlaşma barədə xəbərdarlıq.
+- 1.10 — Sahilboyuna çıxış
+- 1.11.1 — Təhlükəli döngə (sağa)
+- 1.11.2 — Təhlükəli döngə (sola)
+- 1.12.1 — Təhlükəli döngələr (sağa)
+- 1.12.2 — Təhlükəli döngələr (sola)
+- 1.13 — Sərt eniş
+- 1.14 — Sərt yoxuş
+- 1.15 — Sürüşkən yol
+- 1.16 — Nahamar yol
+- 1.17 — Çınqıl sıçrayışı
+- 1.18.1 — Yolun daralması (hər iki tərəfdən)
+- 1.18.2 — Yolun daralması (sağdan)
+- 1.18.3 — Yolun daralması (soldan)
+- 1.19 — İkitərəfli hərəkət
+- 1.2 — Şlaqbaumsuz dəmir yol keçidi: Şlaqbaumsuz dəmiryol keçidinə yaxınlaşma — xüsusi diqqət tələb olunur: qatarın olmadığını yəqin etmədən keçmə.
+- 1.20 — Piyada keçidi
+- 1.21 — Uşaqlar
+- 1.22 — Velosiped zolağı ilə kəsişmə
+- 1.23 — Yol işləri
+- 1.24 — Mal-qara keçidi
+- 1.25 — Vəhşi heyvanlar
+- 1.26 — Daş uçqunu
+- 1.27 — Yandan əsən külək
+- 1.28 — Alçaqdan uçan təyyarələr
+- 1.29 — Tunel
+- 1.3.1 — Birxətli dəmir yolu
+- 1.3.2 — Çoxxətli dəmir yolu
+- 1.30 — Digər təhlükələr
+- 1.31.1 — Döngənin istiqaməti (sağa)
+- 1.31.2 — Döngənin istiqaməti (sola)
+- 1.31.3 — Döngənin istiqaməti (T şəkilli)
+- 1.4.1 — Dəmir yol keçidinə yaxınlaşma
+- 1.4.2 — Dəmir yol keçidinə yaxınlaşma
+- 1.4.3 — Dəmir yol keçidinə yaxınlaşma
+- 1.4.4 — Dəmir yol keçidinə yaxınlaşma
+- 1.4.5 — Dəmir yol keçidinə yaxınlaşma
+- 1.4.6 — Dəmir yol keçidinə yaxınlaşma
+- 1.5 — Tramvay xətti ilə kəsişmə
+- 1.6 — Eyni əhəmiyyətli yolların kəsişməsi
+- 1.7 — Dairəvi hərəkətlə kəsişmə
+- 1.8 — Svetoforla nizamlama
+- 1.9 — Ayrılan körpü
+
+## Üstünlük nişanları (9)
+- 2.1 — Baş yol: Baş yolla hərəkət edən sürücü nizamlanmayan yolayrıcında üstünlüyə malikdir. İkinci dərəcəli yoldan gələnlər ona yol verməlidir.
+- 2.2 — Baş yolun sonu: Baş yolun verdiyi üstünlük bitir — bundan sonra ümumi qaydalar (o cümlədən «sağ tərəf» qaydası) tətbiq olunur.
+- 2.3.1 — İkinci dərəcəli yolla kəsişmə: Qarşıda ikinci dərəcəli yolla kəsişmə var — kəsişən yoldan gələnlər yol verməlidir, lakin diqqəti artırmaq lazımdır.
+- 2.3.2 — Sağdan ikinci dərəcəli yolun bitişməsi: Qarşıda sağdan ikinci dərəcəli yol bitişir — bitişən yoldan gələnlər yol verməlidir.
+- 2.3.3 — Soldan ikinci dərəcəli yolun bitişməsi: Qarşıda soldan ikinci dərəcəli yol bitişir — bitişən yoldan gələnlər yol verməlidir.
+- 2.4 — Yol ver: Kəsişən yolla hərəkət edən nəqliyyat vasitələrinə yol verilməlidir. Tam dayanma yalnız zərurət olduqda tələb edilir.
+- 2.5 — Dayanmadan keçmək qadağandır: Stop-xəttin qarşısında (yoxdursa nişanın önündə) TAM dayanmadan keçmək qadağandır; kəsişən yolla gedənlərə yol verilməlidir.
+- 2.6 — Qarşıdan hərəkətin üstünlüyü: Dar sahədə üstünlük qarşıdan gələnlərindir — onlara yol verməlisən.
+- 2.7 — Qarşıdan hərəkətə nisbətən üstünlük: Dar sahədə üstünlük səndədir — qarşıdan gələnlər gözləməlidir.
+
+## Qadağa nişanları (33)
+- 3.1 — Giriş qadağandır: Bütün nəqliyyat vasitələrinin bu istiqamətdə hərəkət hissəsinə girişi qadağandır (adətən birtərəfli yolun əks girişində quraşdırılır).
+- 3.10 — Piyadaların hərəkəti qadağandır
+- 3.11 — Kütlənin məhdudlaşdırılması
+- 3.12 — Oxa düşən ağırlığın məhdudlaşdırılması
+- 3.13 — Hündürlüyün məhdudlaşdırılması
+- 3.14 — Enin məhdudlaşdırılması
+- 3.15 — Uzunluğun məhdudlaşdırılması
+- 3.16 — Minimum ara məsafənin məhdudlaşdırılması
+- 3.17.1 — Gömrükxana
+- 3.17.2 — Təhlükə
+- 3.18.1 — Sağa dönmək qadağandır
+- 3.18.2 — Sola dönmək qadağandır
+- 3.19 — Geriyə dönmək qadağandır
+- 3.2 — Hərəkət qadağandır
+- 3.20 — Ötmək qadağandır: Nişanın qüvvədə olduğu sahədə ötmə qadağandır.
+- 3.21 — Ötməyin qadağan edildiyi zonanın qurtaracağı: Ötmə qadağası zonası bitir.
+- 3.22 — Yük avtomobillərinin ötməsi qadağandır
+- 3.23 — Yük avtomobillərinin ötməsi qadağan edilmiş zonanın qurtaracağı
+- 3.24 — Maksimum sürətin məhdudlaşdırılması
+- 3.25 — Maksimum sürətin məhdudlaşdırıldığı zonanın qurtaracağı
+- 3.26 — Səs siqnalı vermək qadağandır
+- 3.27 — Dayanmaq qadağandır: Nişanın qüvvədə olduğu tərəfdə həm dayanmaq, həm durmaq qadağandır.
+- 3.28 — Durmaq qadağandır: Durmaq qadağandır; sərnişin mindirib-düşürmə üçün qısamüddətli dayanmağa icazə verilir.
+- 3.29 — Ayın tək günlərində durmaq qadağandır: Ayın tək günlərində bu tərəfdə durmaq qadağandır.
+- 3.3 — Mexaniki nəqliyyat vasitələrinin hərəkəti qadağandır
+- 3.30 — Ayın cüt günlərində durmaq qadağandır: Ayın cüt günlərində bu tərəfdə durmaq qadağandır.
+- 3.31 — Bütün məhdudiyyətlər zonasının qurtaracağı
+- 3.4 — Yük avtomobillərinin hərəkəti qadağandır
+- 3.5 — Motosikletlərin hərəkəti qadağandır
+- 3.6 — Traktorların hərəkəti qadağandır
+- 3.7 — Qoşqu ilə hərəkət qadağandır
+- 3.8 — At-araba ilə hərəkət qadağandır
+- 3.9 — Velosipedlə hərəkət qadağandır
+
+## Məcburi nişanlar (15)
+- 4.1.1 — Düzünə hərəkət
+- 4.1.2 — Sağa hərəkət
+- 4.1.3 — Sola hərəkət
+- 4.1.4 — Düzünə və ya sağa hərəkət
+- 4.1.5 — Düzünə və ya sola hərəkət
+- 4.1.6 — Sağa və ya sola hərəkət
+- 4.2.1 — Maneəni sağdan keçmə
+- 4.2.2 — Maneəni soldan keçmə
+- 4.2.3 — Maneəni sağdan və ya soldan keçmə
+- 4.3 — Dairəvi hərəkət
+- 4.4 — Minik avtomobillərinin hərəkəti
+- 4.5 — Velosiped zolağı
+- 4.6 — Piyada zolağı
+- 4.7 — Minimum sürətin məhdudlaşdırılması
+- 4.8 — Minimum sürətin məhdudlaşdırıldığı zonanın qurtaracağı
+
+## Məlumatverici nişanlar (16)
+- 5.1 — Avtomagistral
+- 5.12 — Avtobusun və ya trolleybusun dayanacaq yeri
+- 5.13 — Tramvayın dayanacaq yeri
+- 5.14 — Minik taksilərinin dayanacaq yeri
+- 5.15 — Duracaq yeri
+- 5.16.1 — Piyada keçidi (sağ)
+- 5.16.2 — Piyada keçidi (sol)
+- 5.17.1 — Yeraltı piyada keçidi
+- 5.17.2 — Yeraltı piyada keçidi
+- 5.2 — Avtomagistralın qurtaracağı
+- 5.22 — Yaşayış məntəqəsinin başlanğıcı
+- 5.23 — Yaşayış məntəqəsinin qurtaracağı
+- 5.3 — Avtomobillər üçün yol
+- 5.4 — Avtomobillər üçün yolun qurtaracağı
+- 5.5 — Birtərəfli yol
+- 5.6 — Birtərəfli yolun qurtaracağı
+
+## Servis nişanları (14)
+- 6.1 — İlk tibbi yardım məntəqəsi
+- 6.10 — Kempinq
+- 6.11 — Dincəlmə yeri
+- 6.12 — Yol polisinin daimi məntəqəsi
+- 6.13 — Polis hissəsi
+- 6.15 — Tualet
+- 6.2 — Xəstəxana
+- 6.3 — Yanacaqdoldurma məntəqəsi
+- 6.4 — Avtomobillərə texniki xidmət
+- 6.5 — Avtomobillərin yuyulma məntəqəsi
+- 6.6 — Telefon
+- 6.7 — Yeməkxana
+- 6.8 — İçməli su
+- 6.9 — Mehmanxana və ya motel
+
+
+# Qarışdırılan nişan cütləri (59)
+https://kecdim.az/nisan-ferqleri
+
+- 1.11.2 (Təhlükəli döngə (sola)) və 1.12.2 (Təhlükəli döngələr (sola)): 1.11.2 sola bir təhlükəli döngəni, 1.12.2 isə birinci döngəsi sola olan ardıcıl təhlükəli döngələri bildirir.
+- 1.1 (Şlaqbaumlu dəmir yol keçidi) və 1.3.2 (Çoxxətli dəmir yolu): 1.1 qarşıda şlaqbaumlu dəmir yol keçidinin olduğunu xəbər verir. 1.3.2 isə şlaqbaumsuz keçidin bilavasitə qarşısında qoyulur və iki və daha çox xətli dəmir yolunu bildirir.
+- 5.16.2 (Piyada keçidi (sol)) və 5.17.1 (Yeraltı piyada keçidi): 5.16.2 adi (yol səviyyəsində) piyada keçidini, 5.17.1 isə yeraltı piyada keçidini bildirir.
+- 6.12 (Yol polisinin daimi məntəqəsi) və 6.13 (Polis hissəsi): 6.12 yol polisinin daimi məntəqəsini, 6.13 polis hissəsini bildirir.
+- 3.1 (Giriş qadağandır) və 3.2 (Hərəkət qadağandır): 3.1 bu istiqamətdən girişi qadağan edir (adətən birtərəfli yolun əks tərəfində qoyulur); 3.2 isə bütün nəqliyyat vasitələrinin hər iki istiqamətdə hərəkətini qadağan edir.
+- 1.31.1 (Döngənin istiqaməti (sağa)) və 1.31.3 (Döngənin istiqaməti (T şəkilli)): 1.31.1 döngənin sağa getdiyini göstərir; 1.31.3 isə üçtərəfli (T şəkilli) yolayrıcında hərəkətin həm sağa, həm sola mümkün olduğunu göstərir.
+- 2.3.2 (Sağdan ikinci dərəcəli yolun bitişməsi) və 2.3.3 (Soldan ikinci dərəcəli yolun bitişməsi): 2.3.2 ikinci dərəcəli yolun SAĞDAN, 2.3.3 isə SOLDAN bitişdiyini bildirir.
+- 1.1 (Şlaqbaumlu dəmir yol keçidi) və 1.4.1 (Dəmir yol keçidinə yaxınlaşma): 1.1 qarşıda şlaqbaumlu dəmir yol keçidinin olduğunu xəbər verir. 1.4.1 (üç zolaqlı) isə yaşayış məntəqəsindən kənarda keçidə yaxınlaşma barədə əlavə xəbərdarlıqdır. Zolaqların sayı keçidə qalan məsafəni göstərir.
+- 1.2 (Şlaqbaumsuz dəmir yol keçidi) və 1.5 (Tramvay xətti ilə kəsişmə): 1.2 şlaqbaumsuz dəmir yol keçidini, 1.5 tramvay xətti ilə kəsişməni bildirir.
+- 4.7 (Minimum sürətin məhdudlaşdırılması) və 3.24 (Maksimum sürətin məhdudlaşdırılması): 4.7 MİNİMUM sürəti (aşağı hədd), 3.24 MAKSİMUM sürəti (yuxarı hədd) məhdudlaşdırır.
+- 1.31.1 (Döngənin istiqaməti (sağa)) və 1.31.2 (Döngənin istiqaməti (sola)): 1.31.1 döngənin sağa, 1.31.2 sola istiqamətini göstərir.
+- 1.3.1 (Birxətli dəmir yolu) və 1.4.4 (Dəmir yol keçidinə yaxınlaşma): 1.3.1 şlaqbaumsuz birxətli dəmir yol keçidinin bilavasitə qarşısında qoyulur. 1.4.4 isə yaşayış məntəqəsindən kənarda keçidə yaxınlaşma barədə əlavə xəbərdarlıqdır. Zolaqların sayı keçidə qalan məsafəni göstərir.
+- 3.4 (Yük avtomobillərinin hərəkəti qadağandır) və 3.22 (Yük avtomobillərinin ötməsi qadağandır): 3.4 yük avtomobillərinin hərəkətini qadağan edir. 3.22 onların hərəkətinə icazə verir, yalnız icazə verilən maksimum kütləsi 3,5 t-dan artıq olan yük avtomobillərinə ötməyi qadağan edir.
+- 6.9 (Mehmanxana və ya motel) və 6.11 (Dincəlmə yeri): 6.9 mehmanxana və ya moteli, 6.11 dincəlmə yerini bildirir.
+- 2.3.1 (İkinci dərəcəli yolla kəsişmə) və 2.3.3 (Soldan ikinci dərəcəli yolun bitişməsi): 2.3.1 ikinci dərəcəli yolla kəsişməni, 2.3.3 soldan ikinci dərəcəli yolun bitişməsini bildirir.
+- 1.6 (Eyni əhəmiyyətli yolların kəsişməsi) və 1.3.1 (Birxətli dəmir yolu): 1.6 (üçbucaqda qara X) eyni əhəmiyyətli yolların kəsişməsi barədə xəbərdarlıqdır. 1.3.1 (ağ-qırmızı çarpaz) isə şlaqbaumsuz birxətli dəmir yol keçidinin qarşısında qoyulur.
+- 3.11 (Kütlənin məhdudlaşdırılması) və 3.13 (Hündürlüyün məhdudlaşdırılması): 3.11 kütlənin, 3.13 hündürlüyün məhdudlaşdırılmasını bildirir.
+- 5.12 (Avtobusun və ya trolleybusun dayanacaq yeri) və 5.15 (Duracaq yeri): 5.12 avtobus və ya trolleybusun dayanacaq yerini göstərir. 5.15 (P) isə nəqliyyat vasitələrinin durması üçün ayrılmış yeri (duracaq) bildirir.
+- 1.31.2 (Döngənin istiqaməti (sola)) və 1.11.2 (Təhlükəli döngə (sola)): 1.31.2 döngənin istiqamətini göstərir (sola); 1.11.2 sola təhlükəli döngə barədə xəbərdarlıqdır.
+- 3.23 (Yük avtomobillərinin ötməsi qadağan edilmiş zonanın qurtaracağı) və 3.21 (Ötməyin qadağan edildiyi zonanın qurtaracağı): 3.23 yalnız yük avtomobilləri üçün ötmə qadağası zonasının, 3.21 isə hamı üçün ötmə qadağası zonasının qurtaracağını bildirir.
+- 3.16 (Minimum ara məsafənin məhdudlaşdırılması) və 3.15 (Uzunluğun məhdudlaşdırılması): 3.16 minimum ara məsafənin, 3.15 uzunluğun məhdudlaşdırılmasını bildirir.
+- 3.24 (Maksimum sürətin məhdudlaşdırılması) və 3.25 (Maksimum sürətin məhdudlaşdırıldığı zonanın qurtaracağı): 3.24 maksimum sürət məhdudiyyətini, 3.25 həmin məhdudiyyət zonasının qurtaracağını bildirir.
+- 3.29 (Ayın tək günlərində durmaq qadağandır) və 3.28 (Durmaq qadağandır): 3.29 yalnız ayın TƏK günlərində durmağı qadağan edir; 3.28 hər gün durmağı qadağan edir.
+- 3.30 (Ayın cüt günlərində durmaq qadağandır) və 3.27 (Dayanmaq qadağandır): 3.30 yalnız ayın cüt günlərində durmağı qadağan edir; 3.27 hər gün həm dayanmağı, həm durmağı qadağan edir.
+- 4.2.1 (Maneəni sağdan keçmə) və 4.2.2 (Maneəni soldan keçmə): 4.2.1 maneəni sağdan, 4.2.2 soldan keçməyi göstərir.
+- 2.4 (Yol ver) və 2.5 (Dayanmadan keçmək qadağandır): 2.4 kəsişən yolun nəqliyyatına yol verməyi tələb edir, tam dayanma yalnız zərurət olduqda; 2.5 stop-xəttin qarşısında TAM dayanmağı tələb edir.
+- 2.1 (Baş yol) və 2.2 (Baş yolun sonu): 2.1 baş yolu bildirir (üstünlük var); 2.2 baş yolun sonunu bildirir (üstünlük bitir).
+- 1.18.1 (Yolun daralması (hər iki tərəfdən)) və 1.19 (İkitərəfli hərəkət): 1.18.1 yolun hər iki tərəfdən daralmasını, 1.19 ikitərəfli hərəkətə keçidi bildirir.
+- 3.5 (Motosikletlərin hərəkəti qadağandır) və 3.9 (Velosipedlə hərəkət qadağandır): 3.5 motosikletlərin, 3.9 velosipedlərin hərəkətini qadağan edir.
+- 3.31 (Bütün məhdudiyyətlər zonasının qurtaracağı) və 3.25 (Maksimum sürətin məhdudlaşdırıldığı zonanın qurtaracağı): 3.31 BÜTÜN məhdudiyyətlər zonasının, 3.25 yalnız maksimum sürət məhdudiyyəti zonasının qurtaracağını bildirir.
+- 4.2.1 (Maneəni sağdan keçmə) və 4.2.3 (Maneəni sağdan və ya soldan keçmə): 4.2.1 maneəni yalnız sağdan, 4.2.3 həm sağdan, həm soldan keçməyə icazə verir.
+- 2.6 (Qarşıdan hərəkətin üstünlüyü) və 2.7 (Qarşıdan hərəkətə nisbətən üstünlük): 2.6 dar sahədə üstünlüyü qarşıdan gələnə verir; 2.7 dar sahədə üstünlüyü sənə verir.
+- 1.20 (Piyada keçidi) və 4.6 (Piyada zolağı): 1.20 piyada keçidi barədə xəbərdarlıqdır; 4.6 piyada zolağını (yalnız piyadalar üçün) göstərir.
+- 1.23 (Yol işləri) və 1.30 (Digər təhlükələr): 1.23 yol işlərini, 1.30 digər təhlükələri bildirir.
+- 4.4 (Minik avtomobillərinin hərəkəti) və 5.3 (Avtomobillər üçün yol): 4.4 (göy dairə, məcburi nişan) yalnız minik avtomobillərinin hərəkətinə icazə verir. 5.3 (göy düzbucaqlı, məlumat nişanı) isə avtomobillər üçün nəzərdə tutulmuş yolun başlanğıcını bildirir.
+- 5.1 (Avtomagistral) və 5.5 (Birtərəfli yol): 5.1 avtomagistralı, 5.5 birtərəfli yolu bildirir.
+- 5.14 (Minik taksilərinin dayanacaq yeri) və 5.15 (Duracaq yeri): 5.14 minik taksilərinin dayanacağını, 5.15 duracaq yerini bildirir.
+- 6.10 (Kempinq) və 6.11 (Dincəlmə yeri): 6.10 kempinqi, 6.11 dincəlmə yerini bildirir.
+- 2.3.1 (İkinci dərəcəli yolla kəsişmə) və 1.6 (Eyni əhəmiyyətli yolların kəsişməsi): 2.3.1 baş yolda ikinci dərəcəli yolla kəsişməni, 1.6 eyni əhəmiyyətli yolların kəsişməsini bildirir (üstünlük qaydası fərqlidir).
+- 1.3.2 (Çoxxətli dəmir yolu) və 1.4.1 (Dəmir yol keçidinə yaxınlaşma): 1.3.2 şlaqbaumsuz çoxxətli dəmir yol keçidinin bilavasitə qarşısında qoyulur. 1.4.1 (üç zolaqlı) isə yaşayış məntəqəsindən kənarda keçidə yaxınlaşma barədə əlavə xəbərdarlıqdır.
+- 1.18.2 (Yolun daralması (sağdan)) və 1.18.3 (Yolun daralması (soldan)): 1.18.2 yolun SAĞDAN, 1.18.3 SOLDAN daralmasını bildirir.
+- 1.13 (Sərt eniş) və 1.14 (Sərt yoxuş): 1.13 sərt enişi, 1.14 sərt yoxuşu bildirir.
+- 3.18.2 (Sola dönmək qadağandır) və 3.19 (Geriyə dönmək qadağandır): 3.18.2 sola dönməyi qadağan edir, amma geriyə dönməyə icazə verir. 3.19 isə geriyə dönməyi qadağan edir, amma sola dönməyə icazə verir.
+- 3.29 (Ayın tək günlərində durmaq qadağandır) və 3.30 (Ayın cüt günlərində durmaq qadağandır): 3.29 ayın TƏK, 3.30 ayın CÜT günlərində durmağı qadağan edir.
+- 4.3 (Dairəvi hərəkət) və 1.7 (Dairəvi hərəkətlə kəsişmə): 4.3 dairəvi hərəkəti göstərən məcburi nişandır; 1.7 dairəvi hərəkətlə kəsişmə barədə xəbərdarlıqdır.
+- 5.22 (Yaşayış məntəqəsinin başlanğıcı) və 5.23 (Yaşayış məntəqəsinin qurtaracağı): 5.22 yaşayış məntəqəsinin başlanğıcını, 5.23 qurtaracağını bildirir.
+- 3.27 (Dayanmaq qadağandır) və 3.28 (Durmaq qadağandır): 3.27 həm dayanmağı, həm durmağı qadağan edir; 3.28 yalnız durmağı qadağan edir, sərnişin mindirib-düşürmək üçün qısa dayanmaq olar.
+- 1.1 (Şlaqbaumlu dəmir yol keçidi) və 1.2 (Şlaqbaumsuz dəmir yol keçidi): 1.1 şlaqbaumlu, 1.2 şlaqbaumsuz dəmir yol keçidini bildirir; şlaqbaumsuzda qatarın olmadığını yəqin etmədən keçmək olmaz.
+- 1.15 (Sürüşkən yol) və 1.16 (Nahamar yol): 1.15 sürüşkən yolu, 1.16 nahamar yolu bildirir.
+- 3.11 (Kütlənin məhdudlaşdırılması) və 3.12 (Oxa düşən ağırlığın məhdudlaşdırılması): 3.11 vasitənin ümumi kütləsinin, 3.12 oxa düşən ağırlığın məhdudlaşdırılmasını bildirir.
+- 3.14 (Enin məhdudlaşdırılması) və 3.15 (Uzunluğun məhdudlaşdırılması): 3.14 enin, 3.15 uzunluğun məhdudlaşdırılmasını bildirir.
+- 5.5 (Birtərəfli yol) və 5.6 (Birtərəfli yolun qurtaracağı): 5.5 birtərəfli yolu, 5.6 birtərəfli yolun qurtaracağını bildirir.
+- 6.4 (Avtomobillərə texniki xidmət) və 6.5 (Avtomobillərin yuyulma məntəqəsi): 6.4 avtomobillərə texniki xidmət məntəqəsini, 6.5 isə avtomobillərin yuyulma məntəqəsini bildirir.
+- 3.3 (Mexaniki nəqliyyat vasitələrinin hərəkəti qadağandır) və 3.4 (Yük avtomobillərinin hərəkəti qadağandır): 3.3 bütün mexaniki nəqliyyat vasitələrinin hərəkətini qadağan edir. 3.4 isə yük avtomobillərinin hərəkətini qadağan edir (nişanda kütlə yazılıbsa, ondan ağır olanların), minik avtomobilləri keçə bilər.
+- 1.6 (Eyni əhəmiyyətli yolların kəsişməsi) və 1.7 (Dairəvi hərəkətlə kəsişmə): 1.6 eyni əhəmiyyətli yolların kəsişməsini, 1.7 dairəvi hərəkətlə kəsişməni bildirir.
+- 1.11.1 (Təhlükəli döngə (sağa)) və 1.11.2 (Təhlükəli döngə (sola)): 1.11.1 sağa, 1.11.2 sola təhlükəli döngəni bildirir.
+- 1.22 (Velosiped zolağı ilə kəsişmə) və 4.5 (Velosiped zolağı): 1.22 velosiped zolağı ilə kəsişmə barədə xəbərdarlıqdır; 4.5 velosiped zolağını göstərən məcburi nişandır.
+- 3.20 (Ötmək qadağandır) və 3.22 (Yük avtomobillərinin ötməsi qadağandır): 3.20 ötməni (bütün vasitələr üçün), 3.22 yalnız yük avtomobillərinin ötməsini qadağan edir.
+- 5.1 (Avtomagistral) və 5.2 (Avtomagistralın qurtaracağı): 5.1 avtomagistralın başlanğıcını, 5.2 qurtaracağını bildirir.
+
+
+# İmtahan mövzuları (57)
+https://kecdim.az/movzular
+
+
+## Buraxılış — 11-ci sinif
+- Qrammatika və orfoqrafiya (85 sual): https://kecdim.az/movzular/buraxilis/qrammatika-ve-orfoqrafiya
+- Qrammatika (ingilis) (82 sual): https://kecdim.az/movzular/buraxilis/qrammatika-ingilis
+- Cəbr və funksiyalar (64 sual): https://kecdim.az/movzular/buraxilis/cebr-ve-funksiyalar
+- Həndəsə və ölçmə (45 sual): https://kecdim.az/movzular/buraxilis/hendese-ve-olcme
+- Oxu və leksika (ingilis) (44 sual): https://kecdim.az/movzular/buraxilis/oxu-ve-leksika-ingilis
+- Mətn və üslubiyyat (39 sual): https://kecdim.az/movzular/buraxilis/metn-ve-uslubiyyat
+
+## Dövlət Qulluğu
+- Konstitusiya (150 sual): https://kecdim.az/movzular/dovlet-qulluqu/konstitusiya
+- Məntiqi mühakimə (120 sual): https://kecdim.az/movzular/dovlet-qulluqu/mentiqi-muhakime
+- Dövlət qulluğu haqqında qanun (114 sual): https://kecdim.az/movzular/dovlet-qulluqu/dovlet-qullugu-haqqinda-qanun
+- İnzibati hüquq (112 sual): https://kecdim.az/movzular/dovlet-qulluqu/inzibati-huquq
+- Orfoqrafiya (67 sual): https://kecdim.az/movzular/dovlet-qulluqu/orfoqrafiya
+- Fiqurlu tapşırıqlar (57 sual): https://kecdim.az/movzular/dovlet-qulluqu/fiqurlu-tapsiriqlar
+- Ardıcıllıqlar (55 sual): https://kecdim.az/movzular/dovlet-qulluqu/ardicilliqlar
+- Əməliyyat sistemləri (53 sual): https://kecdim.az/movzular/dovlet-qulluqu/emeliyyat-sistemleri
+- Cədvəl prosessoru (Excel 2019) (50 sual): https://kecdim.az/movzular/dovlet-qulluqu/cedvel-prosessoru-excel-2019
+- Əmək Məcəlləsi (seçilmiş maddələr) (46 sual): https://kecdim.az/movzular/dovlet-qulluqu/emek-mecellesi-secilmis-maddeler
+- İnternet və şəbəkə (44 sual): https://kecdim.az/movzular/dovlet-qulluqu/internet-ve-sebeke
+- Qrammatika (42 sual): https://kecdim.az/movzular/dovlet-qulluqu/qrammatika
+- Normativ hüquqi aktlar (35 sual): https://kecdim.az/movzular/dovlet-qulluqu/normativ-huquqi-aktlar
+- İnzibati xətalar (ümumi hissə) (34 sual): https://kecdim.az/movzular/dovlet-qulluqu/inzibati-xetalar-umumi-hisse
+- Etik davranış qaydaları (27 sual): https://kecdim.az/movzular/dovlet-qulluqu/etik-davranis-qaydalari
+
+## Magistratura
+- Oxu-anlama (109 sual): https://kecdim.az/movzular/magistratura/oxu-anlama
+- Qrammatika (İng) (81 sual): https://kecdim.az/movzular/magistratura/qrammatika-ing
+
+## MİQ · Müəllim
+- Riyaziyyat — Cəbr (195 sual): https://kecdim.az/movzular/miq/riyaziyyat-cebr
+- Tarix — Azərbaycan (184 sual): https://kecdim.az/movzular/miq/tarix-azerbaycan
+- Təsviri incəsənət (123 sual): https://kecdim.az/movzular/miq/tesviri-incesenet
+- Kimya (115 sual): https://kecdim.az/movzular/miq/kimya
+- Biologiya (114 sual): https://kecdim.az/movzular/miq/biologiya
+- Texnologiya (114 sual): https://kecdim.az/movzular/miq/texnologiya
+- Fizika (109 sual): https://kecdim.az/movzular/miq/fizika
+- İbtidai sinif (106 sual): https://kecdim.az/movzular/miq/ibtidai-sinif
+- İnformatika (106 sual): https://kecdim.az/movzular/miq/informatika
+- Rus dili (xarici dil) (105 sual): https://kecdim.az/movzular/miq/rus-dili-xarici-dil
+- Fransız dili (105 sual): https://kecdim.az/movzular/miq/fransiz-dili
+- Fiziki tərbiyə (105 sual): https://kecdim.az/movzular/miq/fiziki-terbiye
+- Alman dili (104 sual): https://kecdim.az/movzular/miq/alman-dili
+- İngilis dili (102 sual): https://kecdim.az/movzular/miq/ingilis-dili
+- Azərbaycan dili və ədəbiyyatı (94 sual): https://kecdim.az/movzular/miq/azerbaycan-dili-ve-edebiyyati
+- Coğrafiya (88 sual): https://kecdim.az/movzular/miq/cografiya
+- Rus dili və ədəbiyyatı (88 sual): https://kecdim.az/movzular/miq/rus-dili-ve-edebiyyati
+- Musiqi (85 sual): https://kecdim.az/movzular/miq/musiqi
+- Metodiki səriştəlilik: öyrətmə və öyrənmə prosesinin təşkili (71 sual): https://kecdim.az/movzular/miq/metodiki-seristelilik-oyretme-ve-oyrenme-prosesinin-teskili
+- Yaş psixologiyası (31 sual): https://kecdim.az/movzular/miq/yas-psixologiyasi
+- Didaktika (30 sual): https://kecdim.az/movzular/miq/didaktika
+- Metodiki səriştəlilik: qiymətləndirmə (28 sual): https://kecdim.az/movzular/miq/metodiki-seristelilik-qiymetlendirme
+- Pedaqoji səriştəlilik: pedaqoji və psixoloji yanaşmalar (25 sual): https://kecdim.az/movzular/miq/pedaqoji-seristelilik-pedaqoji-ve-psixoloji-yanasmalar
+
+## Sürücülük · DYP
+- Yol nişanları (167 sual): https://kecdim.az/movzular/surucululuk-dyp/yol-nisanlari
+- Ötmə və dayanma (38 sual): https://kecdim.az/movzular/surucululuk-dyp/otme-ve-dayanma
+- Yolayrıcları (36 sual): https://kecdim.az/movzular/surucululuk-dyp/yolayriclari
+- Sürücünün vəzifələri və sənədləri (30 sual): https://kecdim.az/movzular/surucululuk-dyp/surucunun-vezifeleri-ve-senedleri
+- İnzibati məsuliyyət: cərimə, bal, hüquq məhdudiyyəti (25 sual): https://kecdim.az/movzular/surucululuk-dyp/inzibati-mesuliyyet-cerime-bal-huquq-mehdudiyyeti
+
+## TR-YÖS hazırlığı
+- Temel Matematik (əsas riyaziyyat) (69 sual): https://kecdim.az/movzular/tr-yos/temel-matematik-esas-riyaziyyat
+- Sayısal Yetenek (rəqəmsal qabiliyyət) (50 sual): https://kecdim.az/movzular/tr-yos/sayisal-yetenek-reqemsal-qabiliyyet
+
+## Taksi sürücüsü · DİM
+- Taksi ilə daşıma qaydası: sürücünün vəzifə, hüquq və qadağaları (33 sual): https://kecdim.az/movzular/taksi/taksi-ile-dasima-qaydasi-surucunun-vezife-huquq-ve-qadagalari
+- Sərnişinlə ünsiyyət, mədəni rəftar və görünüş (28 sual): https://kecdim.az/movzular/taksi/sernisinle-unsiyyet-medeni-reftar-ve-gorunus
+- Münaqişəli vəziyyətlər, təhlükəsizlik və xüsusi ehtiyacı olan sərnişinlər (27 sual): https://kecdim.az/movzular/taksi/munaqiseli-veziyyetler-tehlukesizlik-ve-xususi-ehtiyaci-olan-sernisinler
+- Əsas anlayışlar, icazələr və taksi sifarişi operatoru (26 sual): https://kecdim.az/movzular/taksi/esas-anlayislar-icazeler-ve-taksi-sifarisi-operatoru
+
+
+# Bloq yazıları
+
+
+## İlk dəfədən keçənlərin 5 vərdişi
+https://kecdim.az/bloq-5-verdis · 2026-08-10
+
+KKeçdim komandası·4 dəq oxu·10 avqust 2026
+
+1. Az, amma hər gün. Həftədə bir «marafon» yox, hər gün 20 sual — yaddaş aralıqlı təkrarla möhkəmlənir.
+2. Səhv jurnalı. Səhv etdiyin sual sənin şəxsi imtahan proqramındır — bağlamamış irəli getmə.
+3. İzah oxu, cavab əzbərləmə. «B cavabıdır» yaddaşı imtahanda işləmir, məntiq işləyir.
+4. Real formatda sınaq. Taymerlə, fasiləsiz — 5-6 tam sınaqdan sonra vaxt təzyiqi hiss olunmur.
+5. Zəif mövzuya fokus. 50%-dən 80%-ə qalxmaq, 90%-dən 95%-ə qalxmaqdan qat-qat çox bal gətirir.
+
+
+## Ailənin gözləntisi və imtahan: təzyiqlə necə baş çıxarmaq olar
+https://kecdim.az/bloq-ailenin-gozlentisi-ve-imtahan · 2026-10-20
+
+KKeçdim redaksiyası·5 dəq oxu·20 oktyabr 2026
+
+«Hamı səndən gözləyir» hissi imtahan stresinin ən ağır tərəflərindən biridir. Bunu aradan qaldırmaq yox, idarə etmək olar.
+
+## Real hədəf, real plan
+
+Ailənlə sakit danış: hazırlıq planın nədir, hansı mövzulardasan, nə qədər vaxt lazımdır. Plan göstərmək «nə qədər oxuyursan?» suallarını azaldır.
+
+## İrəliləyişi göstər
+
+Sınaq nəticələri və bacardığın mövzu siyahısı söhbəti hisslərdən real rəqəmlərə köçürür.
+
+## Sərhəd qoy
+
+İmtahan öncəsi günlərdə nəticə haqqında təkrar söhbətləri azaltmağı nəzakətlə xahiş et: «İndi diqqətimi hazırlığa verirəm, nəticədən sonra danışarıq.»
+
+## Valideynlərə
+
+İmtahan verən övladı ilə dəstək verərək danışmaq: «Hazırlığına etibar edirəm, nə lazımdırsa kömək edim» təzyiqdən daha çox işləyir.
+
+## Kəsilmək sonluq deyil
+
+İmtahanlar təkrar verilə bilər. Kəsilərsən, səhvləri təhlil edərsən və növbəti dəfə daha güclü gedərsən.
+
+💬 Qaçmaq lazım olan söz: «Mütləq keçməlisən.» Əvəzinə: «Hazırlaşmısan, yaxşı nəticəni gözləyək, hər halda yanındayıq.»
+
+Bu yazı ümumi məsləhətdir, tibbi tövsiyə deyil. Həyəcan gündəlik həyatına ciddi mane olursa, mütəxəssisə müraciət et.
+
+
+## Aralıqlı təkrar nədir və imtahana hazırlıqda necə işlədilir
+https://kecdim.az/bloq-araliqli-tekrar-nedir · 2026-10-20
+
+KKeçdim redaksiyası·5 dəq oxu·20 oktyabr 2026
+
+Bütün gecə eyni mövzunu oxumaq yaxşı hiss etdirir, amma uzunmüddətli yaddaşa az təsir edir. Aralıqlı təkrar fərqli işləyir.
+
+## Əsas fikir
+
+Material unudulmağa başlayanda yenidən xatırlamaq onu daha möhkəm yadda saxladır. Ona görə təkrar fasilələri artırılır.
+
+## Sadə cədvəl
+
+Öyrəndiyin gün → ertəsi gün → 3 gün sonra → 1 həftə sonra → 2-3 həftə sonra. Hər dəfə yalnız yadında olmayanlara qayıt.
+
+## Cəld xatırla, sonra yoxla
+
+Təkrar edərkən əvvəl cavabı özün xatırlamağa çalış, sonra yoxla. Sadəcə oxumaq «bilirəm» illüziyası yaradır.
+
+## Yol nişanları və qanunlar
+
+Yol nişanları, sürət hədləri və maddə nömrələri kimi yadda saxlanmalı şeylər bu metoddan ən çox fayda görür.
+
+## Tətbiqdə
+
+Səhv etdiyin suallar avtomatik təkrar növbəsinə düşür — cədvəli əl ilə qurmağa ehtiyac yoxdur.
+
+📘 Yol nişanları üçün: qruplarla öyrənmə metodu.
+
+
+## 11-ci sinif buraxılış imtahanı: 56 sual, 180 dəqiqə üzrə plan
+https://kecdim.az/bloq-buraxilis-56-sual-180-deqiqe · 2026-10-20
+
+KKeçdim redaksiyası·5 dəq oxu·20 oktyabr 2026
+
+Keçdim-də modelləşdirilən buraxılış imtahanı: 56 sual, 180 dəqiqə (orta 3,2 dəqiqə/sual). Fənlərə görə vaxtı bilmək hazırlığı asanlaşdırır.
+
+## Fənlər
+
+Azərbaycan dili 20 sual, xarici dil (ingilis) 23 sual, riyaziyyat 13 sual.
+
+## Riyaziyyat az, amma vaxt aparır
+
+13 sual az görünür, amma məsələlər çox vaxt tələb edir. Bu bölməyə daha çox dəqiqə ayırmaq düzgündür.
+
+## Dil bölmələri
+
+Xarici dil üçün gündəlik qısa oxu və lüğət təkrarı, Azərbaycan dili üçün isə qayda + praktik tapşırıq.
+
+## Vaxt bölgüsü
+
+Təklif: Azərbaycan dili 40 dəq, xarici dil 55 dəq, riyaziyyat 65 dəq, yoxlama 20 dəq. Bu, ümumi bir plan nümunəsidir.
+
+## Stress
+
+11-ci sinif şagirdləri üçün ən vacib şey: böyük imtahanı kiçik fənlərə bölmək və hər həftə kiçik sınaq vermək.
+
+👉 İmtahan günü vaxtı necə bölməli
+
+Rəqəmlər Keçdim-də modelləşdirilən formatdır; imtahan qaydaları dəyişə bilər — qeydiyyatdan əvvəl rəsmi elanı yoxla.
+
+
+## Çətin sualda donub qalanda: 3 addımlıq plan
+https://kecdim.az/bloq-cetin-sualda-donub-qalanda · 2026-10-20
+
+KKeçdim redaksiyası·5 dəq oxu·20 oktyabr 2026
+
+Hər kəsin başına gəlir: sual oxuyursan, heç nə xatırlamırsan. Əsas səhv burada vaxtı yandırmaqdır. Bunun əvəzinə sadə plan işlət.
+
+## 1. Nəfəs al, 5 saniyə
+
+Panika başlayanda sualı iki dəfə oxu. Çox vaxt məsələ sualın özünü düzgün başa düşməməkdə olur.
+
+## 2. Qısa cəhd, sonra keç
+
+Bilmirsənsə, uzun ilişmə. Əgər imtahanda geri qayıtmaq mümkündürsə, sualı işarələ və növbətiyə keç. Bir sualın sənə başqa 3 sualın vaxtına başa gəlməsi sərfəli deyil.
+
+## 3. Sonda qayıt
+
+Asan suallardan sonra beynin rahatlaşır, çox zaman çətin sual da aydınlaşır. Qayıdanda yeni nəzərlə baxırsan.
+
+## Eliminasiya
+
+Variantları təsdiqləməkdən çox, səhv olanları kənar et. 4 variantdan 2-ni atsan, qalan 2 arasında seçim asanlaşır.
+
+## Bilməyəndə təxmin
+
+Mənfi bal olmayan imtahanlarda boş buraxmaq heç nə qazandırmır. Mənfi bal olanda isə qaydanı bil — bu barədə ayrıca yazımız var.
+
+👉 Mənfi bal sistemi: «Təxmin etmək nə vaxt sərfəlidir?» yazısını oxu.
+
+Bu yazı ümumi məsləhətdir, tibbi tövsiyə deyil. Həyəcan gündəlik həyatına ciddi mane olursa, mütəxəssisə müraciət et.
+
+
+## Dövlət Qulluğu testi: 100 sualın fənlər üzrə çəkisi və hazırlıq planı
+https://kecdim.az/bloq-dq-100-sual-fenlerin-cekisi · 2026-10-20
+
+KKeçdim redaksiyası·6 dəq oxu·20 oktyabr 2026
+
+Keçdim-də modelləşdirilən DQ test mərhələsi: 100 sual, 180 dəqiqə (orta 1,8 dəqiqə/sual). Fənlərin payı bərabər deyil — hazırlıq da bərabər olmamalıdır.
+
+## Fənlər üzrə paylanma
+
+Qanunvericilik 40 sual, məntiq 30 sual, informasiya texnologiyaları 15 sual, Azərbaycan dili 15 sual.
+
+## Prioritet
+
+Qanunvericilik və məntiq birlikdə 70 sualdır. Hazırlıq vaxtının böyük hissəsini bu ikisinə ayır, İT və dil üçün isə mütəmadi qısa təkrar et.
+
+## Məntiq vaxt yeyir
+
+Məntiq bölməsində uzun məsələlər vaxtı apara bilər. Çətin sualları sonraya saxlamaq və vaxt çərçivəsi qoymaq faydalıdır.
+
+## Qanunvericilik: anlayış, maddə
+
+Qanun suallarında maddə nömrəsini yox, məntiqi anlayışı yadda saxla; çox sual müxtəlif sözlərlə eyni qaydanı soruşur.
+
+## Plan
+
+Həftədə 3 gün qanunvericilik, 2 gün məntiq, 1 gün İT + Azərbaycan dili, 1 gün tam sınaq.
+
+👉 Test mərhələsi · Alt-qruplar · Məntiq taktikaları
+
+Rəqəmlər Keçdim-də modelləşdirilən formatdır; imtahan qaydaları dəyişə bilər — qeydiyyatdan əvvəl rəsmi elanı yoxla.
+
+
+## AA-dan BB-yə: Dövlət Qulluğu alt-qrupları arasındakı fərq
+https://kecdim.az/bloq-dq-alt-qruplar · 2026-08-12
+
+KKeçdim komandası·6 dəq oxu·12 avqust 2026
+
+A qrupu — rəhbər vəzifələr (AA, AB, AC), B qrupu — icraçı vəzifələr (BA, BB). Qrup yüksəldikcə açıq sualların çəkisi və tələb olunan bal artır: BB-də 100 qapalı sual, BA-da isə açıq suallar da var.
+
+## Fənlər və vaxt
+
+4 blok: qanunvericilik, məntiq, informatika, Azərbaycan dili. Statistikaya görə ən çox bal məntiqdə itirilir — namizədlər qanunları əzbərləyir, məntiqə məşqsiz girir. Qapalı suala orta 1:30 hesabla.
+
+## Sertifikat müddəti
+
+Test sertifikatı 5 il qüvvədədir — bir dəfə yüksək bal almaq hər il təkrar girməkdən sərfəlidir.
+
+💡 Dəqiq sual sayı və keçid balları üçün rəsmi mənbə: dim.gov.az — tətbiqdə hər qrupun kartında rəsmi link var.
+
+
+## Dövlət Qulluğu test mərhələsi: 100 sual, 3 saat
+https://kecdim.az/bloq-dq-test-merhelesi · 2026-08-22
+
+KKeçdim komandası·4 dəq oxu·22 avqust 2026
+Dövlət qulluğuna qəbulun test mərhələsi bir çox namizədin gözlədiyindən uzundur və bu, hazırlıq strategiyasını dəyişir.
+Sual sayı100
+Müddət3 saat (180 dəqiqə)
+Bir suala düşən orta vaxt≈1 dəqiqə 48 saniyə
+Mənbə: DİM «Namizədin yaddaş kitabçası» (08.05.2025) — «İmtahan müddəti 3 saatdır».
+
+## Vəzifə alt-qrupları
+Müsabiqə vahid deyil — vəzifələr alt-qruplara bölünür: AB, AC, BA, BB. Alt-qrup həm tələb olunan təhsil və staj səviyyəsini, həm də seçə biləcəyin vakansiyaları müəyyən edir. Ərizə verməzdən əvvəl hansı alt-qrupa aid olduğunu dəqiqləşdir — sonradan dəyişmək mümkün olmur.
+
+## 3 saat niyə vacibdir
+Uzun imtahanda əsas risk bilik deyil, diqqətin düşməsidir. İkinci saatın sonunda səhv sayı artır. Ona görə hazırlıqda 20-30 suallıq qısa məşqlərdən əlavə ən azı bir neçə tam formatda sınaq keçmək lazımdır — orqanizm 3 saatlıq diqqətə öyrəşməlidir.
+Praktik qayda: hər 30 sualdan sonra 20-30 saniyəlik fasilə ver — gözlərini ekrandan ayır, nəfəsini bərpa et. Bu, itirilən vaxtdan qat-qat çox bal qazandırır.
+
+
+## DYP imtahanında ən çox səhv edilən 10 sual — və niyə
+https://kecdim.az/bloq-dyp-10-sehv · 2026-08-18
+
+KKeçdim komandası·8 dəq oxu·18 avqust 2026
+
+Kəsilənlərin çoxu qaydanı bilmədiyi üçün yox, oxşar anlayışları qarışdırdığı üçün kəsilir. Tətbiqdəki səhv statistikasına əsasən ən çox büdrənilən mövzular — izahları ilə.
+
+## 1. «Dayanmaq» yoxsa «durmaq»?
+
+Dayanma — 5 dəqiqəyədək qısa fasilə; durma — bundan uzun. Bir çəp xətt (3.28) durmağı, iki çarpaz xətt (3.27) həm dayanmağı, həm durmağı qadağan edir: xətt artdıqca qadağa sərtləşir.
+
+## 2. Tənzimlənməyən yolayrıcında üstünlük
+
+«Sağ tərəf» qaydası: sağdan yaxınlaşana yol ver. Ən çox unudulan istisna — bərabər şərtlərdə tramvay həmişə üstündür.
+
+## 3. Yaşayış zonasında sürət
+
+Yaşayış zonası və həyət ərazilərində limit 20 km/saat — «şəhərdə 60» refleksi burada səhvə aparır.
+
+💡 Qalan 7 tələ: dəmiryolu keçidinə məsafə, sarı siqnal, əsas yol nişanının qüvvə dairəsi, ötmə istisnaları, duman işıqları, dairəvi hərəkət, arxa kəmər — hamısı tətbiqdə «Çətin suallar» dəstində, izah və təkrar sistemi ilə.
+
+
+## DYP nəzəri imtahanı: 10 sual, 15 dəqiqə, 1 səhv — necə hazırlaşmalı?
+https://kecdim.az/bloq-dyp-imtahan-formati-10-sual-15-deqiqe · 2026-10-20
+
+KKeçdim redaksiyası·6 dəq oxu·20 oktyabr 2026
+
+Format qısadır: 10 sual, 15 dəqiqə, ən çox 1 səhv. Hər sual üçün orta 1,5 dəqiqə var, amma kiçik bir səhv də nəticəni dəyişir. Ona görə diqqət sürətdən çox düzgün oxumaqdır.
+
+## Niyə bu format stresli görünür
+
+Bir səhvə qədər icazə olması hər sualı vacib edir. Amma fikirləşin: 10 sualın hamısı əsasən qaydalardan və nişanlardan gəlir — bunlar təkrarla öyrənilir.
+
+## Sualı sonuna qədər oxu
+
+Çox səhv «dayanmaq/durmaq», «yol ver/üstünlük» kimi sözləri tələsik oxumaqdan olur. Sualın sonunu və variantların tam mətnini oxu.
+
+## Vaxt bölgüsü
+
+1,5 dəqiqə/sual orta göstəricidir. Asan suallar 30-40 saniyə çəkər — bu sənə çətin suallar üçün ehtiyat vaxt qazandırır.
+
+## Hazırlıq planı
+
+Gündə 20-30 sual, səhvləri ayrıca təkrar et. Yol nişanlarını qruplarla, qaydaları isə mövzularla öyrən.
+
+## İmtahan səhəri
+
+Nəfəs məşqi + tələsmədən oxu. İlk sualda ilişsən — vaxtın 15 dəqiqə olduğunu xatırla və panika etmə.
+
+👉 Ən çox səhv edilən suallar: DYP-də 10 tələ · sürət hədləri
+
+Rəqəmlər Keçdim-də modelləşdirilən formatdır; imtahan qaydaları dəyişə bilər — qeydiyyatdan əvvəl rəsmi elanı yoxla.
+
+
+## IELTS Academic nədir: format, vaxt və hazırlıq planı
+https://kecdim.az/bloq-ielts-nedir-format-ve-hazirliq · 2026-10-20
+
+KKeçdim redaksiyası·6 dəq oxu·20 oktyabr 2026
+
+IELTS xaricdə təhsil və miqrasiya üçün ən çox tələb olunan ingilis dili imtahanlarından biridir. Akademik variant ali təhsil üçündür. Aşağıdakı format rəsmi mənbələrdə (British Council, IDP) yayımlanan ümumi quruluşdur.
+
+## Dörd bölmə
+
+Listening — 40 sual, təxminən 30 dəqiqə; audio yalnız bir dəfə səslənir. Reading — 40 sual, 60 dəqiqə, 3 uzun mətn. Writing — 2 tapşırıq, 60 dəqiqə. Speaking — üz-üzə müsahibə, 11–14 dəqiqə.
+
+## Writing tapşırıqları
+
+Task 1-də qrafik, cədvəl və ya diaqramı ən azı 150 sözlə təsvir edirsən. Task 2-də fikrini əsaslandırdığın esse yazırsan (ən azı 250 söz); Task 2 bal baxımından iki qat çəkiyə malikdir.
+
+## Ümumi vaxt
+
+Listening, Reading və Writing birlikdə təxminən 2 saat 45 dəqiqə çəkir. Speaking ayrıca keçirilir və bəzən başqa gündə ola bilər.
+
+## Hazırlıq planı
+
+Hər gün qısa Reading + lüğət təkrarı, həftədə bir Writing məşqi və Speaking üçün səsli danışıq praktikası. Task 1 üçün tendensiya ifadələri (rose, fell, remained stable, peaked) öyrən.
+
+## Ən çox edilən səhvlər
+
+Reading-də vaxtı bir mətnə sərf etmək, Listening-də cavabın yazılışını səhv köçürmək, Writing-də minimum söz sayına çatmamaq.
+
+🎯 Keçdim tezliklə IELTS üçün leksika, qrammatika və Reading məşq bölməsi əlavə edir. Rəsmi qeydiyyat və tarixlər: ielts.org
+
+Rəsmi qaydalar dəyişə bilər — qeydiyyatdan əvvəl ielts.org və ya test mərkəzinin saytına bax.
+
+
+## İmtahan günü səhər: stressiz keçirmək üçün rutin
+https://kecdim.az/bloq-imtahan-gunu-seher-rutini · 2026-10-20
+
+KKeçdim redaksiyası·5 dəq oxu·20 oktyabr 2026
+
+İmtahan səhəri yeni bir şey öyrənmə vaxtı deyil. Məqsəd sakit, vaxtında və hazır halda imtahan yerinə çatmaqdır.
+
+## Axşamdan hazırla
+
+Sənədləri, qələmi və dəvətnamədə yazılan hər şeyi axşamdan çantaya qoy. Səhər axtarışı stres yaradır, axşam hazırlığı yox.
+
+## Yola çıxma vaxtı
+
+Yolu bilirsənsə də, ehtiyat vaxt saxla — tıxac və ya axtarış yaranarsa panika etməyəsən. Gec qalmaq imtahanın ilk dəqiqələrini stresə çevirir.
+
+## Yemək və su
+
+Ağır yemək yox, adi səhər yeməyi. Çox kofe həyəcanı artıra bilər — adət etmədiyin şeyi imtahan günü sınama.
+
+## Son baxış, yeni mövzu yox
+
+Yalnız qısa qeydlərə və ya öz səhv siyahına bax. Yeni mövzuya başlamaq «bilmirəm» hissini gücləndirir.
+
+## İmtahan zalında
+
+Əvvəl nəfəs al, sonra göstərişləri oxu. İlk sualları asan olandan başla ki, rahatlıq qazanasan.
+
+## Əlavə
+
+Özünlə gəzdirdiyin bir cümlə hazırla: «Mən hazırlaşmışam, indi tək etməli olduğum şey sual-sual getməkdir.»
+
+💡 Dəvətnamədə yazılan qaydalar hər imtahan üçün fərqlidir — onu mütləq oxu.
+
+Bu yazı ümumi məsləhətdir, tibbi tövsiyə deyil. Həyəcan gündəlik həyatına ciddi mane olursa, mütəxəssisə müraciət et.
+
+
+## İmtahan həyəcanı üçün 1 dəqiqəlik nəfəs məşqi
+https://kecdim.az/bloq-imtahan-hecani-nefes-texnikasi · 2026-10-20
+
+KKeçdim redaksiyası·4 dəq oxu·20 oktyabr 2026
+
+Həyəcanlananda nəfəs səthi və sürətli olur, bu da narahatlığı artırır. Nəfəsi yavaşlatmaq ən sadə «aşağı sal» düyməsidir.
+
+## Necə edilir
+
+Burnundan 4 saniyə nəfəs al, ağzından 6 saniyə yavaş ver. 5-6 dövr təkrarla. Əsas qayda: nəfəs vermə nəfəs almadan uzun olsun.
+
+## Nə vaxt işlət
+
+İmtahan zalına girməzdən əvvəl, çətin sualda ilişəndə və sonuncu 5 dəqiqə panikasında. Diqqəti çəkmədən oturaraq edilir.
+
+## Əlavə: çiyinləri sal
+
+Nəfəs verərkən çiyinlərini və çənəni boşalt. Çox adam həyəcanda bunları gərilmiş saxlayır.
+
+## Evdə məşq et
+
+Yalnız imtahanda yox, hazırlıq zamanı da 1 dəqiqə nəfəs məşqi et — vərdiş formalaşsın ki, lazım olanda avtomatik işləsin.
+
+💡 Hazırlıq zamanı da sınaq rejimində həll et: nəfəs + vaxt məhdudiyyəti = imtahan günü üçün məşq.
+
+Bu yazı ümumi məsləhətdir, tibbi tövsiyə deyil. Həyəcan gündəlik həyatına ciddi mane olursa, mütəxəssisə müraciət et.
+
+
+## İmtahan stresini azaltmağın 7 praktik yolu
+https://kecdim.az/bloq-imtahan-stresi-azaltmaq-7-usul · 2026-10-20
+
+KKeçdim redaksiyası·6 dəq oxu·20 oktyabr 2026
+
+Həyəcan «zəiflik» deyil — beynin vacib bir şeyə hazırlaşdığını göstərir. Məqsəd həyəcanı söndürmək yox, onu idarə oluna bilən səviyyəyə salmaqdır.
+
+## 1. Qeyri-müəyyənliyi azalt
+
+Stresin böyük hissəsi «nə gözləyirəm?» sualından gəlir. İmtahanın formatını (sual sayı, vaxt, keçid şərti) öyrən. Bilinən şey qorxudan şey olmaqdan çıxır.
+
+## 2. Böyük hədəfi kiçik addımlara böl
+
+«Hər şeyi öyrənməliyəm» fikri iflic edir. Əvəzinə: bu gün 2 mövzu, 30 sual. Hər tamamlanan addım stresi azaldır.
+
+## 3. Sınaq imtahanı ver
+
+Həqiqi format və vaxtla tanış olduqca imtahan günü yeni heç nə qalmır. Sınaqda səhv etmək ucuzdur, imtahanda baha.
+
+## 4. Bədənə də baxın
+
+Yuxu, su və qısa gəzinti beyni işlək saxlayır. Son günlərdə hər şeyi qurban verib gecəni səhərə qədər oxumaq çox vaxt əks nəticə verir.
+
+## 5. Nəfəsi idarə et
+
+4 saniyə nəfəs al, 6 saniyə yavaş ver. 5-6 dövrə həyəcanlı anda sakitləşməyə kömək edir.
+
+## 6. «Fəlakət» düşüncəsini dəyiş
+
+«Kəsilsəm hər şey bitər» əvəzinə: «Kəsilsəm, səhvlərimi görüb təkrar verəcəm». Bu, ümidsizliyi plana çevirir.
+
+## 7. Müqayisə etmə
+
+Başqasının neçə saat oxuduğu sənin planını dəyişməməlidir. Öz səhv statistikana bax və zəif mövzuya vaxt ayır.
+
+💡 Keçdim-də hər sınaq sonunda zəif mövzuların siyahısı çıxır — bu, «haradan başlayım?» stresini aradan qaldırır.
+
+Bu yazı ümumi məsləhətdir, tibbi tövsiyə deyil. Həyəcan gündəlik həyatına ciddi mane olursa, mütəxəssisə müraciət et.
+
+
+## Magistratura imtahanına hazırlıq: 95 sual, 210 dəqiqə üçün strategiya
+https://kecdim.az/bloq-magistratura-95-sual-210-deqiqe · 2026-10-20
+
+KKeçdim redaksiyası·5 dəq oxu·20 oktyabr 2026
+
+Keçdim-də modelləşdirilən magistratura formatı: 95 sual, 210 dəqiqə (orta 2,2 dəqiqə/sual). Uzun imtahanın əsas düşməni vaxt yox, yorğunluqdur.
+
+## Tempo
+
+İlk saatda çox sürətlə getmək sonradan yorğunluq yaradır. Orta tempi saxla: təqribən 2 dəqiqə/sual.
+
+## Yoxlama nöqtələri
+
+Hər 30 dəqiqədən bir saatına bax: neçə sual həll etdim, neçə dəqiqə qalıb? Uyğunsuzluq varsa, tempo düzəlt.
+
+## Ən çətin suallar sonraya
+
+Uzun məsələ bir neçə sualın vaxtını apara bilər. Çətin olanı işarələ, sonra qayıt.
+
+## Enerjini qoru
+
+Su, yüngül qəlyanaltı (imtahan qaydalarına uyğun) və qısa nəfəs fasilələri 3,5 saatlıq diqqəti saxlamağa kömək edir.
+
+## Hazırlıqda
+
+Həftədə bir dəfə uzun sınaq ver: yorğunluğa öyrəşmək imtahan günü sakitliyi artırır.
+
+👉 Məntiq bölməsində vaxt itirməmək
+
+Rəqəmlər Keçdim-də modelləşdirilən formatdır; imtahan qaydaları dəyişə bilər — qeydiyyatdan əvvəl rəsmi elanı yoxla.
+
+
+## Məntiq bölməsində vaxt itirməmək: 3 sual tipi, 3 taktika
+https://kecdim.az/bloq-mentiq-taktika · 2026-08-05
+
+KKeçdim komandası·6 dəq oxu·5 avqust 2026
+
+Ardıcıllıq sualları — fərqlərin fərqinə bax: +3, +5, +7 görsən, növbəti +9-dur. 40 saniyədən çox alırsa, keç.
+Sillogizm — «bəzi» sözü tələdir: «bəzi B-lər C-dirsə», A haqqında mütləq nəticə çıxmır. Diaqram çək — 20 saniyə qazan.
+Cədvəl sualları — əvvəl sabit faktları yerləşdir, sonra dəyişənləri. Ən bahalı sual tipidir: sona saxla.
+
+💡 Buraxılış (11-ci sinif) riyaziyyatına da eyni taktikalar işləyir — ən çox çıxan 5 mövzu tətbiqin Buraxılış bölməsindədir.
+
+
+## MİQ-də 60 sual, 150 dəqiqə: vaxtı və balı necə bölmək olar
+https://kecdim.az/bloq-miq-60-sual-150-deqiqe · 2026-10-20
+
+KKeçdim redaksiyası·6 dəq oxu·20 oktyabr 2026
+
+Keçdim-də modelləşdirilən MİQ formatı: 60 sual, 150 dəqiqə. Orta hesabla 2,5 dəqiqə/sual düşür. Amma suallar eyni dəyərdə deyil.
+
+## Bal çəkisi
+
+40 ixtisas sualının hər biri 2 bal, 20 pedaqogika sualının hər biri 1 bal verir: cəmi 100 bal. Yəni ixtisas bölməsi 80 bal, pedaqogika 20 bal deməkdir.
+
+## Nəticə: ixtisasa daha çox vaxt
+
+Hər ixtisas sualı pedaqogika sualının iki qatı dəyərlidir. Vaxtı da buna uyğun böl: ixtisasa daha çox, pedaqogikaya daha qısa.
+
+## Təxmini plan
+
+İxtisas üçün təxminən 95-100 dəqiqə, pedaqogika üçün 35-40 dəqiqə, qalan 10-15 dəqiqə yoxlama üçün. Bu, təklif edilən bölgüdür, qayda deyil.
+
+## Keçid şərtləri
+
+Keçid balı və minimal şərtlər barədə ətraflı yazımız var: bal və minimum şərtləri bilmədən hazırlıq yarımçıq qalır.
+
+## Mənfi bal
+
+Səhv cavablar üçün cərimə (0,25 əmsalı) var. Təxmin etmək nə vaxt sərfəlidir — ayrıca yazıda izah olunub.
+
+👉 Keçid balı · Mənfi bal · Metodika sualları
+
+Rəqəmlər Keçdim-də modelləşdirilən formatdır; imtahan qaydaları dəyişə bilər — qeydiyyatdan əvvəl rəsmi elanı yoxla.
+
+
+## MİQ-də keçid balı: üç şərtin hamısı ödənməlidir
+https://kecdim.az/bloq-miq-kecid-bali · 2026-08-22
+
+KKeçdim komandası·5 dəq oxu·22 avqust 2026
+MİQ-in bal sistemi çoxlarının düşündüyündən sərtdir. «40 bal topladım, keçdim» fikri yanlışdır — rəsmi qaydada üç şərt var və üçü də eyni anda ödənməlidir.
+Rəsmi qayda (miq.edu.az):
+«ümumtəhsil proqramı üzrə minimun 34 bal və tədris metodikası üzrə minimum 6 bal olmaqla, ümumi 40 bal və daha yüksək nəticə göstərən namizədlər vakant yerlərin seçiminə buraxılır.»
+
+## İmtahanın quruluşu
+İxtisas (fənn) sualları40 sual × 2 bal = 80
+Tədris metodikası və təlim strategiyaları20 sual × 1 bal = 20
+Maksimum bal100
+Müddət150 dəqiqə
+Səhv cavab — ixtisas−0,5 bal
+Səhv cavab — metodika−0,25 bal
+
+## İki nümunə
+Keçir. İxtisasda 22 düz, 18 səhv → 2×22 − 0,5×18 = 35 bal (≥34 ✓). Metodikada 9 düz, 11 səhv → 9 − 0,25×11 = 6,25 bal (≥6 ✓). Ümumi 41,25 (≥40 ✓). Hər üç şərt ödənir.
+Keçmir. İxtisasda yenə 35 bal, metodikada isə 8 düz, 12 səhv → 8 − 0,25×12 = 5 bal. Ümumi 40,0 — ümumi hədd ödənir, amma metodika 6-dan aşağıdır. Namizəd keçmir.
+Yəni ixtisası mükəmməl bilib metodikanı saymamaq riskli strategiyadır: cəmi bir neçə metodika sualı bütün nəticəni ləğv edə bilər.
+
+
+## Mənfi bal: təxmin etmək nə vaxt sərfəlidir?
+https://kecdim.az/bloq-miq-menfi-bal · 2026-08-22
+
+KKeçdim komandası·4 dəq oxu·22 avqust 2026
+MİQ-də cavabsız qoyulan sual bal aparmır, səhv cavab isə aparır: ixtisasda −0,5, metodikada −0,25. Onda sual yaranır — bilmirsənsə boş qoymaq, yoxsa təxmin etmək?
+
+## Tam təsadüfi seçim
+İxtisas sualında 5 variant var. Təsadüfi seçsən, orta gözlənilən bal:
+(1/5) × (+2) + (4/5) × (−0,5) = 0,4 − 0,4 = 0
+Yəni tam təsadüfi təxmin nə qazandırır, nə itirir — sıfır. Sistem məhz belə qurulub, təsadüfi doldurmağın mənası yoxdur.
+
+## Bir variantı ata bilirsənsə
+(1/4) × (+2) + (3/4) × (−0,5) = 0,5 − 0,375 = +0,125
+Artıq müsbətdir. İki variantı atsan gözlənilən bal +0,33-ə qalxır. Nəticə: heç bir fikrin yoxdursa boş qoy; bircə variantı belə əminliklə silə bilirsənsə — cavabla.
+Metodika suallarında rəqəmlər kiçikdir (1 bal / −0,25), amma nisbət eynidir: təsadüfi seçim sıfır, eliminasiya ilə müsbət.
+Praktik məsləhət: sualı oxuyanda dərhal açıq-aşkar yanlış variantları sil. Bu vərdiş həm vaxt qazandırır, həm də təxminləri sərfəli edir.
+
+
+## Metodika sualları: kurikulumun 7 açar anlayışı
+https://kecdim.az/bloq-miq-metodika · 2026-08-08
+
+KKeçdim komandası·7 dəq oxu·8 avqust 2026
+
+Metodika blokunu «asan» sayıb sona saxlayanlar məhz orada bal itirir. Halbuki suallar məhdud anlayış dəstindən çıxır:
+
+1. Məzmun standartı — şagirdin nəyi bilməli olduğu · 2. Alt-standart — ölçülə bilən hissə · 3. Formativ — prosesi izləyir · 4. Summativ — nəticəni ölçür · 5. Diaqnostik — başlanğıc səviyyə · 6. Fəal təlim — şagird tədqiqatçı mövqeyində · 7. İnteqrasiya — fənlərarası əlaqə.
+
+💡 Ən çox qarışdırılan cüt: formativ ≠ summativ. Formativ prosesi, summativ nəticəni qiymətləndirir — sualda «davamlı izləmə» görsən, cavab formativdir.
+
+
+## Səhv dəftəri metodu: eyni səhvi ikinci dəfə etmə
+https://kecdim.az/bloq-sehv-defteri-metodu · 2026-10-20
+
+KKeçdim redaksiyası·5 dəq oxu·20 oktyabr 2026
+
+Çox adam hər gün yeni sual həll edir, amma eyni səhvləri təkrar edir. Səhv dəftəri bunun qarşısını alır.
+
+## Nə yazılır
+
+Sual, düzgün cavab və niyə səhv etdiyin: bilmirdim, qarışdırdım, tələsdim, sualı yanlış oxudum. Son hissə ən vacibdir.
+
+## Səhv növünü ayır
+
+Bilik boşluğu mövzu öyrənməklə, diqqətsizlik isə yavaş oxumaqla düzəlir. Növ bilinmədən çarə tapmaq olmur.
+
+## Təkrar cədvəli
+
+Səhvə ertəsi gün, 3 gün sonra və 1 həftə sonra qayıt. Düzgün cavabladığın sual cədvəldən çıxır.
+
+## Kağız yox, tətbiq
+
+Əl ilə yazmaq mümkündür, amma tətbiq səhv etdiyin sualları avtomatik toplayır və təkrar üçün verir.
+
+## Nəticə
+
+İki həftə sonra eyni səhvlərin sayı azalmağa başlayır — bu, stresi də azaldır, çünki irəliləyiş görünür.
+
+💡 Keçdim-də «Səhvlərim» bölməsi səhv etdiyin sualları avtomatik toplayır və təkrar verir.
+
+
+## Müəllim sertifikasiyası: 60 sual, 120 dəqiqə — plan və vaxt
+https://kecdim.az/bloq-sertifikasiya-60-sual-120-deqiqe · 2026-10-20
+
+KKeçdim redaksiyası·5 dəq oxu·20 oktyabr 2026
+
+Keçdim-də modelləşdirilən sertifikasiya imtahanı: 60 sual, 120 dəqiqə (orta 2 dəqiqə/sual), maksimum 60 bal, keçid 30 bal.
+
+## Paylanma
+
+50 sual ixtisas fənni, 10 sual tədris metodikası və təlim strategiyalarıdır. Hər sual 1 bal.
+
+## Əsas prioritet: ixtisas
+
+50 sual ixtisasdan gəldiyi üçün əsas vaxtı ora ayır. Metodika 10 sualdır, amma sistemli öyrənilərsə asan bal verir.
+
+## Vaxt
+
+Orta 2 dəqiqə/sual. İxtisas üçün təxminən 95 dəqiqə, metodika üçün 15-20 dəqiqə, sonda yoxlama üçün qalan vaxt.
+
+## Keçid xətti
+
+60 baldan 30 keçid, yəni təxminən yarı. Məqsəd 100% yox, sabit şəkildə yarıdan çoxunu toplamaqdır — bu, stresi aşağı salır.
+
+## Hazırlıq
+
+Metodika sualları kurikulumun əsas anlayışlarına söykənir. Əvvəl onları öyrən, sonra ixtisas bankı üzərində işlə.
+
+👉 Metodika sualları: 7 açar anlayış
+
+Rəqəmlər Keçdim-də modelləşdirilən formatdır; imtahan qaydaları dəyişə bilər — qeydiyyatdan əvvəl rəsmi elanı yoxla.
+
+
+## Sınaq imtahanları niyə stresi azaldır
+https://kecdim.az/bloq-sinaq-imtahan-niye-stresi-azaldir · 2026-10-20
+
+KKeçdim redaksiyası·5 dəq oxu·20 oktyabr 2026
+
+Mövzunu bilmək və imtahan formatında həll etmək fərqli bacarıqlardır. Sınaq imtahanı ikincisini məşq etdirir.
+
+## Tanış olmaq qorxunu azaldır
+
+Eyni sual sayı, eyni vaxt və eyni quruluşla həll etdikdə imtahan günü yeni heç nə olmur. Qorxu çox vaxt bilinməyəndən gəlir.
+
+## Vaxt hissi formalaşır
+
+Hər sual üçün neçə dəqiqəniz olduğunu hiss etməyə başlayırsan. Bu, imtahanda tələsik səhvlərin qarşısını alır.
+
+## Zəif mövzu görünür
+
+Nəticədə hansı mövzuda səhv etdiyini görürsən. «Hər şeyi öyrənməliyəm» əvəzinə «bu 3 mövzunu» təkrar edirsən.
+
+## Düzgün istifadə
+
+Sınaqdan sonra yalnız bal baxma: hər səhvin izahını oxu və eyni mövzudan əlavə sual həll et. Bir neçə gün sonra yenidən sınaqdan keç.
+
+## Tez-tez, qısa
+
+Həftədə bir uzun sınaq + gündə bir neçə qısa sual, çox vaxt aylıq bir böyük sınaqdan daha faydalıdır.
+
+🎯 Keçdim-də hər imtahan üçün real sual sayı, vaxt və keçid şərti ilə sınaq var.
+
+Bu yazı ümumi məsləhətdir, tibbi tövsiyə deyil. Həyəcan gündəlik həyatına ciddi mane olursa, mütəxəssisə müraciət et.
+
+
+## İmtahandan əvvəlki son 24 saat: nə etməli, nə etməməli
+https://kecdim.az/bloq-son-24-saat-plani · 2026-10-20
+
+KKeçdim redaksiyası·5 dəq oxu·20 oktyabr 2026
+
+Son 24 saatda bilik artırmaq çətindir, amma itirmək asandır — yorğunluq, yuxusuzluq və panika hesabına. Buna görə məqsəd qorumaqdır.
+
+## Nə etməli
+
+Yüngül təkrar: səhv etdiyin suallar və qısa qeydlər. Axşam sənədləri hazırla, vaxtında yat.
+
+## Nə etməməli (1): bütün gecəni oxumaq
+
+Yuxusuz beyin sualı səhv oxuyur. Bir gecənin əlavə məlumatı yuxusuzluğun zərərini kompensasiya etmir.
+
+## Nə etməməli (2): yeni mənbəyə keçmək
+
+Sonuncu gün yeni kitab/video açmaq həm çaşdırır, həm də stresi artırır.
+
+## Nə etməməli (3): başqaları ilə müqayisə
+
+Söhbətlərdə «mən 200 sual həll etdim» eşitmək sənin hazırlığını dəyişmir, yalnız əhval-ruhiyyəni pozur.
+
+## Nə etməməli (4): vaxtı sərbəst buraxmaq
+
+Planı yaz: 1-2 saat təkrar, istirahət, sənəd, yuxu. Boş vaxt narahatlığı böyüdür.
+
+## Hazırlıq siyahısı
+
+Sənədlər, ünvan, yola çıxma vaxtı, zəngli saat. Bunlar hazır olanda beyin sakitləşir.
+
+💡 Keçdim-də «Səhvlərim» bölməsi son günün ən faydalı təkrarıdır — yalnız səhv etdiyin suallar.
+
+Bu yazı ümumi məsləhətdir, tibbi tövsiyə deyil. Həyəcan gündəlik həyatına ciddi mane olursa, mütəxəssisə müraciət et.
+
+
+## Sürət hədləri: imtahanda ən çox qarışdırılan rəqəmlər
+https://kecdim.az/bloq-surucululuk-suret-hedleri · 2026-08-22
+
+KKeçdim komandası·4 dəq oxu·22 avqust 2026
+Sürücülük imtahanında sürətlə bağlı suallar demək olar həmişə olur və rəqəmlər bir-birinə oxşadığı üçün asanlıqla qarışır. Aşağıdakı cədvəl «Yol hərəkəti haqqında» Azərbaycan Respublikası Qanununun (517-IQ) 50-ci maddəsinə əsaslanır.
+
+## Yaşayış məntəqəsində
+Ümumi hədd60 km/saat
+Səlahiyyətli orqan artıra bilər, amma maksimum90 km/saat
+Yaşayış zonası və həyət ərazisi20 km/saat
+
+## Yaşayış məntəqəsindən kənarda
+Minik avtomobili · yük avtomobili ≤3,5 t — avtomagistral110 km/saat
+Minik avtomobili · yük avtomobili ≤3,5 t — digər yollar90 km/saat
+Şəhərlərarası və kiçik avtobuslar, motosikletlər — bütün yollar90 km/saat
+Digər avtobuslar · qoşqulu minik · yük >3,5 t — avtomagistral90 km/saat
+Digər avtobuslar · qoşqulu minik · yük >3,5 t — digər yollar70 km/saat
+Banında adam daşıyan yük avtomobili50 km/saat
+Yedəyində mexaniki nəqliyyat vasitəsi aparan50 km/saat
+Yadda saxlamağın asan yolu: «böyük və ya yüklü» olan hər şey bir pillə aşağı gedir. Minik 110 → böyük avtobus/ağır yük 90 → onlar adi yolda 70 → adam daşıyan ban və yedək 50.
+Diqqət: bunlar yuxarı hədlərdir. Qanun eyni maddədə sürücünün yol və hava şəraitini nəzərə almasını da tələb edir — buzlu yolda 90 km/saat qanuni hədd daxilində olsa da, qayda pozuntusudur.
+
+
+## TOEFL iBT 2026: yenilənmiş format nə dəyişdi?
+https://kecdim.az/bloq-toefl-2026-yeni-format · 2026-10-20
+
+KKeçdim redaksiyası·5 dəq oxu·20 oktyabr 2026
+
+TOEFL iBT 21 yanvar 2026-dan yenilənmiş formatda keçirilir. Mənbələr bəzi detallarda (müddət, sual sayı) fərqli rəqəmlər göstərir, ona görə dəqiq məlumat üçün ets.org saytına baxmaq lazımdır.
+
+## Əsas dəyişikliklər
+
+Reading və Listening bölmələri adaptivdir, yəni çətinlik cavablarına görə dəyişir. Speaking və Writing adaptiv deyil. Bölmə sıralaması Reading → Listening → Writing → Speaking kimi göstərilir.
+
+## Yeni qiymətləndirmə
+
+Hər bölmə 1–6 şkalası ilə, 0,5 addımla qiymətləndirilir. Ümumi nəticə dörd bölmənin ortasıdır. İki illik keçid dövründə köhnə 0–120 şkalasına uyğun bal da verilə bilər.
+
+## Writing və Speaking tapşırıqları
+
+Writing-də cümlə qurmaq (Build a Sentence), e-poçt yazmaq və akademik müzakirədə iştirak kimi tapşırıqlar var. Speaking-də təkrar etmə və müsahibə tipli suallar bildirilir.
+
+## Necə hazırlaşmalı
+
+Akademik leksika, qrammatik quruluşlar və qısa mətnləri sürətlə anlamaq üzərində işlə. E-poçt və müzakirə yazılarında nəzakətli, aydın ifadələr öyrən.
+
+## Mənbələr fərqlənir
+
+Rəqəmlər (müddət, sual sayı) müxtəlif saytlarda uyğun gəlmir. Rəsmi qaydalara həmişə ets.org-dan baxın.
+
+📝 Keçdim TOEFL üçün Vocabulary, Grammar, Reading və Writing dili məşqlərini tezliklə təqdim edəcək.
+
+Format haqqında məlumat ümumi xarakter daşıyır; dəqiq məlumat üçün ets.org saytına müraciət et.
+
+
+## TR-YÖS nədir? Türkiyədə təhsil üçün imtahan haqqında əsaslar
+https://kecdim.az/bloq-tr-yos-azerbaycanli-telebe · 2026-10-20
+
+KKeçdim redaksiyası·5 dəq oxu·20 oktyabr 2026
+
+TR-YÖS — Türkiyə universitetlərinə xarici tələbə kimi daxil olmaq istəyənlərin verdiyi mərkəzi imtahandır. Aşağıdakı məlumatlar ümumi mənbələrə əsaslanır; son və dəqiq qayda ÖSYM-in cari kılavuzundadır.
+
+## Quruluş
+
+Bir sıra mənbələr imtahanın 80 sualdan və 100 dəqiqədən ibarət olduğunu bildirir: Sayısal Yetenek və Temel Matematik hissələri (hər biri 40 sual). İmtahan bir neçə dildə təqdim olunur.
+
+## Mənfi bal
+
+Bəzi mənbələr yanlış cavab üçün 1/4 cərimə tətbiq edildiyini göstərir. Bunu ÖSYM kılavuzundan yoxlamaq lazımdır.
+
+## Hansı mövzular
+
+Ədədi qabiliyyət (ardıcıllıq, faiz, sürət-vaxt), tənliklər, funksiyalar, həndəsə və ehtimal ən çox rast gəlinən mövzulardır.
+
+## Hazırlıq
+
+Sürətli hesablama bacarığı və vaxt idarəsi əsas rol oynayır. Gündəlik qısa məşq həllindən sonra tam sınaq tövsiyə olunur.
+
+## Rəsmi mənbə
+
+Tarixlər, qeydiyyat və qaydalar üçün ÖSYM-in saytına (osym.gov.tr) baxın.
+
+📐 Keçdim tezliklə TR-YÖS üçün Sayısal Yetenek və Temel Matematik məşqlərini əlavə edir.
+
+Qaydalar və tarixlər dəyişə bilər — həmişə ÖSYM-in rəsmi elanını yoxla.
+
+
+## Azərbaycanlılar üçün Türk dili imtahanına hazırlıq: nələrə diqqət etməli?
+https://kecdim.az/bloq-turk-dili-sinaq-hazirligi · 2026-10-20
+
+KKeçdim redaksiyası·5 dəq oxu·20 oktyabr 2026
+
+Azərbaycan və Türkiyə türkcəsi oğuz qrupuna aiddir və çox oxşardır. Elə buna görə də səhvlər tez-tez yaxın görünən amma fərqli qaydalardan yaranır.
+
+## Sait uyğunluğu
+
+Hər iki dildə sait uyğunluğu var, lakin ərəb-fars mənşəli sözlərdə pozulur (kalem, kitap). Bunları ayrıca əzbərləmək lazımdır.
+
+## Samit yumuşalması
+
+Türkiyə türkcəsində «ağaç → ağacı», «kitap → kitabı» kimi dəyişmələr geniş yayılıb. Bu, yazı qaydalarında ən çox səhv edilən yerlərdən biridir.
+
+## Bufer samitləri
+
+Saitlə bitən sözlərdən sonra «y» (sinemaya, öğrenciyim), «s», «n» bufer samitləri işlənir. Hansı şəkilçidə hansı bufer lazımdır, qaydaya əsasən öyrənilir.
+
+## Söz seçimi
+
+Bəzi sözlər iki variantda müxtəlif mənaya malikdir. Sinonim və antonim cütlərini kontekstdə öyrən.
+
+## Məşq
+
+Hər gün qısa qrammatika sualları və paraqraf oxuma məşqi. Səhvləri qeyd edib təkrar et.
+
+🇹🇷 Keçdim tezliklə Türk dili (TÖMER) üçün qrammatika, leksika və paraqraf məşqləri təqdim edəcək.
+
+Bu yazı ümumi hazırlıq məsləhətidir; konkret imtahan formatı üçün müvafiq mərkəzin rəsmi saytına bax.
+
+
+## İmtahan günü vaxtı necə bölməli: sual-vaxt düsturu
+https://kecdim.az/bloq-vaxt-bolgusu · 2026-08-01
+
+KKeçdim komandası·3 dəq oxu·1 avqust 2026
+
+Baza düstur: qapalı suala 1:30, açığa 2:00, esseyə 30:00. Ümumi vaxtın 10%-ini sona saxla — işarələnmiş suallara qayıtmaq üçün.
+
+## «Əvvəl asanlar» taktikası
+
+İlk keçiddə yalnız 30 saniyəyə həll olunanları cavabla, qalanını işarələ. Bu, 2 şey qazandırır: zəmanətli ballar yığılır və beynin «çətin» suallara arxa planda hazırlaşır. İkinci keçiddə işarələnmişlərə qayıt.
+
+💡 Nə vaxt işləmir: sıra ilə cavablanmalı bloklu imtahanlarda (bəzi DQ blokları) — orada blok daxilində tətbiq et.
+
+
+## Yol nişanlarını yadda saxlamağın asan yolu: qruplarla öyrən
+https://kecdim.az/bloq-yol-nisanlari · 2026-08-15
+
+K
+Keçdim komandası·5 dəq oxu·15 avqust 2026
+
+Nişanları tək-tək əzbərləmək ən yavaş yoldur. Beyin siyahını yox, sistemi yadda saxlayır. DYP imtahanındakı bütün nişanlar cəmi bir neçə vizual qrupa bölünür — qrupu tanısan, heç görmədiyin nişanın belə mənasını çıxara bilirsən.
+
+## Üç əsas forma, üç əsas məna
+
+Qırmızı haşiyəli dairə — qadağa. Mavi dairə — əmr: göstərilən hərəkət icbaridir. Qırmızı haşiyəli üçbucaq — xəbərdarlıq: təhlükə irəlidədir, sürəti azalt.
+
+💡 Qayda: xətt sayı artdıqca qadağa sərtləşir — bir çəp xətt (3.28) durmağı, iki çarpaz xətt (3.27) həm dayanmağı, həm durmağı qadağan edir.
+
+## Bunu necə məşq etməli?
+
+Hər gün bir qrupdan 10 sual həll et və səhvlərini izahla oxu. Keçdim səhv etdiyin nişanları avtomatik təkrar siyahısına yığır — 3-4 günə zəif qrupun bağlanır.
+
+
+## İmtahan öncəsi yuxu: niyə «gecə oxu» çox vaxt əks təsir edir
+https://kecdim.az/bloq-yuxu-ve-imtahan · 2026-10-20
+
+KKeçdim redaksiyası·4 dəq oxu·20 oktyabr 2026
+
+Hazırlığın son həftəsində ən asan, amma ən çox atlanan addım yuxudur. Yaxşı yatmış beyin həm oxuyur, həm də xatırlayır.
+
+## Niyə yuxu vacibdir
+
+Yuxu zamanı beyin gün ərzində öyrəndiklərini təşkil edir. Yuxusuz isə diqqət, oxuma sürəti və qərar vermə pisləşir.
+
+## Son həftə planı
+
+Hər gün təxminən eyni saatda yat və qalx. Bir neçə gün əvvəldən rejimə düşmək imtahan səhəri qalxmağı asanlaşdırır.
+
+## Yatmazdan əvvəl
+
+Yatmazdan 1 saat əvvəl telefonu və yeni məlumatı azalt. Yüngül təkrar və ya gəzinti daha yaxşıdır.
+
+## Yata bilmirsənsə
+
+Panika etmə: bir gecə pis yatmaq imtahanı məhv etmir. Nəfəs məşqi et, yatağa uzan və dincəl. İmtahandan əvvəlki gecə hamı pis yatır.
+
+## İmtahandan əvvəl
+
+İki-üç gün planlı yuxu bir gecəlik gec yatmadan daha əhəmiyyətlidir. Rejimi son günə saxlama.
+
+⏰ Axşam yoxlama siyahısı: sənədlər hazır, zəngli saat quraşdırılıb, yol aydındır.
+
+Bu yazı ümumi məsləhətdir, tibbi tövsiyə deyil. Həyəcan gündəlik həyatına ciddi mane olursa, mütəxəssisə müraciət et.

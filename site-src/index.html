@@ -19,7 +19,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="/img/hero-3d.webp">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[
-{"@type":"Organization","@id":"https://kecdim.az/#org","name":"Keçdim","legalName":"PROTECH SOLUTIONS GROUP, MMC","url":"https://kecdim.az/","logo":"https://kecdim.az/img/app-icon-180.png","email":"info@pro-tech.az","telephone":"+994993695333","parentOrganization":{"@type":"Organization","name":"Protech","url":"https://pro-tech.az"}},
+{"@type":"Organization","@id":"https://kecdim.az/#org","name":"Keçdim","legalName":"PROTECH SOLUTIONS GROUP, MMC","url":"https://kecdim.az/","logo":{"@type":"ImageObject","url":"https://kecdim.az/img/app-icon-180.png","width":180,"height":180},"sameAs":["https://www.instagram.com/kecdimapp/", "https://apps.apple.com/az/app/ke%C3%A7dim/id6793411739", "https://play.google.com/store/apps/details?id=az.kecdim"],"email":"info@pro-tech.az","telephone":"+994993695333","parentOrganization":{"@type":"Organization","name":"Protech","url":"https://pro-tech.az"}},
+{"@type":"WebSite","@id":"https://kecdim.az/#website","url":"https://kecdim.az/","name":"Keçdim","inLanguage":"az","publisher":{"@id":"https://kecdim.az/#org"}},
 {"@type":"MobileApplication","name":"Keçdim","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","inLanguage":"az","offers":{"@type":"Offer","price":"0","priceCurrency":"AZN"},"publisher":{"@id":"https://kecdim.az/#org"},"downloadUrl":["https://apps.apple.com/az/app/ke%C3%A7dim/id6793411739","https://play.google.com/store/apps/details?id=az.kecdim"]},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Keçdim rəsmi tətbiqdirmi?","acceptedAnswer":{"@type":"Answer","text":"Xeyr. Keçdim müstəqil hazırlıq tətbiqidir və DİM, Dövlət Yol Polisi və ya digər dövlət qurumlarını təmsil etmir. Suallar və formatlar rəsmi mənbələrə əsasən hazırlanır."}},
@@ -137,7 +138,7 @@ details p{margin:0 0 20px;color:#3A4641}
 /* FOOTER */
 footer{background:#0B1A12;color:#C9D6CE;padding:70px 0 34px;margin-top:110px}
 .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1fr;gap:34px}
-footer h4{font:700 13px Inter;letter-spacing:.08em;text-transform:uppercase;color:#7EE2A4;margin:0 0 14px}
+footer h3{font:700 13px Inter;letter-spacing:.08em;text-transform:uppercase;color:#7EE2A4;margin:0 0 14px}
 footer a{display:block;padding:5px 0;font-size:15px;color:#C9D6CE}footer a:hover{color:#fff}
 footer .logo{color:#fff;margin-bottom:14px}footer .about{font-size:15px;max-width:320px}
 .legal{border-top:1px solid rgba(255,255,255,.1);margin-top:46px;padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13.5px;color:#8FA398}
@@ -154,7 +155,7 @@ section{padding:76px 0}.exams,.posts,.steps,.plans,.opts{grid-template-columns:1
 <header class="nav" id="nav"><div class="wrap">
   <a href="/" class="logo" aria-label="Keçdim ana səhifə"><img src="/img/app-icon.svg" alt="" width="36" height="36">Keçdim</a>
   <nav class="nav-links" aria-label="Əsas menyu">
-    <a href="#imtahanlar">İmtahanlar</a><a href="#sual">Sual nümunəsi</a><a href="#xususiyyetler">Xüsusiyyətlər</a><a href="#qiymet">Qiymət</a><a href="/bloq.html">Bloq</a><a href="#faq">Sual-cavab</a>
+    <a href="#imtahanlar">İmtahanlar</a><a href="#sual">Sual nümunəsi</a><a href="#xususiyyetler">Xüsusiyyətlər</a><a href="#qiymet">Qiymət</a><a href="/bloq">Bloq</a><a href="#faq">Sual-cavab</a>
   </nav>
   <a class="btn btn-p" href="#yukle">Tətbiqi yüklə</a>
   <button class="burger" aria-label="Menyu" onclick="document.getElementById('nav').classList.toggle('open')"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1C2321" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
@@ -261,26 +262,26 @@ section{padding:76px 0}.exams,.posts,.steps,.plans,.opts{grid-template-columns:1
       <a class="btn btn-w" href="#yukle">Tətbiqi yüklə</a></div>
     <div class="plan"><h3>Keçdim+ · 1 ay</h3><div class="price">5.99 ₼</div><div class="per">qısa hazırlıq üçün</div>
       <ul class="ticks"><li>Bütün Keçdim+ imkanları</li><li>Bütün {{EXAM_N}} imtahan</li></ul>
-      <a class="btn btn-w" href="/plus.html">Seç</a></div>
+      <a class="btn btn-w" href="/plus">Seç</a></div>
     <div class="plan hi"><span class="tag">TÖVSİYƏ OLUNAN</span><h3>Keçdim+ · 3 ay</h3><div class="price">14.99 ₼</div><div class="per">ayda təxminən 5 ₼</div>
       <ul class="ticks"><li>Bütün {{EXAM_N}} imtahanda limitsiz tam sınaq</li><li>Bölmə üzrə detallı hesabat</li><li>Sınaq tarixçəsinin tam arxivi</li><li>Reklamsız istifadə</li></ul>
-      <a class="btn btn-p" href="/plus.html">Keçdim+ al</a></div>
+      <a class="btn btn-p" href="/plus">Keçdim+ al</a></div>
     <div class="plan"><h3>Keçdim+ · 1 il</h3><div class="price">35.99 ₼</div><div class="per">ayda təxminən 3 ₼</div>
       <ul class="ticks"><li>Bütün Keçdim+ imkanları</li><li>Bir neçə imtahana ardıcıl hazırlıq</li></ul>
-      <a class="btn btn-w" href="/plus.html">Seç</a></div>
+      <a class="btn btn-w" href="/plus">Seç</a></div>
   </div>
-  <p class="pay-note">Saytda — bank kartı (Visa / Mastercard) ilə birdəfəlik paket, ödəniş Kapital Bank üzərindən, avtomatik yenilənmir. Tətbiqdə — App Store / Google Play abunəsi, mağaza hesabından idarə olunur. Qiymətlər ₼ ilə, ƏDV daxil. <a href="/odenis.html" style="color:var(--cta);font-weight:600">Abunə və ödəniş şərtləri</a></p>
+  <p class="pay-note">Saytda — bank kartı (Visa / Mastercard) ilə birdəfəlik paket, ödəniş Kapital Bank üzərindən, avtomatik yenilənmir. Tətbiqdə — App Store / Google Play abunəsi, mağaza hesabından idarə olunur. Qiymətlər ₼ ilə, ƏDV daxil. <a href="/odenis" style="color:var(--cta);font-weight:600">Abunə və ödəniş şərtləri</a></p>
 </div></section>
 
 <!-- BLOG -->
 <section style="padding-top:0"><div class="wrap">
   <div class="sec-h"><span class="eyebrow">Bloq</span><h2>İmtahandan əvvəl oxu</h2></div>
   <div class="posts">
-    <a class="post" href="/bloq-dyp-10-sehv.html"><span class="k" style="color:#A16207">Sürücülük</span><h3>DYP imtahanında ən çox səhv edilən 10 sual — və niyə</h3><span>Oxu →</span></a>
-    <a class="post" href="/bloq-miq-kecid-bali.html"><span class="k" style="color:var(--miq)">MİQ</span><h3>MİQ-də keçid balı: üç şərtin hamısı ödənməlidir</h3><span>Oxu →</span></a>
-    <a class="post" href="/bloq-araliqli-tekrar-nedir.html"><span class="k" style="color:var(--cta)">Metod</span><h3>Aralıqlı təkrar nədir və niyə işləyir?</h3><span>Oxu →</span></a>
+    <a class="post" href="/bloq-dyp-10-sehv"><span class="k" style="color:#A16207">Sürücülük</span><h3>DYP imtahanında ən çox səhv edilən 10 sual — və niyə</h3><span>Oxu →</span></a>
+    <a class="post" href="/bloq-miq-kecid-bali"><span class="k" style="color:var(--miq)">MİQ</span><h3>MİQ-də keçid balı: üç şərtin hamısı ödənməlidir</h3><span>Oxu →</span></a>
+    <a class="post" href="/bloq-araliqli-tekrar-nedir"><span class="k" style="color:var(--cta)">Metod</span><h3>Aralıqlı təkrar nədir və niyə işləyir?</h3><span>Oxu →</span></a>
   </div>
-  <div style="text-align:center;margin-top:30px"><a class="btn btn-w" href="/bloq.html">Bütün yazılar</a></div>
+  <div style="text-align:center;margin-top:30px"><a class="btn btn-w" href="/bloq">Bütün yazılar</a></div>
 </div></section>
 
 <!-- FAQ -->
@@ -291,10 +292,10 @@ section{padding:76px 0}.exams,.posts,.steps,.plans,.opts{grid-template-columns:1
     <details><summary>Sürücülük nəzəri imtahanı necədir?</summary><p>10 sual, 15 dəqiqə; ən çox 1 səhvə icazə var — keçmək üçün ən azı 9 düz cavab lazımdır. Keçdim-in sınaqları eyni formatdadır.</p></details>
     <details><summary>Qeydiyyat lazımdırmı?</summary><p>Xeyr. Tətbiqi yüklə və dərhal başla. Hesab yalnız nəticəni başqa cihaza köçürmək və ya Keçdim+ almaq üçün lazımdır.</p></details>
     <details><summary>Pulsuz versiyada nə var?</summary><p>Gündəlik pulsuz suallar, səhvlərin limitsiz təkrarı, imtahan təqvimi və xatırlatmalar, yol nişanları kataloqu.</p></details>
-    <details><summary>Keçdim+ nə qədərdir və necə alınır?</summary><p>1 ay — 5.99 ₼, 3 ay — 14.99 ₼, 1 il — 35.99 ₼. Saytda bank kartı ilə birdəfəlik paket (<a href="/plus.html" style="color:var(--cta)">Keçdim+ al</a>), tətbiqdə isə App Store / Google Play abunəsi kimi.</p></details>
+    <details><summary>Keçdim+ nə qədərdir və necə alınır?</summary><p>1 ay — 5.99 ₼, 3 ay — 14.99 ₼, 1 il — 35.99 ₼. Saytda bank kartı ilə birdəfəlik paket (<a href="/plus" style="color:var(--cta)">Keçdim+ al</a>), tətbiqdə isə App Store / Google Play abunəsi kimi.</p></details>
     <details><summary>İnternetsiz işləyirmi?</summary><p>Bəli. Sualları internetsiz həll edə bilərsən, nəticələr qoşulanda sinxronlaşır.</p></details>
     <details><summary>Sualda səhv görsəm nə edim?</summary><p>Sual ekranında «Səhv bildir» düyməsini bas və ya <a href="mailto:info@pro-tech.az" style="color:var(--cta)">info@pro-tech.az</a> ünvanına yaz — redaktorlarımız yoxlayıb düzəldir.</p></details>
-    <details><summary>Hesabımı və məlumatlarımı necə silə bilərəm?</summary><p><a href="/privacy.html#hesab-silme" style="color:var(--cta)">Məxfilik siyasətində</a> göstərilən qaydada — e-poçtla müraciət etməklə.</p></details>
+    <details><summary>Hesabımı və məlumatlarımı necə silə bilərəm?</summary><p><a href="/privacy#hesab-silme" style="color:var(--cta)">Məxfilik siyasətində</a> göstərilən qaydada — e-poçtla müraciət etməklə.</p></details>
   </div>
 </div></section>
 
@@ -312,10 +313,10 @@ section{padding:76px 0}.exams,.posts,.steps,.plans,.opts{grid-template-columns:1
 <footer><div class="wrap">
   <div class="fgrid">
     <div><a href="/" class="logo"><img src="/img/app-icon.svg" alt="" width="36" height="36">Keçdim</a><p class="about">Azərbaycanın əsas imtahanlarına hazırlıq platforması — sürücülük, Dövlət qulluğu, MİQ, sertifikasiya, magistratura, buraxılış, taksi, IELTS, TOEFL və TR-YÖS.</p></div>
-    <div><h4>Məhsul</h4><a href="#imtahanlar">İmtahanlar</a><a href="#sual">Sual nümunəsi</a><a href="#xususiyyetler">Xüsusiyyətlər</a><a href="#qiymet">Qiymət</a><a href="/plus.html">Keçdim+ al</a></div>
-    <div><h4>Yüklə</h4><a href="{{APPLE:site_footer}}" rel="noopener">App Store</a><a href="{{PLAY:site_footer}}" rel="noopener">Google Play</a><a href="/bloq.html">Bloq</a></div>
-    <div><h4>Hüquqi</h4><a href="/privacy.html">Məxfilik siyasəti</a><a href="/terms.html">İstifadə şərtləri</a><a href="/odenis.html">Abunə və ödəniş</a><a href="/support.html">Dəstək</a></div>
-    <div><h4>Əlaqə</h4><a href="mailto:info@pro-tech.az">info@pro-tech.az</a><a href="tel:+994993695333">099 369 53 33</a><a href="https://pro-tech.az" rel="noopener">pro-tech.az</a></div>
+    <div><h3>Məhsul</h3><a href="#imtahanlar">İmtahanlar</a><a href="#sual">Sual nümunəsi</a><a href="#xususiyyetler">Xüsusiyyətlər</a><a href="#qiymet">Qiymət</a><a href="/plus">Keçdim+ al</a><a href="/yol-nisanlari">Yol nişanları</a><a href="/nisan-ferqleri">Nişan fərqləri</a><a href="/movzular">Mövzular</a></div>
+    <div><h3>Yüklə</h3><a href="{{APPLE:site_footer}}" rel="noopener">App Store</a><a href="{{PLAY:site_footer}}" rel="noopener">Google Play</a><a href="/bloq">Bloq</a></div>
+    <div><h3>Hüquqi</h3><a href="/privacy">Məxfilik siyasəti</a><a href="/terms">İstifadə şərtləri</a><a href="/odenis">Abunə və ödəniş</a><a href="/support">Dəstək</a></div>
+    <div><h3>Əlaqə</h3><a href="mailto:info@pro-tech.az">info@pro-tech.az</a><a href="tel:+994993695333">099 369 53 33</a><a href="https://pro-tech.az" rel="noopener">pro-tech.az</a></div>
   </div>
   <div class="legal"><span>© 2026 PROTECH SOLUTIONS GROUP, MMC. Keçdim — Protech məhsuludur.</span><span>Keçdim müstəqil hazırlıq tətbiqidir — DİM, DYP və dövlət qurumları ilə rəsmi əlaqəsi yoxdur.</span></div>
 </div></footer>

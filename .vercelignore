@@ -5,3 +5,5 @@ ga-qos.sh
 .buildlogs/
 CNAME
 __pycache__/
+site-src/
+fonts/ranges.json

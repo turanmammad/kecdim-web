@@ -39,6 +39,14 @@ if not SRC.exists():
 OUT = Path(__file__).resolve().parent
 SITE = "https://kecdim.az"
 
+
+def clean_path(name: str) -> str:
+    """Fayl adı → təmiz URL yolu (Vercel cleanUrls:true; `.html` 308 ilə atılır, ona görə
+    canonical/sitemap/daxili linklər həmişə təmiz formada olmalıdır)."""
+    if name in ("index.html", "", "/"):
+        return "/"
+    return "/" + (name[:-5] if name.endswith(".html") else name)
+
 # ── Google Analytics 4 ──────────────────────────────────────────────────────
 # 🔴 Keçdim üçün GA4 mülkiyyəti HƏLƏ YOXDUR. 22.08.2026-da yaratmağa cəhd edildi:
 #   • `ai-agent-office@ai-agent-office-492519` SA GA hesablarını GÖRÜR
@@ -176,9 +184,9 @@ PAGES = {
 # ── link çevirmələri ────────────────────────────────────────────────────────
 LINKS = {
     "Keçdim Landing.dc.html": "/",
-    "Keçdim Bloq.dc.html": "/bloq.html",
-    "https://kecdim.az/privacy": "/privacy.html",
-    "https://kecdim.az/terms": "/terms.html",
+    "Keçdim Bloq.dc.html": "/bloq",
+    "https://kecdim.az/privacy": "/privacy",
+    "https://kecdim.az/terms": "/terms",
 }
 
 RESPONSIVE = """
@@ -241,7 +249,7 @@ def convert(src_name: str) -> str:
     for old, new in sorted(LINKS.items(), key=lambda kv: -len(kv[0])):
         body = body.replace(f'href="{old}"', f'href="{new}"')
         body = body.replace(f'href="{old}#', f'href="{new}#')
-    body = re.sub(r'href="bloq-([a-z0-9-]+)\.dc\.html"', r'href="/bloq-\1.html"', body)
+    body = re.sub(r'href="bloq-([a-z0-9-]+)\.dc\.html"', r'href="/bloq-\1"', body)
     # «/#yukle» kimi qalıqları düzəlt
     body = body.replace('href="/#', 'href="/#')
 
@@ -286,7 +294,7 @@ def convert(src_name: str) -> str:
                    f'target="_blank" rel="noopener"{mm.group(1)}',
         body, flags=re.S)
 
-    canonical = SITE + ("/" if out_name == "index.html" else "/" + out_name)
+    canonical = SITE + clean_path(out_name)
     ld = ""
     if kind == "article":
         ld = (
@@ -538,11 +546,11 @@ def build_new_posts():
             'font:600 14px Inter;color:#15803D;flex:none">Tətbiqi yüklə</a></div>'
             "</div></div></div>")
         inner = nav + '<div style="max-width:1120px;margin:0 auto;padding:28px 32px 0">' \
-                '<a href="/bloq.html" style="font:600 14px Inter,sans-serif;color:#16A34A">' \
+                '<a href="/bloq" style="font:600 14px Inter,sans-serif;color:#16A34A">' \
                 "‹ Bütün məqalələr</a></div>" + art + foot
         for old, new in sorted(LINKS.items(), key=lambda kv: -len(kv[0])):
             inner = inner.replace(f'href="{old}"', f'href="{new}"').replace(f'href="{old}#', f'href="{new}#')
-        inner = re.sub(r'href="bloq-([a-z0-9-]+)\.dc\.html"', r'href="/bloq-\1.html"', inner)
+        inner = re.sub(r'href="bloq-([a-z0-9-]+)\.dc\.html"', r'href="/bloq-\1"', inner)
 
         out = f"bloq-{post['slug']}.html"
         canonical = SITE + "/" + out
@@ -628,7 +636,7 @@ def inject_related():
             '<div style="font:700 15px Manrope,sans-serif;margin:0 0 12px">Oxşar yazılar</div>'
             f'<div style="display:grid;gap:10px">{cards}</div>'
             '<div style="margin-top:14px;font:500 13px Inter,sans-serif">'
-            '<a href="/bloq.html">← Bütün yazılar</a> · <a href="/#yukle">Keçdim-i yüklə</a></div>'
+            '<a href="/bloq">← Bütün yazılar</a> · <a href="/#yukle">Keçdim-i yüklə</a></div>'
             '</section>')
         html = html.replace("</body>", block + "\n</body>")
         f.write_text(html, encoding="utf-8")
@@ -645,7 +653,7 @@ def inject_index_cards():
     cards, rows = "", ""
     for p in NEW_POSTS:
         cards += (
-            f'<a href="/bloq-{p["slug"]}.html" style="background:#FFFFFF;border-radius:20px;'
+            f'<a href="/bloq-{p["slug"]}" style="background:#FFFFFF;border-radius:20px;'
             'overflow:hidden;box-shadow:0 2px 12px rgba(28,35,33,.06);color:#1C2321;'
             'display:flex;flex-direction:column">\n'
             f'<div style="height:150px;background:{p["tint"]};display:flex;align-items:center;'
@@ -657,7 +665,7 @@ def inject_index_cards():
             f'<div style="font:500 12px Inter;color:#9AA49D;margin-top:auto">{p["read"]} oxu · {p["date_short"]}</div>\n'
             "</div>\n</a>\n")
         rows += (
-            f'<a href="/bloq-{p["slug"]}.html" style="display:flex;align-items:center;gap:18px;'
+            f'<a href="/bloq-{p["slug"]}" style="display:flex;align-items:center;gap:18px;'
             'padding:18px 0;border-bottom:1px solid #F0F2EE;color:#1C2321">\n'
             f'<span style="width:118px;flex:none;font:600 10.5px Inter,sans-serif;color:{p["cat_color"]};'
             f'letter-spacing:.5px">{p["cat"]}</span>\n'
@@ -727,7 +735,7 @@ def fix_pricing():
          "(Visa / Mastercard) ilə mümkün olacaq. Qiymətlər Azərbaycan manatı (₼) ilədir, ƏDV daxildir.</div>",
          "<div style=\"font:600 14px Inter;color:#1C2321\">Keçdim+ necə alınır?</div>\n"
          + PLUS_HOWTO_HTML + "\n"
-         "<a href=\"/plus.html\" style=\"display:inline-flex;align-items:center;justify-content:center;height:44px;"
+         "<a href=\"/plus\" style=\"display:inline-flex;align-items:center;justify-content:center;height:44px;"
          "padding:0 22px;background:#16A34A;border-radius:12px;font:600 14px Inter;color:#FFFFFF;margin-top:14px\">Keçdim+ al</a>"),
     ]
     n = 0
@@ -811,7 +819,7 @@ MOBILE_CSS = """
 @media (max-width:720px){
   [style*="padding:16px 32px;display:flex;align-items:center;gap:36px"]{gap:14px!important;padding:12px 16px!important}
   [style*="display:flex;gap:26px;font:500 14px Inter;margin-left:auto"]{gap:14px!important}
-  [style*="display:flex;gap:26px;font:500 14px Inter;margin-left:auto"]>a:not([href="/bloq.html"]){display:none}
+  [style*="display:flex;gap:26px;font:500 14px Inter;margin-left:auto"]>a:not([href="/bloq"]){display:none}
 }
 @media (max-width:420px){
   [style*="padding:16px 32px;display:flex;align-items:center;gap:36px"]>[style*="font:800 24px Manrope"]{font-size:21px!important}
@@ -969,12 +977,19 @@ Sual bazası: {questions} sual. Formatlar Keçdim-də modelləşdirilir; rəsmi 
 ## Əsas səhifələr
 
 - [Ana səhifə]({site}/): imtahanlar, xüsusiyyətlər, qiymət
-- [Keçdim+ al]({site}/plus.html): saytda kartla birdəfəlik alış
-- [Abunə və ödəniş şərtləri]({site}/odenis.html)
-- [İstifadə şərtləri]({site}/terms.html)
-- [Məxfilik siyasəti]({site}/privacy.html)
-- [Dəstək]({site}/support.html)
-- [Bloq]({site}/bloq.html)
+- [Abunə və ödəniş şərtləri]({site}/odenis)
+- [İstifadə şərtləri]({site}/terms)
+- [Məxfilik siyasəti]({site}/privacy)
+- [Dəstək]({site}/support)
+- [Bloq]({site}/bloq)
+
+Keçdim+ saytda bank kartı ilə kecdim.az/plus ünvanında alınır (ödəniş səhifəsi, indekslənmir).
+
+## Bilik bazası
+
+- [Yol nişanları]({site}/yol-nisanlari): {signs} nişan, {groups} qrup, şəkillərlə
+- [Nişan fərqləri]({site}/nisan-ferqleri): {pairs} qarışan nişan cütü və fərq izahı
+- [İmtahan mövzuları]({site}/movzular): {topics} mövzu bələdçisi, izahlı nümunə suallar
 
 ## Tətbiq
 
@@ -984,6 +999,10 @@ Sual bazası: {questions} sual. Formatlar Keçdim-də modelləşdirilir; rəsmi 
 ## Bloq yazıları
 
 {posts}
+
+## Daha ətraflı
+
+- [llms-full.txt]({site}/llms-full.txt): imtahan formatları, nişan kataloqu, fərqlər, mövzular və bloq yazılarının tam mətni
 """
 
 # plus_plans cədvəlinin 03.11.2026 canlı dəyərləri (db: code, title, months, price_azn).
@@ -996,41 +1015,25 @@ def write_llms_txt():
         t = f.read_text(encoding="utf-8")
         m = re.search(r"<title>(.*?)(?:\s*\|\s*Keçdim)?</title>", t, re.S)
         title = html.unescape(m.group(1).strip()) if m else f.stem
-        posts.append(f"- [{title}]({SITE}/{f.name})")
+        posts.append(f"- [{title}]({SITE}/{f.stem})")
     exams = "\n".join(f"- [{e['title']}]({SITE}/imtahanlar/{e['slug']}) — {e['rule']}" for e in EXAMS)
+    import sys
+    sys.path.insert(0, str(OUT / "tools"))
+    import llms_full
+    kb = llms_full.counts()
     body = LLMS_TXT.format(exams=exams, n=EXAM_N, questions=QUESTIONS_LABEL, plans=PLUS_PLANS_TEXT, site=SITE,
-                           apple=APP_STORE, play=PLAY_STORE, posts="\n".join(posts))
+                           apple=APP_STORE, play=PLAY_STORE, posts="\n".join(posts), **kb)
     (OUT / "llms.txt").write_text(body, encoding="utf-8")
+    llms_full.write(EXAMS, QUESTIONS_LABEL, PLUS_PLANS_TEXT, APP_STORE, PLAY_STORE)
     return len(posts)
 
 
-# Sitemap-a düşən statik səhifələr (bloq yazıları qovluqdan avtomatik yığılır).
-# 🔴 confirmed.html / odenis-netice.html QƏSDƏN yoxdur — axın səhifələridir.
-SITEMAP_STATIC = ["plus.html", "odenis.html", "privacy.html", "support.html", "terms.html"]
-
-
 def write_sitemap():
-    # 🔴 03.11.2026: əvvəl siyahı yalnız PAGES + NEW_POSTS-dan qurulurdu — tools/gen_posts.py
-    # ilə əlavə olunan 20 yazı və plus.html ora düşmürdü. İndi bloq-*.html faylları
-    # qovluqdan yığılır.
-    urls = [SITE + "/", SITE + "/bloq.html"] \
-        + [SITE + "/" + f.name for f in sorted(OUT.glob("bloq-*.html"))] \
-        + [SITE + "/" + n for n in SITEMAP_STATIC if (OUT / n).exists()] \
-        + [f"{SITE}/imtahanlar/{e['slug']}" for e in EXAMS if (OUT / "imtahanlar" / f"{e['slug']}.html").exists()]
-    # 🔴 `lastmod` (04.09.2026): tarix faylın ÖZ dəyişmə vaxtındandır — uydurulmur.
-    def _lastmod(u: str) -> str:
-        last = u.rsplit("/", 1)[-1] or "index.html"
-        f = OUT / "imtahanlar" / (last + ".html") if "/imtahanlar/" in u else OUT / last
-        if not f.exists():
-            f = OUT / "index.html"
-        return dt.datetime.fromtimestamp(f.stat().st_mtime, dt.timezone.utc).date().isoformat()
-
-    sm = ('<?xml version="1.0" encoding="UTF-8"?>\n'
-          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-          + "".join(f"  <url><loc>{u}</loc><lastmod>{_lastmod(u)}</lastmod></url>\n" for u in urls)
-          + "</urlset>\n")
-    (OUT / "sitemap.xml").write_text(sm, encoding="utf-8")
-    return len(urls)
+    """tools/seo.py: təmiz URL-lər, real lastmod (blog = məqalə tarixi, qalanı = əsl məzmun commit-i)."""
+    import sys
+    sys.path.insert(0, str(OUT / "tools"))
+    import seo
+    return seo.write_sitemap()
 
 
 def inject_ga_static():
@@ -1129,21 +1132,21 @@ EXAMS = [
     dict(slug="surucululuk-dyp", id="driving", title="Sürücülük · DYP", accent="#F5B800",
          img=("3d-car.webp", 480, 362, "3D oyuncaq maşın"), fmt=["10 sual", "15 dəqiqə", "ən çox 1 səhv"],
          desc="Yol nişanları, nişanlanma, üstünlük, dayanma və durma, ilk tibbi yardım — hər sualın qayda istinadı ilə izahı.",
-         blog=("bloq-dyp-10-sehv.html", "DYP imtahanında ən çox səhv edilən 10 sual"),
+         blog=("bloq-dyp-10-sehv", "DYP imtahanında ən çox səhv edilən 10 sual"),
          sections=[("Yol hərəkəti qaydaları", 10, None)], bank=500,
          rule="10 sual, 15 dəqiqə; ən çox 1 səhvə icazə var (keçmək üçün ən azı 9 düz cavab).",
          variants=None),
     dict(slug="dovlet-qulluqu", id="civil_service", title="Dövlət Qulluğu", accent="#0D9488",
          img=("3d-gov.webp", 453, 480, "3D dövlət binası"), fmt=["100 sual", "180 dəqiqə", "AB · AC · BA · BB"],
          desc="Qanunvericilik, məntiq, informatika və dil — alt-qrupuna uyğun sual bazası və fənlər üzrə hesabat.",
-         blog=("bloq-dq-alt-qruplar.html", "Dövlət Qulluğu alt-qrupları arasında fərq"),
+         blog=("bloq-dq-alt-qruplar", "Dövlət Qulluğu alt-qrupları arasında fərq"),
          sections=[("Qanunvericilik", 40, None), ("Məntiq", 30, None), ("İnformasiya texnologiyaları", 15, None), ("Azərbaycan dili", 15, None)],
          bank=1200, rule="100 sual, 180 dəqiqə. Sual bölgüsü bütün qruplarda eynidir.",
          variants=("Qrup", ["AB qrupu", "AC qrupu", "BA qrupu — rəhbər vəzifələr", "BB qrupu — icraçı vəzifələr"])),
     dict(slug="miq", id="miq", title="MİQ · Müəllim", accent="#4F46E5",
          img=("3d-easel.webp", 250, 480, "3D müəllim lövhəsi"), fmt=["60 sual", "150 dəqiqə", "keçid 40 bal"],
          desc="İxtisas və metodika blokları ayrıca — keçid üçün hər iki şərtə nə qədər yaxın olduğunu görürsən.",
-         blog=("bloq-miq-kecid-bali.html", "MİQ-də keçid balı"),
+         blog=("bloq-miq-kecid-bali", "MİQ-də keçid balı"),
          sections=[("İxtisas fənni", 40, "hər sual 2 bal, ən azı 34 bal"), ("Tədris metodikası və təlim strategiyaları", 20, "hər sual 1 bal, ən azı 6 bal")],
          bank=2200, rule="60 sual, 150 dəqiqə; maksimum 100 bal, keçid 40 bal (ixtisas bölməsində ≥34, metodikada ≥6).",
          variants=("İxtisas", ["Təsviri incəsənət", "Azərbaycan dili və ədəbiyyatı", "Biologiya", "Kimya", "İngilis dili", "Fransız dili",
@@ -1152,14 +1155,14 @@ EXAMS = [
     dict(slug="magistratura", id="masters", title="Magistratura", accent="#65A30D",
          img=("3d-cap.webp", 480, 253, "3D məzun papağı"), fmt=["95 sual", "210 dəqiqə"],
          desc="Məntiq, informatika və xarici dil — vaxtı bloklara bölməyi sınaqlarda məşq edirsən.",
-         blog=("bloq-magistratura-95-sual-210-deqiqe.html", "95 sual üçün strategiya"),
+         blog=("bloq-magistratura-95-sual-210-deqiqe", "95 sual üçün strategiya"),
          sections=[("Məntiq", 50, None), ("İnformatika", 25, None), ("Xarici dil", 20, None)], bank=190,
          bank_note="Xarici dil bankı. Məntiq və informatika Dövlət Qulluğu ilə paylaşılan bankdan gəlir.",
          rule="95 sual, 210 dəqiqə (3 saat 30 dəqiqə).", variants=("Dil", ["İngilis dili"])),
     dict(slug="sertifikasiya", id="sertifikasiya", title="Müəllim sertifikasiyası", accent="#0891B2",
          img=("3d-medal.webp", 251, 480, "3D medal"), fmt=["60 sual", "120 dəqiqə", "keçid 30 bal"],
          desc="Fənn bilikləri və metodika üzrə sınaqlar, zəif mövzular üzrə avtomatik məşq.",
-         blog=("bloq-sertifikasiya-60-sual-120-deqiqe.html", "Sertifikasiya: plan və vaxt bölgüsü"),
+         blog=("bloq-sertifikasiya-60-sual-120-deqiqe", "Sertifikasiya: plan və vaxt bölgüsü"),
          sections=[("İxtisas fənni", 50, None), ("Tədris metodikası və təlim strategiyaları", 10, None)], bank=None,
          bank_note="İxtisas və metodika sualları MİQ bankı ilə paylaşılır.",
          rule="60 sual, 120 dəqiqə; maksimum 60 bal, keçid 30 bal.",
@@ -1167,7 +1170,7 @@ EXAMS = [
     dict(slug="buraxilis", id="buraxilis", title="Buraxılış — 11-ci sinif", accent="#DB2777",
          img=("3d-books.webp", 480, 374, "3D kitab yığını"), fmt=["56 sual", "180 dəqiqə", "3 fənn"],
          desc="Azərbaycan dili, riyaziyyat və xarici dil — DİM buraxılış formatında tam sınaqlar.",
-         blog=("bloq-buraxilis-56-sual-180-deqiqe.html", "56 sual üzrə plan"),
+         blog=("bloq-buraxilis-56-sual-180-deqiqe", "56 sual üzrə plan"),
          sections=[("Azərbaycan dili", 20, None), ("Xarici dil (ingilis)", 23, None), ("Riyaziyyat", 13, None)], bank=370,
          rule="56 sual, 180 dəqiqə (3 saat), 3 fənn.", variants=None),
     dict(slug="taksi", id="taxi", title="Taksi sürücüsü · DİM", accent="#CA8A04",
@@ -1179,19 +1182,19 @@ EXAMS = [
     dict(slug="ielts", id="ielts", title="IELTS hazırlığı", accent="#0EA5E9",
          img=("3d-books.webp", 480, 374, "3D kitab yığını"), fmt=["20 sual", "25 dəqiqə", "tətbiqdə sınaq formatı"],
          desc="Oxu və akademik lüğət məşqi: Academic Vocabulary & Grammar və Reading sualları.",
-         blog=("bloq-ielts-nedir-format-ve-hazirliq.html", "IELTS Academic nədir: format, vaxt və hazırlıq planı"),
+         blog=("bloq-ielts-nedir-format-ve-hazirliq", "IELTS Academic nədir: format, vaxt və hazırlıq planı"),
          sections=[("Academic Vocabulary & Grammar", 14, None), ("Reading", 6, None)], bank=100,
          rule="Tətbiqdəki məşq sınağı: 20 sual, 25 dəqiqə. Bu, rəsmi IELTS imtahanının formatı deyil.", variants=None),
     dict(slug="toefl", id="toefl", title="TOEFL hazırlığı", accent="#7C3AED",
          img=("3d-cap.webp", 480, 253, "3D məzun papağı"), fmt=["16 sual", "20 dəqiqə", "tətbiqdə sınaq formatı"],
          desc="2026 formatı: oxu və cümlə qurma. Vocabulary & Grammar, Reading, Writing & format bölmələri.",
-         blog=("bloq-toefl-2026-yeni-format.html", "TOEFL iBT 2026: yenilənmiş format nə dəyişdi?"),
+         blog=("bloq-toefl-2026-yeni-format", "TOEFL iBT 2026: yenilənmiş format nə dəyişdi?"),
          sections=[("Vocabulary & Grammar", 8, None), ("Reading", 4, None), ("Writing & format", 4, None)], bank=90,
          rule="Tətbiqdəki məşq sınağı: 16 sual, 20 dəqiqə. Bu, rəsmi TOEFL imtahanının formatı deyil.", variants=None),
     dict(slug="tr-yos", id="yos", title="TR-YÖS hazırlığı", accent="#DC2626",
          img=("3d-easel.webp", 250, 480, "3D lövhə"), fmt=["24 sual", "30 dəqiqə", "tətbiqdə sınaq formatı"],
          desc="Sayısal Yetenek və Temel Matematik bölmələri üzrə sınaq.",
-         blog=("bloq-tr-yos-azerbaycanli-telebe.html", "TR-YÖS: Azərbaycanlı tələbə üçün"),
+         blog=("bloq-tr-yos-azerbaycanli-telebe", "TR-YÖS: Azərbaycanlı tələbə üçün"),
          sections=[("Sayısal Yetenek", 12, None), ("Temel Matematik", 12, None)], bank=130,
          rule="Tətbiqdəki məşq sınağı: 24 sual, 30 dəqiqə. Bu, rəsmi YÖS imtahanının formatı deyil.", variants=None),
 ]
@@ -1238,6 +1241,25 @@ def _resolve_store(t: str) -> str:
     return re.sub(r"\{\{PLAY:([a-z_0-9]+)\}\}", lambda m: html.escape(store_url("play", m.group(1))), t)
 
 
+def landing_shell() -> dict:
+    """Landing-in CSS/menyu/altlıq/CTA-sı — bilik bazası səhifələri (tools/kb_pages.py) eyni dizaynı işlədir."""
+    src = LANDING_SRC.read_text(encoding="utf-8")
+    fix = lambda s: re.sub(r'href="#([a-z]+)"', r'href="/#\1"', s)
+    ga = ""
+    if GA_ID:
+        ga = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
+              '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());'
+              f'gtag("config","{GA_ID}",{{"anonymize_ip":true,"allow_google_signals":false}});'
+              'document.addEventListener("click",function(e){var a=e.target.closest("a");if(!a)return;var h=a.href||"";'
+              'if(/apps\\.apple\\.com|play\\.google\\.com/.test(h))gtag("event","app_click",{store:/apple/.test(h)?"apple":"play",placement:(h.match(/site_[a-z_]+/)||[""])[0]});});</script>\n')
+    stores = "".join(m.group(0) for m in re.finditer(r'<a class="store" href="\{\{(?:APPLE|PLAY):site_hero\}\}".*?</a>', src, re.S))
+    return {"css": re.search(r"<style>(.*?)</style>", src, re.S).group(1), "exam_css": EXAM_PAGE_CSS,
+            "nav": fix(re.search(r'<header class="nav".*?</header>', src, re.S).group(0)),
+            "foot": fix(re.search(r"<footer>.*?</footer>", src, re.S).group(0)),
+            "cta": re.search(r"<!-- CTA -->(.*?)<!-- FOOTER -->", src, re.S).group(1),
+            "stores": stores, "ga": ga, "resolve": _resolve_store}
+
+
 def build_exam_pages() -> int:
     """`imtahanlar/<slug>.html` — hər imtahana ayrıca səhifə (cleanUrls → /imtahanlar/<slug>).
     Dizayn (CSS, menyu, altlıq) `site-src/index.html`-dən götürülür, rəqəmlər EXAMS cədvəlindən."""
@@ -1277,14 +1299,20 @@ def build_exam_pages() -> int:
         blog = ""
         if e.get("blog"):
             blog = f'<p class="ex-note">Əlaqəli yazı: <a href="/{e["blog"][0]}" style="color:var(--cta);font-weight:600">{html.escape(e["blog"][1])} →</a></p>'
+        import sys as _sys
+        _sys.path.insert(0, str(OUT / "tools"))
+        import kb_pages as _kb
+        import seo as _seo
+        kb_links = _kb.exam_links_html(e["slug"])
         others = "".join(f'<a href="/imtahanlar/{o["slug"]}">{html.escape(o["title"])}</a>' for o in EXAMS if o is not e)
         ld = json.dumps({"@context": "https://schema.org", "@graph": [
             {"@type": "WebPage", "@id": url, "url": url, "name": title, "inLanguage": "az", "description": descr,
-             "isPartOf": {"@type": "WebSite", "name": "Keçdim", "url": SITE + "/"}},
+             "isPartOf": {"@id": SITE + "/#website"}, "publisher": {"@id": SITE + "/#org"}},
             {"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Keçdim", "item": SITE + "/"},
                 {"@type": "ListItem", "position": 2, "name": "İmtahanlar", "item": SITE + "/#imtahanlar"},
-                {"@type": "ListItem", "position": 3, "name": e["title"], "item": url}]}]}, ensure_ascii=False)
+                {"@type": "ListItem", "position": 3, "name": e["title"], "item": url}]},
+            _seo.org_node(), _seo.website_node()]}, ensure_ascii=False)
         ga = ""
         if GA_ID:
             ga = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
@@ -1334,6 +1362,7 @@ def build_exam_pages() -> int:
   {bank}
 </div></section>
 {('<section class="ex-sec"><div class="wrap">' + var + '</div></section>') if var else ''}
+{kb_links}
 <section class="ex-sec"><div class="wrap">{blog}
   <p class="ex-note">Keçdim müstəqil hazırlıq tətbiqidir — DİM, DYP və dövlət qurumları ilə rəsmi əlaqəsi yoxdur. Rəsmi qaydalar dəyişə bilər; yekun mənbə həmişə müvafiq qurumun sənədidir.</p>
   <h2 style="margin-top:28px">Digər imtahanlar</h2><div class="ex-others">{others}</div>
@@ -1369,8 +1398,16 @@ def post() -> None:
     st = inject_store_links()
     fa = fix_audit()      # audit: kontrast + dayanma/durma + ƏN POPULYAR
     mb = inject_mobile_css()
+    # 🔴 02.12.2026 (SEO Faza 1+2): bilik bazası səhifələri → texniki SEO keçidi → sitemap/llms (bu SIRA ilə)
+    import sys
+    sys.path.insert(0, str(OUT / "tools"))
+    import kb_pages, seo
+    kbr = kb_pages.build_all(landing_shell(), EXAMS)
+    sr = seo.run_all()
+    seo.write_robots()
     nurl = write_sitemap()
     nl = write_llms_txt()
+    print(f"   + bilik bazası: {kbr['files']} fayl · SEO keçidi: {sr['changed']}/{sr['pages']} səhifə dəyişdi")
     # IndexNow açarı — Bing/Yandex-ə yeni URL-ləri dərhal bildirmək üçün.
     # 🔴 Google IndexNow-u DƏSTƏKLƏMİR (onun sitemap ping-i də 2023-də ləğv olundu),
     # ona görə Google tərəfi Search Console ilə gedir.
@@ -1382,9 +1419,6 @@ def post() -> None:
         (OUT / GOOGLE_VERIFY_FILE).write_text(
             f"google-site-verification: {GOOGLE_VERIFY_FILE}\n", encoding="utf-8")
         print(f"   + GSC doğrulama faylı: {GOOGLE_VERIFY_FILE}")
-
-    (OUT / "robots.txt").write_text(
-        f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
 
     print(f"   + qiymət bloku: {px} əvəzləmə · fakt düzəlişi: {fx} əvəzləmə")
     print(f"   + klik ölçməsi yeniləndi: {ck} səhifə · bloq mağaza linkləri: {st} səhifə")

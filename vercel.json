@@ -6,5 +6,29 @@
     { "source": "/:path(.*)", "has": [{ "type": "host", "value": "www.kecdim.az" }], "destination": "https://kecdim.az/:path", "permanent": true },
     { "source": "/plus", "has": [{ "type": "host", "value": "kecdim.az" }], "destination": "https://kecdim.pro-tech.az/plus", "permanent": false },
     { "source": "/:path((?!plus|confirmed).*)", "has": [{ "type": "host", "value": "kecdim.pro-tech.az" }], "destination": "https://kecdim.az/:path", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Strict-Transport-Security", "value": "max-age=31536000; includeSubDomains" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), payment=(self)" }
+      ]
+    },
+    {
+      "source": "/fonts/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    },
+    {
+      "source": "/img/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=86400" }]
+    },
+    {
+      "source": "/(favicon.svg|favicon-32.png|apple-touch-icon.png|og-image.png)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=86400" }]
+    }
   ]
 }
