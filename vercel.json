@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/:path(.*)", "has": [{ "type": "host", "value": "www.kecdim.az" }], "destination": "https://kecdim.az/:path", "permanent": true },
+    { "source": "/plus", "has": [{ "type": "host", "value": "kecdim.az" }], "destination": "https://kecdim.pro-tech.az/plus", "permanent": false },
+    { "source": "/:path((?!plus|confirmed).*)", "has": [{ "type": "host", "value": "kecdim.pro-tech.az" }], "destination": "https://kecdim.az/:path", "permanent": true }
+  ]
+}

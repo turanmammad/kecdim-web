@@ -1,0 +1,7 @@
+*.md
+build.py
+tools/
+ga-qos.sh
+.buildlogs/
+CNAME
+__pycache__/
