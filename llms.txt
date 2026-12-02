@@ -5,14 +5,18 @@
 > Keçdim müstəqil hazırlıq tətbiqidir — DİM, DYP və dövlət qurumları ilə rəsmi əlaqəsi yoxdur.
 > Məhsul sahibi: Protech (PROTECH SOLUTIONS GROUP, MMC), Bakı.
 
-## İmtahanlar (tətbiqdəki sınaq formatı)
+## İmtahanlar (10 imtahan, tətbiqdəki sınaq formatı)
 
-- Sürücülük · DYP nəzəri imtahanı — 10 sual, 15 dəqiqə, ən çox 1 səhv
-- Dövlət Qulluğu — 100 sual, 3 saat; qanunvericilik, məntiq, informatika, Azərbaycan dili
-- MİQ (müəllimlərin işə qəbulu) — 60 sual, 150 dəqiqə; ixtisas + tədris metodikası; keçid 40 bal (ixtisas ≥34, metodika ≥6)
-- Müəllim sertifikasiyası — 60 sual, 120 dəqiqə; keçid 30 bal
-- Magistratura — 95 sual, 3 saat 30 dəqiqə; məntiq, informatika, xarici dil (qapalı test sualları)
-- Buraxılış (11-ci sinif) — 56 sual, 3 saat; Azərbaycan dili, xarici dil, riyaziyyat
+- [Sürücülük · DYP](https://kecdim.az/imtahanlar/surucululuk-dyp) — 10 sual, 15 dəqiqə; ən çox 1 səhvə icazə var (keçmək üçün ən azı 9 düz cavab).
+- [Dövlət Qulluğu](https://kecdim.az/imtahanlar/dovlet-qulluqu) — 100 sual, 180 dəqiqə. Sual bölgüsü bütün qruplarda eynidir.
+- [MİQ · Müəllim](https://kecdim.az/imtahanlar/miq) — 60 sual, 150 dəqiqə; maksimum 100 bal, keçid 40 bal (ixtisas bölməsində ≥34, metodikada ≥6).
+- [Magistratura](https://kecdim.az/imtahanlar/magistratura) — 95 sual, 210 dəqiqə (3 saat 30 dəqiqə).
+- [Müəllim sertifikasiyası](https://kecdim.az/imtahanlar/sertifikasiya) — 60 sual, 120 dəqiqə; maksimum 60 bal, keçid 30 bal.
+- [Buraxılış — 11-ci sinif](https://kecdim.az/imtahanlar/buraxilis) — 56 sual, 180 dəqiqə (3 saat), 3 fənn.
+- [Taksi sürücüsü · DİM](https://kecdim.az/imtahanlar/taksi) — 20 sual, 60 dəqiqə; maksimum 20 bal, keçid 10 bal.
+- [IELTS hazırlığı](https://kecdim.az/imtahanlar/ielts) — Tətbiqdəki məşq sınağı: 20 sual, 25 dəqiqə. Bu, rəsmi IELTS imtahanının formatı deyil.
+- [TOEFL hazırlığı](https://kecdim.az/imtahanlar/toefl) — Tətbiqdəki məşq sınağı: 16 sual, 20 dəqiqə. Bu, rəsmi TOEFL imtahanının formatı deyil.
+- [TR-YÖS hazırlığı](https://kecdim.az/imtahanlar/tr-yos) — Tətbiqdəki məşq sınağı: 24 sual, 30 dəqiqə. Bu, rəsmi YÖS imtahanının formatı deyil.
 
 Sual bazası: 5 000+ sual. Formatlar Keçdim-də modelləşdirilir; rəsmi qaydalar dəyişə bilər.
 
