@@ -33,7 +33,7 @@
 :root{--g:#16A34A;--cta:#15803D;--deep:#166534;--night:#0F3D24;--ink:#1C2321;--mut:#5B6661;--paper:#FAFAF7;--line:#E3E7E1;--tint:#E8F6ED;--sun:#F5B841;
 --dq:#0F766E;--miq:#B45309;--cert:#7C3AED;--mag:#BE185D;--bur:#4F46E5;--r:22px;--max:1200px}
 *{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}body{margin:0;font:400 17px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}img{max-width:100%;height:auto;display:block}
 h1,h2,h3{font-family:Manrope,Inter,sans-serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font:700 13px Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--cta)}
@@ -47,7 +47,7 @@ h1,h2,h3{font-family:Manrope,Inter,sans-serif;letter-spacing:-.02em;margin:0;tex
 .nav{position:sticky;top:0;z-index:50;background:rgba(250,250,247,.86);backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid rgba(28,35,33,.07)}
 .nav .wrap{display:flex;align-items:center;gap:28px;height:72px}
 .logo{display:flex;align-items:center;gap:10px;font:800 22px Manrope;letter-spacing:-.02em}.logo img{width:36px;height:36px;border-radius:9px}
-.nav-links{display:flex;gap:24px;margin-left:auto;font:500 15px Inter;color:#3A4641}.nav-links a:hover{color:var(--cta)}
+.nav-links{display:flex;gap:24px;margin-left:auto;font:500 15px Inter;color:#3A4641}.nav-links a{padding:12px 0}.nav-links a:hover{color:var(--cta)}
 .nav .btn{height:44px;padding:0 18px;font-size:15px}
 .burger{display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;align-items:center;justify-content:center}
 /* HERO */
@@ -73,7 +73,7 @@ section{padding:110px 0}.sec-h{max-width:760px;margin:0 auto 56px;text-align:cen
 .exam:hover{transform:translateY(-4px);box-shadow:0 24px 50px rgba(16,60,35,.12)}
 .exam .art{height:150px;display:flex;align-items:flex-end;justify-content:flex-start;margin-bottom:18px}.exam .art img{height:140px;width:auto;object-fit:contain}
 .exam h3{font-size:23px}.exam .fmt{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 14px}.exam .fmt span{font:600 13px Inter;padding:5px 10px;border-radius:999px;background:var(--tint);color:var(--deep)}
-.exam p{color:var(--mut);font-size:15.5px;margin:0 0 16px;flex:1}.exam a.more{font:600 15px Inter;color:var(--cta)}.exam a.more:hover{text-decoration:underline}
+.exam p{color:var(--mut);font-size:15.5px;margin:0 0 16px;flex:1}.exam a.more{display:inline-block;padding:12px 0 2px;font:600 15px Inter;color:var(--cta)}.exam a.more:hover{text-decoration:underline}
 .exam .bar{position:absolute;left:0;top:0;right:0;height:5px}
 .soon{margin-top:30px;background:#fff;border:1px dashed #C9D1CB;border-radius:var(--r);padding:22px 26px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
 .soon b{font:700 14px Inter;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin-right:6px}.soon span{font:600 14px Inter;padding:7px 12px;border-radius:999px;background:#F1F3EF}
@@ -101,8 +101,8 @@ section{padding:110px 0}.sec-h{max-width:760px;margin:0 auto 56px;text-align:cen
 /* FEATURES */
 .feat{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;margin-bottom:110px}.feat:last-child{margin-bottom:0}
 .feat.rev .ph{order:2}.feat .ph{position:relative;display:flex;justify-content:center}
-.feat .ph img.phone{width:330px;position:relative}
-.feat .ph img.prop{position:absolute;z-index:2;width:170px;filter:drop-shadow(0 18px 24px rgba(16,60,35,.25))}
+.feat .ph img.phone{width:310px;position:relative;filter:drop-shadow(0 30px 40px rgba(16,60,35,.22)) drop-shadow(0 6px 10px rgba(16,60,35,.12))}
+.feat .ph img.prop{position:absolute;z-index:2;max-width:140px;width:170px;filter:drop-shadow(0 18px 24px rgba(16,60,35,.25))}
 .feat .ph .blob{position:absolute;inset:8% 6%;border-radius:40px;background:radial-gradient(closest-side,#D6EFDD,rgba(214,239,221,0))}
 .feat h3{font-size:clamp(28px,3vw,40px);line-height:1.12;margin:12px 0 16px}.feat p{color:var(--mut);font-size:18px;margin:0 0 18px}
 .ticks{list-style:none;padding:0;margin:0;display:grid;gap:10px}.ticks li{display:flex;gap:12px;align-items:flex-start;font-size:16px}
@@ -113,12 +113,12 @@ section{padding:110px 0}.sec-h{max-width:760px;margin:0 auto 56px;text-align:cen
 .ipad img{border-radius:22px;box-shadow:0 40px 90px rgba(0,0,0,.45);border:10px solid #0B0F0D}
 .kbd{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.kbd span{font:600 14px Inter;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
 /* PRICING */
-.plans{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:22px;align-items:stretch}
-.plan{background:#fff;border:1px solid var(--line);border-radius:26px;padding:32px;display:flex;flex-direction:column}
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:stretch}
+.plan{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px 24px;display:flex;flex-direction:column}
 .plan.hi{border:2px solid var(--cta);box-shadow:0 30px 60px rgba(21,128,61,.16);position:relative}
-.plan .tag{position:absolute;top:-14px;left:32px;background:var(--cta);color:#fff;font:700 12px Inter;letter-spacing:.08em;padding:6px 12px;border-radius:999px}
-.plan h3{font-size:20px}.plan .price{font:800 46px Manrope;margin:14px 0 2px;letter-spacing:-.02em}.plan .price small{font:500 16px Inter;color:var(--mut)}
-.plan .per{color:var(--mut);font-size:14px;margin-bottom:18px}.plan .ticks{margin-bottom:26px;flex:1}
+.plan .tag{position:absolute;top:-14px;left:24px;background:var(--cta);color:#fff;font:700 12px Inter;letter-spacing:.08em;padding:6px 12px;border-radius:999px}
+.plan h3{font-size:20px}.plan .price{font:800 40px Manrope;margin:14px 0 2px;letter-spacing:-.02em}.plan .price small{font:500 16px Inter;color:var(--mut)}
+.plan .per{color:var(--mut);font-size:14px;margin-bottom:18px}.plan .ticks{margin-bottom:26px;flex:1;align-content:start}
 .plan .alt{display:grid;gap:10px;margin-bottom:22px}.plan .alt div{display:flex;justify-content:space-between;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font:600 15px Inter}
 .pay-note{max-width:860px;margin:28px auto 0;font-size:14.5px;color:var(--mut);text-align:center}
 /* BLOG */
@@ -133,7 +133,7 @@ summary:after{content:"+";font:500 26px Inter;color:var(--cta);line-height:1}det
 details p{margin:0 0 20px;color:#3A4641}
 /* CTA */
 .cta{background:radial-gradient(80% 120% at 80% 30%,#1E9A4E 0%,#15803D 45%,#0F4A28 100%);color:#fff;border-radius:32px;padding:64px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;overflow:hidden;position:relative}
-.cta h2{font-size:clamp(32px,3.6vw,48px);line-height:1.08}.cta p{color:#DDF1E3;font-size:19px;margin:16px 0 28px}.cta img{width:100%;max-width:360px;margin-left:auto}
+.cta h2{font-size:clamp(32px,3.6vw,48px);line-height:1.08}.cta p{color:#DDF1E3;font-size:19px;margin:16px 0 28px}.cta img{width:100%;max-width:300px;margin:0 auto;align-self:center}
 /* FOOTER */
 footer{background:#0B1A12;color:#C9D6CE;padding:70px 0 34px;margin-top:110px}
 .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1fr;gap:34px}
@@ -143,7 +143,8 @@ footer .logo{color:#fff;margin-bottom:14px}footer .about{font-size:15px;max-widt
 .legal{border-top:1px solid rgba(255,255,255,.1);margin-top:46px;padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13.5px;color:#8FA398}
 /* RESPONSIVE */
 @media (max-width:1000px){.hero .wrap,.quiz,.feat,.ipad .wrap,.cta{grid-template-columns:1fr}.hero-art{margin:0}.exams,.posts,.steps,.plans{grid-template-columns:1fr 1fr}.feat.rev .ph{order:0}.fgrid{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}}
-@media (max-width:760px){.nav-links,.nav .btn{display:none}.burger{display:flex}.nav.open .nav-links{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:#fff;padding:20px 28px;border-bottom:1px solid var(--line)}
+@media (max-width:1100px){.feat .ph img.prop{display:none}.hero-art{margin-right:0}}
+@media (max-width:760px){.plan.hi{order:-1}.quiz>*,.opt{min-width:0}.opt span:last-child{text-align:center;line-height:1.25}.opts{grid-template-columns:1fr 1fr!important;gap:10px}.cmp{flex-direction:column;gap:8px}.opt svg{width:64px;height:64px}.opt{font-size:13px;padding:34px 8px 12px}.opt .k{width:24px;height:24px;left:8px;top:8px;font-size:12px}.exam .art{height:110px}.exam .art img{height:100px}.feat .ph{order:2!important}.feat{gap:28px;margin-bottom:76px}.fgrid>div:first-child{grid-column:1/-1}.quiz h3{font-size:22px}.nav-links,.nav .btn{display:none}.burger{display:flex}.nav.open .nav-links{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:#fff;padding:20px 28px;border-bottom:1px solid var(--line)}
 section{padding:76px 0}.exams,.posts,.steps,.plans,.opts{grid-template-columns:1fr}.quiz{padding:24px}.cta{padding:36px 26px}.cta img{max-width:180px;margin:0 auto}.ipad img{border-width:6px;border-radius:16px}.feat .ph img.phone{width:270px}.feat .ph img.prop{width:120px}.hero .wrap{padding-top:44px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -178,7 +179,7 @@ section{padding:76px 0}.exams,.posts,.steps,.plans,.opts{grid-template-columns:1
 </div>
 <div class="wrap"><div class="stats">
   <div class="stat"><b>6</b><span>imtahan bir tətbiqdə</span></div><div class="stat"><b>2 300+</b><span>izahlı sual</span></div>
-  <div class="stat"><b>100%</b><span>real imtahan formatı</span></div><div class="stat"><b>0 ₼</b><span>ilə başla</span></div>
+  <div class="stat"><b>Oflayn</b><span>internetsiz də işləyir</span></div><div class="stat"><b>0 ₼</b><span>ilə başla</span></div>
 </div></div></section>
 
 <div class="trust"><div class="wrap">
@@ -247,16 +248,16 @@ section{padding:76px 0}.exams,.posts,.steps,.plans,.opts{grid-template-columns:1
 
 <!-- FEATURES -->
 <section id="xususiyyetler" style="padding-top:20px"><div class="wrap">
-  <div class="feat"><div class="ph"><div class="blob"></div><img class="phone" src="/img/phone-explain.webp" alt="Tətbiqdə səhv cavabın izahı ekranı" loading="lazy" width="620" height="1301"><img class="prop" src="/img/3d-sign328.webp" alt="" style="left:2%;bottom:6%" loading="lazy"></div>
+  <div class="feat"><div class="ph"><div class="blob"></div><img class="phone" src="/img/phone-explain.webp" alt="Tətbiqdə səhv cavabın izahı ekranı" loading="lazy" width="620" height="1290"><img class="prop" src="/img/3d-sign328.webp" alt="" style="left:calc(50% - 315px);bottom:10%;width:140px" loading="lazy"></div>
     <div><span class="eyebrow">Hər səhvin izahı</span><h3>Cavabı əzbərləmirsən — niyəsini başa düşürsən</h3><p>Səhv cavabdan sonra qısa izah, qayda istinadı və oxşar nişanların müqayisəsi.</p>
     <ul class="ticks"><li>Hər sualda mənbə və qayda istinadı</li><li>Qarışdırılan nişanların yan-yana müqayisəsi</li><li>Səhv bildir — redaktorlarımız yoxlayır</li></ul></div></div>
-  <div class="feat rev"><div class="ph"><div class="blob"></div><img class="phone" src="/img/phone-review.webp" alt="Ağıllı təkrar ekranı" loading="lazy" width="620" height="1301"><img class="prop" src="/img/3d-books.webp" alt="" style="right:0;top:8%" loading="lazy"></div>
+  <div class="feat rev"><div class="ph"><div class="blob"></div><img class="phone" src="/img/phone-review.webp" alt="Ağıllı təkrar ekranı" loading="lazy" width="620" height="1290"><img class="prop" src="/img/3d-books.webp" alt="" style="right:calc(50% - 315px);top:12%;width:140px" loading="lazy"></div>
     <div><span class="eyebrow">Ağıllı təkrar</span><h3>Səhvlərin unudulmaq üzrə olanda geri qayıdır</h3><p>Aralıqlı təkrar metodu: sual 1, 3, 7 və 16 gün sonra yenidən qarşına çıxır — 5 nöqtə dolanda mənimsənilmiş sayılır.</p>
     <ul class="ticks"><li>Bu gün, gələcək və mənimsənilmiş — üç siyahı</li><li>Gündə 2–3 dəqiqəlik təkrar</li><li>Pulsuz versiyada da limitsiz</li></ul></div></div>
-  <div class="feat"><div class="ph"><div class="blob"></div><img class="phone" src="/img/phone-stats.webp" alt="Statistika ekranı" loading="lazy" width="620" height="1301"><img class="prop" src="/img/3d-medal.webp" alt="" style="left:4%;top:10%;width:130px" loading="lazy"></div>
+  <div class="feat"><div class="ph"><div class="blob"></div><img class="phone" src="/img/phone-stats.webp" alt="Statistika ekranı" loading="lazy" width="620" height="1290"><img class="prop" src="/img/3d-medal.webp" alt="" style="left:calc(50% - 300px);top:14%;width:110px" loading="lazy"></div>
     <div><span class="eyebrow">Hazırlıq faizi</span><h3>Hansı mövzuya vaxt ayırmalı olduğunu bil</h3><p>Mövzular üzrə dəqiqlik, həftəlik dinamika və sınaqlar əsasında hazırlıq göstəricisi.</p>
     <ul class="ticks"><li>Zəif mövzular avtomatik məşqə düşür</li><li>Həftəlik hazırlıq qrafiki</li><li>Tam sınaq tarixçəsi</li></ul></div></div>
-  <div class="feat rev"><div class="ph"><div class="blob"></div><img class="phone" src="/img/phone-plan.webp" alt="İmtahan planı ekranı" loading="lazy" width="620" height="1301"><img class="prop" src="/img/3d-check.webp" alt="" style="right:2%;bottom:8%;width:150px" loading="lazy"></div>
+  <div class="feat rev"><div class="ph"><div class="blob"></div><img class="phone" src="/img/phone-plan.webp" alt="İmtahan planı ekranı" loading="lazy" width="620" height="1290"><img class="prop" src="/img/3d-check.webp" alt="" style="right:calc(50% - 315px);bottom:12%;width:140px" loading="lazy"></div>
     <div><span class="eyebrow">İmtahan planı</span><h3>Tarixini qeyd et — qalanını Keçdim qursun</h3><p>İmtahan gününə qədər gündəlik plan və xatırlatmalar. Rəsmi tarixlər təqvimdə görünür.</p>
     <ul class="ticks"><li>Gündə təxminən 10 dəqiqə</li><li>Xatırlatma istədiyin saatda</li><li>Oflayn işləyir, qeydiyyatsız başlayır</li></ul></div></div>
 </div></section>
@@ -273,15 +274,17 @@ section{padding:76px 0}.exams,.posts,.steps,.plans,.opts{grid-template-columns:1
   <div class="sec-h"><span class="eyebrow">Qiymət</span><h2>Pulsuz başla. Hazır olanda Keçdim+</h2><p>Bütün imtahanlar bir abunəyə daxildir.</p></div>
   <div class="plans">
     <div class="plan"><h3>Pulsuz</h3><div class="price">0 ₼</div><div class="per">həmişəlik</div>
-      <ul class="ticks"><li>Gündəlik pulsuz suallar</li><li>Səhvlərin təkrarı — limitsiz</li><li>İmtahan təqvimi və xatırlatmalar</li><li>Yol nişanları kataloqu</li></ul>
+      <ul class="ticks"><li>Gündəlik pulsuz suallar</li><li>Səhvlərin təkrarı — limitsiz</li><li>Oflayn həll</li><li>İmtahan təqvimi və xatırlatmalar</li></ul>
       <a class="btn btn-w" href="#yukle">Tətbiqi yüklə</a></div>
+    <div class="plan"><h3>Keçdim+ · 1 ay</h3><div class="price">5.99 ₼</div><div class="per">qısa hazırlıq üçün</div>
+      <ul class="ticks"><li>Bütün Keçdim+ imkanları</li><li>6 imtahanın hamısı</li></ul>
+      <a class="btn btn-w" href="/plus.html">Seç</a></div>
     <div class="plan hi"><span class="tag">TÖVSİYƏ OLUNAN</span><h3>Keçdim+ · 3 ay</h3><div class="price">14.99 ₼</div><div class="per">ayda təxminən 5 ₼</div>
-      <ul class="ticks"><li>6 imtahanın hamısında limitsiz tam sınaq</li><li>Mövzular üzrə ətraflı hesabat</li><li>Sınaq tarixçəsinin tam arxivi</li><li>Reklamsız</li></ul>
+      <ul class="ticks"><li>6 imtahanın hamısında limitsiz tam sınaq</li><li>Bölmə üzrə detallı hesabat</li><li>Sınaq tarixçəsinin tam arxivi</li><li>Reklamsız istifadə</li></ul>
       <a class="btn btn-p" href="/plus.html">Keçdim+ al</a></div>
-    <div class="plan"><h3>Digər planlar</h3><div class="price" style="font-size:30px;margin-top:22px">Keçdim+</div><div class="per">eyni imkanlar</div>
-      <div class="alt"><div><span>1 ay</span><span>5.99 ₼</span></div><div><span>1 il</span><span>35.99 ₼</span></div></div>
-      <ul class="ticks"><li>İnstruktor və kurslar üçün promo kod</li></ul>
-      <a class="btn btn-w" href="/plus.html">Planları gör</a></div>
+    <div class="plan"><h3>Keçdim+ · 1 il</h3><div class="price">35.99 ₼</div><div class="per">ayda təxminən 3 ₼</div>
+      <ul class="ticks"><li>Bütün Keçdim+ imkanları</li><li>Bir neçə imtahana ardıcıl hazırlıq</li></ul>
+      <a class="btn btn-w" href="/plus.html">Seç</a></div>
   </div>
   <p class="pay-note">Saytda — bank kartı (Visa / Mastercard) ilə birdəfəlik paket, ödəniş Kapital Bank üzərindən, avtomatik yenilənmir. Tətbiqdə — App Store / Google Play abunəsi, mağaza hesabından idarə olunur. Qiymətlər ₼ ilə, ƏDV daxil. <a href="/odenis.html" style="color:var(--cta);font-weight:600">Abunə və ödəniş şərtləri</a></p>
 </div></section>
@@ -327,7 +330,7 @@ section{padding:76px 0}.exams,.posts,.steps,.plans,.opts{grid-template-columns:1
   <div class="fgrid">
     <div><a href="/" class="logo"><img src="/img/app-icon.svg" alt="" width="36" height="36">Keçdim</a><p class="about">Azərbaycanın əsas imtahanlarına hazırlıq platforması — sürücülük, Dövlət qulluğu, MİQ, sertifikasiya, magistratura və buraxılış.</p></div>
     <div><h4>Məhsul</h4><a href="#imtahanlar">İmtahanlar</a><a href="#sual">Sual nümunəsi</a><a href="#xususiyyetler">Xüsusiyyətlər</a><a href="#qiymet">Qiymət</a><a href="/plus.html">Keçdim+ al</a></div>
-    <div><h4>Yüklə</h4><a href="{{APPLE:site_footer}}" rel="noopener">App Store</a><a href="{{PLAY:site_footer}}" rel="noopener">Google Play</a><a href="/bloq.html">Bloq</a><a href="/llms.txt">llms.txt</a></div>
+    <div><h4>Yüklə</h4><a href="{{APPLE:site_footer}}" rel="noopener">App Store</a><a href="{{PLAY:site_footer}}" rel="noopener">Google Play</a><a href="/bloq.html">Bloq</a></div>
     <div><h4>Hüquqi</h4><a href="/privacy.html">Məxfilik siyasəti</a><a href="/terms.html">İstifadə şərtləri</a><a href="/odenis.html">Abunə və ödəniş</a><a href="/support.html">Dəstək</a></div>
     <div><h4>Əlaqə</h4><a href="mailto:info@pro-tech.az">info@pro-tech.az</a><a href="tel:+994993695333">099 369 53 33</a><a href="https://pro-tech.az" rel="noopener">pro-tech.az</a></div>
   </div>
