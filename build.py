@@ -1068,6 +1068,55 @@ def _gverify() -> str:
     return f'<meta name="google-site-verification" content="{GOOGLE_VERIFY_META}">\n'
 
 
+
+# ── v3 (02.12.2026): yeni enterprise landing + İmza check loqosu bütün səhifələrdə ─────────
+# 🔴 Ana səhifə artıq dizayn ixracından DEYİL, `site-src/index.html`-dən gəlir (əl ilə yazılmış,
+# 6 imtahan, 3D vizuallar, interaktiv sual nümunəsi, FAQ JSON-LD). Tam build `index.html`-i
+# köhnə dizayndan yazsa belə, post() onu bu mənbə ilə ƏVƏZ EDİR — idempotentdir.
+LANDING_SRC = OUT / "site-src" / "index.html"
+LOGO_HTML = ('<span class="kd-logo" style="display:inline-flex;align-items:center;gap:.4em;vertical-align:middle">'
+             '<img src="/img/app-icon.svg" alt="" width="30" height="30" style="width:1.3em;height:1.3em;border-radius:.3em;display:block">'
+             'Keçdim</span>')
+_OLD_LOGO_RE = re.compile(r'Ke<span style="position:relative;display:inline-block">c<svg[^>]*>\s*<path[^>]*></path>\s*</svg></span>dim')
+
+
+def apply_landing() -> int:
+    if not LANDING_SRC.exists():
+        return 0
+    t = LANDING_SRC.read_text(encoding="utf-8")
+    t = re.sub(r"\{\{APPLE:([a-z_]+)\}\}", lambda m: html.escape(store_url("apple", m.group(1))), t)
+    t = re.sub(r"\{\{PLAY:([a-z_]+)\}\}", lambda m: html.escape(store_url("play", m.group(1))), t)
+    if GA_ID and "googletagmanager" not in t:
+        tag = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
+               '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());'
+               f'gtag("config","{GA_ID}",{{"anonymize_ip":true,"allow_google_signals":false}});'
+               'document.addEventListener("click",function(e){var a=e.target.closest("a");if(!a)return;var h=a.href||"";'
+               'if(/apps\\.apple\\.com|play\\.google\\.com/.test(h))gtag("event","app_click",{store:/apple/.test(h)?"apple":"play",placement:(h.match(/site_[a-z]+/)||[""])[0]});'
+               'else if(a.getAttribute("href")==="#yukle")gtag("event","download_section_click");});</script>\n')
+        t = t.replace("</head>", tag + "</head>", 1)
+    f = OUT / "index.html"
+    if not f.exists() or f.read_text(encoding="utf-8") != t:
+        f.write_text(t, encoding="utf-8")
+        return 1
+    return 0
+
+
+def inject_brand_logo() -> int:
+    """Köhnə «Ke·c·dim» mətn-loqosunu və statik səhifələrdəki «K» qutusunu İmza check ikonu ilə əvəzlə."""
+    n = 0
+    for f in sorted(OUT.glob("*.html")):
+        t = f.read_text(encoding="utf-8")
+        o = _OLD_LOGO_RE.sub(LOGO_HTML, t)
+        ICON = '<img src="/img/app-icon.svg" alt="" width="40" height="40" style="width:40px;height:40px;border-radius:10px;display:block">'
+        o = re.sub(r'(<a href="/"[^>]*>)\s*<div class="logo">K</div>', lambda m: m.group(1) + ICON, o)
+        o = re.sub(r'<div class="logo">K</div>\s*<strong>Keçdim</strong>',
+                   '<a href="/" style="display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none">' + ICON + '<strong>Keçdim</strong></a>', o)
+        if o != t:
+            f.write_text(o, encoding="utf-8")
+            n += 1
+    return n
+
+
 def post() -> None:
     """Çıxış fayllarına post-proses qaydaları — dizayn mənbəyi lazım DEYİL.
 
@@ -1076,6 +1125,9 @@ def post() -> None:
     tək işlədilir. Hər addım idempotentdir.
     """
     inject_ga_static()
+    lp = apply_landing()      # v3: yeni enterprise ana səhifə (site-src/index.html)
+    bl = inject_brand_logo()  # v3: İmza check loqosu bütün səhifələrdə
+    print(f"   + landing: {lp} · yeni loqo: {bl} səhifə")
     fx = fix_facts()        # əvvəl: köhnə çıxış mətnlərini yeni dəyərlərə köçürür
     px = fix_pricing()
     ck = inject_click_tracking()
