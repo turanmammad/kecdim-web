@@ -33,4 +33,4 @@ git add -A
 git -c user.email=turanmammad@gmail.com -c user.name="Turan Mammad" commit -q -m "$MSG"
 git push -q origin main
 echo "✓ $MSG — GitHub Pages 30-90 saniyəyə yeniləyir"
-echo "  Yoxla: curl -s https://kecdim.pro-tech.az/ | grep -o 'G-[A-Z0-9]*'"
+echo "  Yoxla: curl -s https://kecdim.az/ | grep -o 'G-[A-Z0-9]*'"

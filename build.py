@@ -3,7 +3,7 @@
 """Keçdim veb saytı — dizayn fayllarından statik sayt qurur.
 
 Mənbə: ~/Desktop/KEÇDİM/*.dc.html (Claude Design ixracı)
-Hədəf: bu qovluq (GitHub Pages → kecdim.pro-tech.az)
+Hədəf: bu qovluq (GitHub Pages → kecdim.az)
 
 🔴 Niyə skript, əl ilə redaktə deyil: dizayn yenidən ixrac oluna bilər. Əl ilə
 düzəlişlər növbəti ixracda itərdi. Bu skript hər dəfə eyni qaydaları tətbiq edir:
@@ -36,7 +36,7 @@ SRC = Path.home() / "Desktop" / "KEÇDİM"
 if not SRC.exists():
     SRC = Path.home() / "Desktop" / "Pro" / "Keçdim"
 OUT = Path(__file__).resolve().parent
-SITE = "https://kecdim.pro-tech.az"
+SITE = "https://kecdim.az"
 
 # ── Google Analytics 4 ──────────────────────────────────────────────────────
 # 🔴 Keçdim üçün GA4 mülkiyyəti HƏLƏ YOXDUR. 22.08.2026-da yaratmağa cəhd edildi:
@@ -71,7 +71,7 @@ PLAY_STORE = "https://play.google.com/store/apps/details?id=az.kecdim"
 #       ASC → Analytics → Acquisition → Campaigns → «Create Campaign Link» →
 #       yaranan URL-dəki `pt=` rəqəmi. Onu aşağıya yazanda linklər avtomatik tamamlanır.
 #       Boş qaldıqda `ct` yenə əlavə olunur (zərərsizdir, link işləyir) və Apple
-#       tərəfdə ölçmə «Web Referrers → kecdim.pro-tech.az» sətri ilə qalır.
+#       tərəfdə ölçmə «Web Referrers → kecdim.az» sətri ilə qalır.
 ASC_PROVIDER_TOKEN = ""          # məs. "123456789" — ASC UI-dan
 UTM_SOURCE = "kecdim_site"
 UTM_MEDIUM = "badge"
@@ -176,8 +176,8 @@ PAGES = {
 LINKS = {
     "Keçdim Landing.dc.html": "/",
     "Keçdim Bloq.dc.html": "/bloq.html",
-    "https://kecdim.pro-tech.az/privacy": "/privacy.html",
-    "https://kecdim.pro-tech.az/terms": "/terms.html",
+    "https://kecdim.az/privacy": "/privacy.html",
+    "https://kecdim.az/terms": "/terms.html",
 }
 
 RESPONSIVE = """
@@ -205,10 +205,10 @@ a:focus-visible{outline:3px solid #16A34A;outline-offset:3px;border-radius:6px}
 """
 
 # ── Google Search Console doğrulaması ────────────────────────────────────────
-# 🔴 KÖK SƏBƏB (03.09.2026): `kecdim.pro-tech.az` **GitHub Pages**-dən verilir
+# 🔴 KÖK SƏBƏB (03.09.2026): `kecdim.az` **GitHub Pages**-dən verilir
 # (`server: GitHub.com`), Cloudflare bu host üçün yalnız DNS-dir (proxy=False).
 # Yəni doğrulama faylını Cloudflare-ə qoymaq HEÇ NƏ etmir — Google onu
-# `https://kecdim.pro-tech.az/...` ünvanında axtarır, oranı isə bu repo verir.
+# `https://kecdim.az/...` ünvanında axtarır, oranı isə bu repo verir.
 #
 # İki üsuldan birini doldur, `build.py` hər ikisini avtomatik yerləşdirir və
 # rebuild-də İTMİR (IndexNow açarı ilə eyni məntiq):
@@ -335,12 +335,12 @@ def convert(src_name: str) -> str:
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{canonical}">
-{_gverify()}<meta property="og:image" content="https://kecdim.pro-tech.az/og-image.png">
+{_gverify()}<meta property="og:image" content="https://kecdim.az/og-image.png">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="500">
 <meta property="og:image:alt" content="Keçdim — imtahan hazırlığı tətbiqi">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://kecdim.pro-tech.az/og-image.png">
+<meta name="twitter:image" content="https://kecdim.az/og-image.png">
 {helmet}
 <style>{RESPONSIVE}</style>
 {ga}
@@ -567,12 +567,12 @@ def build_new_posts():
 <meta property="og:title" content="{post['title']}">
 <meta property="og:description" content="{post['desc']}">
 <meta property="og:url" content="{canonical}">
-{_gverify()}<meta property="og:image" content="https://kecdim.pro-tech.az/og-image.png">
+{_gverify()}<meta property="og:image" content="https://kecdim.az/og-image.png">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="500">
 <meta property="og:image:alt" content="Keçdim — imtahan hazırlığı tətbiqi">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://kecdim.pro-tech.az/og-image.png">
+<meta name="twitter:image" content="https://kecdim.az/og-image.png">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Inter:wght@400;500;600&family=Archivo:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>body{{margin:0;background:#FAFAF7;font-family:Inter,system-ui,sans-serif;color:#1C2321}}
 a{{color:#16A34A;text-decoration:none}}a:hover{{color:#15803D}}html{{scroll-behavior:smooth}}

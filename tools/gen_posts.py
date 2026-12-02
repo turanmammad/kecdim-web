@@ -7,7 +7,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from posts_data import POSTS
 R = Path(__file__).resolve().parent.parent
-SITE = "https://kecdim.pro-tech.az"
+SITE = "https://kecdim.az"
 DATE_HUMAN = "20 oktyabr 2026"; DATE_ISO = "2026-10-20"
 tpl = (R / "bloq-dyp-10-sehv.html").read_text(encoding="utf-8")
 CAT_COLOR = {"SÜRÜCÜLÜK":"#16A34A"}
@@ -48,7 +48,7 @@ def build(p):
     s = s.replace("DYP imtahanında ən çox səhv edilən 10 sual — və niyə", H(p["title"]))
     s = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1)+H(p["desc"]), s)
     s = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m.group(1)+H(p["desc"]), s)
-    s = s.replace("https://kecdim.pro-tech.az/bloq-dyp-10-sehv.html", url)
+    s = s.replace("https://kecdim.az/bloq-dyp-10-sehv.html", url)
     s = re.sub(r'"description":"[^"]*"', lambda m: '"description":'+__import__("json").dumps(p["desc"],ensure_ascii=False), s, count=1)
     s = s.replace('"inLanguage":"az-AZ"', f'"inLanguage":"az-AZ","datePublished":"{DATE_ISO}","dateModified":"{DATE_ISO}","author":{{"@type":"Organization","name":"Keçdim"}}',1)
     a = s.index("<!-- M1"); b = s.index("<!-- FOOTER -->")
