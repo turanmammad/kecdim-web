@@ -52,7 +52,7 @@ DİM-in səhifəsindəki 2026 təqvimi:
 ## Buraxılış (11-ci sinif)
 
 - 2026: 9 və 15 mart 2026 (DİM).
-- 2025: 2 və 9 mart. 2024: 10 mart.
+- 2025: 2 və 9 mart. 2024: 3 və 10 mart.
 - 2027: elan olunmayıb. Qeydiyyat tələb olunmur; məktəb məlumatı sistemə daxil edir, şagird buraxılış vərəqəsini çap edir.
 
 ## MİQ (müəllimlərin işə qəbulu)
@@ -83,7 +83,7 @@ Bu imtahanların tarixləri mərkəz və müraciət vaxtından asılı olaraq d�
 
 | İmtahan | 2024 | 2025 | 2026 |
 |---|---|---|---|
-| Buraxılış (11-ci sinif) | 10 mart | 2 və 9 mart | 9 və 15 mart |
+| Buraxılış (11-ci sinif) | 3 və 10 mart | 2 və 9 mart | 9 və 15 mart |
 | MİQ test mərhələsi | | 3 iyuldan başlayıb | 14–18 iyul |
 | Magistratura I cəhd imtahanı | fevral 2024 | | 15 fevral |
 

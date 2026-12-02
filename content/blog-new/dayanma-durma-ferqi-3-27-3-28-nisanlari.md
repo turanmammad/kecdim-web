@@ -34,7 +34,7 @@ Qanunun 64-cü maddəsi bu nişanlar haqqında belə deyir:
 
 - 3.27–3.30 nişanları dairəvi, ağ fonlu, mavi və qırmızı haşiyəlidir (II hissə).
 - 3.27 nişanının qüvvəsi ümumi istifadədə olan nəqliyyat vasitələrinə şamil olunmur (V.1).
-- 3.28–3.30 nişanlarının qüvvəsi taksometri işləyən taksilərə şamil olunmur (V.3). Eyni nişanlar I və II qrup əlillərin idarə etdiyi tanınma nişanlı vasitələrə də şamil edilmir (V.4; 3.28–3.30).
+- 3.28–3.30 nişanlarının qüvvəsi taksometri işləyən taksilərə şamil olunmur (V.3). Eyni nişanlar «Əlilliyi olan şəxs» tanınma nişanına malik vasitələrə də şamil edilmir (V.4, 19.05.2020 tarixli 109-VIQD ilə dəyişdirilmiş redaksiya; 3.28–3.30).
 - Qüvvə dairəsi nişanın qoyulduğu yerdən ən yaxın yolayrıcına qədərdir; yaşayış məntəqəsində yolayrıcı yoxdursa, məntəqənin sonuna qədər (VI).
 - 3.27–3.30 nişanlarının qüvvəsi yolun yalnız nişanın qurulduğu tərəfinə şamil edilir (IX).
 - Qüvvə sahəsi azaldıla bilər: 7.2.1/7.2.2 lövhəcikləri ilə və ya sahənin sonunda nişanın 7.2.3 lövhəciyi ilə təkrarlanması ilə. 3.27 nişanı 1.4, 3.28 nişanı 1.10 nişanlama xətti ilə birgə tətbiq edilə bilər (VIII).

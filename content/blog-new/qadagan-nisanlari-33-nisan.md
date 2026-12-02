@@ -52,7 +52,7 @@ Bu hissə imtahanda ən çox ədədsiz, amma ən çox səhv olunan hissədir.
 | 3.1–3.3, 3.18.1, 3.18.2, 3.19, 3.27 | ümumi istifadədə olan nəqliyyat vasitələrinə |
 | 3.2–3.8 | nişanla işarələnmiş sahədə yerləşən müəssisələrə xidmət edən, bu sahədə yaşayan və ya işləyənlərə xidmət edən və ya məxsus olan vasitələrə (ən yaxın yolayrıcıdan girib-çıxmaq şərti ilə) |
 | 3.28–3.30 | taksometri işləyən taksilərə |
-| 3.2, 3.28–3.30 | I və II qrup əlillərin idarə etdiyi, tanınma nişanı olan vasitələrə |
+| 3.2, 3.28–3.30 | «Əlilliyi olan şəxs» tanınma nişanına malik vasitələrə (64.V.4, 19.05.2020 redaksiyası) |
 | 3.18.1, 3.18.2 | qüvvəsi nişan qoyulmuş yolun hərəkət hissəsinin kəsişmə yerinə aiddir |
 
 ## Tez qarışan cütlər

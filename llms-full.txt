@@ -699,7 +699,7 @@ Qanunun 64-cü maddəsi bu nişanlar haqqında belə deyir:
 
 3.27–3.30 nişanları dairəvi, ağ fonlu, mavi və qırmızı haşiyəlidir (II hissə).
 3.27 nişanının qüvvəsi ümumi istifadədə olan nəqliyyat vasitələrinə şamil olunmur (V.1).
-3.28–3.30 nişanlarının qüvvəsi taksometri işləyən taksilərə şamil olunmur (V.3). Eyni nişanlar I və II qrup əlillərin idarə etdiyi tanınma nişanlı vasitələrə də şamil edilmir (V.4; 3.28–3.30).
+3.28–3.30 nişanlarının qüvvəsi taksometri işləyən taksilərə şamil olunmur (V.3). Eyni nişanlar «Əlilliyi olan şəxs» tanınma nişanına malik vasitələrə də şamil edilmir (V.4, 19.05.2020 tarixli 109-VIQD ilə dəyişdirilmiş redaksiya; 3.28–3.30).
 Qüvvə dairəsi nişanın qoyulduğu yerdən ən yaxın yolayrıcına qədərdir; yaşayış məntəqəsində yolayrıcı yoxdursa, məntəqənin sonuna qədər (VI).
 3.27–3.30 nişanlarının qüvvəsi yolun yalnız nişanın qurulduğu tərəfinə şamil edilir (IX).
 Qüvvə sahəsi azaldıla bilər: 7.2.1/7.2.2 lövhəcikləri ilə və ya sahənin sonunda nişanın 7.2.3 lövhəciyi ilə təkrarlanması ilə. 3.27 nişanı 1.4, 3.28 nişanı 1.10 nişanlama xətti ilə birgə tətbiq edilə bilər (VIII).
@@ -2039,7 +2039,7 @@ Qəbul imtahanı, II cəhd (təkrar)14.06.2026
 ## Buraxılış (11-ci sinif)
 
 2026: 9 və 15 mart 2026 (DİM).
-2025: 2 və 9 mart. 2024: 10 mart.
+2025: 2 və 9 mart. 2024: 3 və 10 mart.
 2027: elan olunmayıb. Qeydiyyat tələb olunmur; məktəb məlumatı sistemə daxil edir, şagird buraxılış vərəqəsini çap edir.
 
 ## MİQ (müəllimlərin işə qəbulu)
@@ -2068,7 +2068,7 @@ Bu imtahanların tarixləri mərkəz və müraciət vaxtından asılı olaraq d�
 ## Tarixlər ildən-ilə dəyişir: rəsmi nümunələr
 
 İmtahan202420252026
-Buraxılış (11-ci sinif)10 mart2 və 9 mart9 və 15 mart
+Buraxılış (11-ci sinif)3 və 10 mart2 və 9 mart9 və 15 mart
 MİQ test mərhələsi3 iyuldan başlayıb14–18 iyul
 Magistratura I cəhd imtahanıfevral 202415 fevral
 
@@ -2445,12 +2445,12 @@ Bal hesablamasında cərimənin (−0,5 və −0,25) tətbiq olunub-olunmamasın
 ## Hazırlıq hədəfi
 
 Minimum: ixtisasda 17 səhvsiz düz cavab, metodikada 6 düz cavab.
-Real hədəf: ixtisasda 25-dən çox düz cavab, metodikada 12-dən çox düz cavab (təxminən 70% və 60%). Bu rəqəmlər rəsmi keçid balı deyil, ehtiyatlı planlaşdırmadır.
+Real hədəf: ixtisasda 25-dən çox düz cavab, metodikada 12-dən çox düz cavab (təxminən 63% və 60%). Bu rəqəmlər rəsmi keçid balı deyil, ehtiyatlı planlaşdırmadır.
 Vaxt: 60 sual üçün 150 dəqiqə; orta 2,5 dəqiqə.
 
 ## Keçid balı və vakansiya seçimi arasındakı əlaqə
 
-Keçid balını toplayan namizədlər vakant yer seçmə mərhələsinə buraxılırlar. Nazirliyin cari səhifəsinə görə yerləşdirmə namizədlərin elektron ərizədə göstərdikləri seçim ardıcıllığı ilə aparılır; 2023 və 2025-ci il xəbərlərində namizədlərin 8 vakant yer seçə bildiyi yazılıb. ARTİ-nin səhifəsində vakant yer seçmək imkanının əvvəlcə minimum tələbi ödəyən şəhid ailəsi üzvlərinə verildiyi qeyd edilir. Yəni keçid balı yalnız mərhələyə giriş şərtidir; yerləşmə seçim ardıcıllığına görə həyata keçir.
+Keçid balını toplayan namizədlər vakant yer seçmə mərhələsinə buraxılırlar. AzEdu-nun 2023 və 2025-ci il xəbərlərinə görə yerləşdirmə namizədlərin elektron ərizədə göstərdikləri seçim ardıcıllığı ilə aparılır və namizəd 8 vakant yer seçə bilir. Yəni keçid balı yalnız mərhələyə giriş şərtidir; yerləşmə seçim ardıcıllığına görə həyata keçir.
 
 ## Tez-tez verilən suallar
 
@@ -2472,6 +2472,8 @@ Keçdim müstəqil tətbiqdir; Elm və Təhsil Nazirliyi, ARTİ və dövlət qur
 edu.gov.az
 azedu.az
 azedu.az
+report.az
+report.az
 
 
 ## MİQ-də keçid balı: üç şərtin hamısı ödənməlidir
@@ -2773,7 +2775,7 @@ NişanŞamil olunmur
 3.1–3.3, 3.18.1, 3.18.2, 3.19, 3.27ümumi istifadədə olan nəqliyyat vasitələrinə
 3.2–3.8nişanla işarələnmiş sahədə yerləşən müəssisələrə xidmət edən, bu sahədə yaşayan və ya işləyənlərə xidmət edən və ya məxsus olan vasitələrə (ən yaxın yolayrıcıdan girib-çıxmaq şərti ilə)
 3.28–3.30taksometri işləyən taksilərə
-3.2, 3.28–3.30I və II qrup əlillərin idarə etdiyi, tanınma nişanı olan vasitələrə
+3.2, 3.28–3.30«Əlilliyi olan şəxs» tanınma nişanına malik vasitələrə (64.V.4, 19.05.2020 redaksiyası)
 3.18.1, 3.18.2qüvvəsi nişan qoyulmuş yolun hərəkət hissəsinin kəsişmə yerinə aiddir
 
 ## Tez qarışan cütlər

@@ -7,6 +7,8 @@ sources:
   - https://edu.gov.az/az/muellimlerin-ise-qebulu/muellimlerin-ise-qebulu-uzre-musabiqe_19964
   - https://azedu.az/az/news/68477/builki-miq-imtahanlarinda-kechid-bali-nece-olacaq-resmi-cavab
   - https://azedu.az/az/news/93749/muellim-olmaq-isteyenler-bu-gun-imtahan-verecek
+  - https://report.az/diger/mutda-14-iyuldan-miq-uzre-test-imtahanlarina-start-verilecek
+  - https://report.az/elm-ve-tehsil-xeberleri/miq-uzre-neticeler-aciqlanib
 ---
 
 **Qısa cavab:** MİQ-də keçid balı sabit ədəd kimi rəsmi qanunla yazılmayıb; Elm və Təhsil Nazirliyi 2023-cü ildə bildirib ki, minimum tələb test mərhələsinin nəticələri əsasında müəyyənləşdiriləcək və həmin ildə toplanmış bal yalnız həmin tədris ili üçün qüvvədə olacaq. 2025-ci ilin test mərhələsi barədə AzEdu.az-ın xəbərinə görə vakansiya seçiminə buraxılmaq üçün ixtisas üzrə minimum 34, tədris metodikası üzrə minimum 6 və ümumi 40 bal tələb olunub.
@@ -74,12 +76,12 @@ Misal: ixtisasda 22 düz, 5 səhv: 44 − 2,5 = 41,5; metodikada 9 düz, 4 səhv
 ## Hazırlıq hədəfi
 
 - **Minimum:** ixtisasda 17 səhvsiz düz cavab, metodikada 6 düz cavab.
-- **Real hədəf:** ixtisasda 25-dən çox düz cavab, metodikada 12-dən çox düz cavab (təxminən 70% və 60%). Bu rəqəmlər rəsmi keçid balı deyil, ehtiyatlı planlaşdırmadır.
+- **Real hədəf:** ixtisasda 25-dən çox düz cavab, metodikada 12-dən çox düz cavab (təxminən 63% və 60%). Bu rəqəmlər rəsmi keçid balı deyil, ehtiyatlı planlaşdırmadır.
 - **Vaxt:** 60 sual üçün 150 dəqiqə; orta 2,5 dəqiqə.
 
 ## Keçid balı və vakansiya seçimi arasındakı əlaqə
 
-Keçid balını toplayan namizədlər vakant yer seçmə mərhələsinə buraxılırlar. Nazirliyin cari səhifəsinə görə yerləşdirmə namizədlərin elektron ərizədə göstərdikləri seçim ardıcıllığı ilə aparılır; 2023 və 2025-ci il xəbərlərində namizədlərin 8 vakant yer seçə bildiyi yazılıb. ARTİ-nin səhifəsində vakant yer seçmək imkanının əvvəlcə minimum tələbi ödəyən şəhid ailəsi üzvlərinə verildiyi qeyd edilir. Yəni keçid balı yalnız mərhələyə giriş şərtidir; yerləşmə seçim ardıcıllığına görə həyata keçir.
+Keçid balını toplayan namizədlər vakant yer seçmə mərhələsinə buraxılırlar. AzEdu-nun 2023 və 2025-ci il xəbərlərinə görə yerləşdirmə namizədlərin elektron ərizədə göstərdikləri seçim ardıcıllığı ilə aparılır və namizəd 8 vakant yer seçə bilir. Yəni keçid balı yalnız mərhələyə giriş şərtidir; yerləşmə seçim ardıcıllığına görə həyata keçir.
 
 ## Tez-tez verilən suallar
 
