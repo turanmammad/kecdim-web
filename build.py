@@ -712,7 +712,7 @@ def fix_pricing():
         ("<span>Aylıq</span><b style=\"font-family:Manrope\">6.99 ₼</b>",
          "<span>1 ay</span><b style=\"font-family:Manrope\">5.99 ₼</b>"),
         ("<span>İllik</span><b style=\"font-family:Manrope\">29.99 ₼</b>",
-         "<span>1 il</span><b style=\"font-family:Manrope\">35.99 ₼</b>"),
+         "<span>1 il</span><b style=\"font-family:Manrope\">33.99 ₼</b>"),
         ("<span>✓ Limitsiz sual və sınaq</span><span>✓ AI izahlar + təhlil</span>"
          "<span>✓ Fərdi plan + 4 imtahan</span><span>✓ Reklamsız · 3 gün pulsuz</span>",
          "<span>✓ Bütün imtahanlarda limitsiz tam sınaq</span>"
@@ -755,7 +755,8 @@ PLUS_HOWTO_HTML = (
     "<div style=\"font:400 13px/1.7 Inter;color:#6B7671;margin-top:6px\"><b>Saytda</b> — bank kartı (Visa / Mastercard) "
     "ilə birdəfəlik paket: ödəniş Kapital Bank üzərindən keçir, avtomatik yenilənmir. Tətbiqdəki e-poçtunla daxil ol "
     "(hesabın yoxdursa, yaranacaq), paketi seç, ödə — tətbiqdə eyni e-poçtla girəndə Keçdim+ avtomatik görünür. "
-    "<b>Tətbiqdə</b> — App Store / Google Play abunəsi: avtomatik yenilənir, mağaza hesabından idarə və ləğv olunur. "
+    "<b>Tətbiqdə</b> — App Store / Google Play: avtomatik yenilənən abunə (mağaza hesabından idarə və ləğv olunur) "
+    "və ya imtahana qədər birdəfəlik paket (avtomatik yenilənmir). "
     "Saytda qiymətlər Azərbaycan manatı (₼) ilədir, ƏDV daxildir.</div>")
 
 # Sabit məzmun düzəlişləri — həqiqət mənbəyi canlı baza (03.11.2026 ölçüldü):
@@ -972,7 +973,8 @@ Sual bazası: {questions} sual. Formatlar Keçdim-də modelləşdirilir; rəsmi 
 
 - Pulsuz: tətbiq qeydiyyatsız işləyir, gündəlik pulsuz sual limiti, səhvlərin təkrarı həmişə pulsuz, offline həll.
 - Keçdim+ (saytda bank kartı ilə, birdəfəlik, avtomatik yenilənmir): {plans}.
-- Keçdim+ tətbiqdə: App Store / Google Play abunəsi, avtomatik yenilənir; qiymət mağazada göstərilir.
+- Keçdim+ tətbiqdə: App Store / Google Play — avtomatik yenilənən abunə və ya imtahana qədər birdəfəlik paket (1 / 3 / 6 ay, sürücülük üçün ayrıca 30 gün; avtomatik yenilənmir); qiymət mağazada göstərilir.
+- «Keçmədim»: real imtahandan keçmədiyini tətbiqdə qeyd edən, əvvəl ödəmiş istifadəçiyə 14 gün ərzində 1 ay yarı qiymətə (180 gündə bir dəfə).
 
 ## Əsas səhifələr
 
@@ -1006,7 +1008,7 @@ Keçdim+ saytda bank kartı ilə kecdim.az/plus ünvanında alınır (ödəniş 
 """
 
 # plus_plans cədvəlinin 03.11.2026 canlı dəyərləri (db: code, title, months, price_azn).
-PLUS_PLANS_TEXT = "1 ay — 5,99 ₼ · 3 ay — 14,99 ₼ · 1 il — 35,99 ₼"
+PLUS_PLANS_TEXT = "1 ay — 5,99 ₼ · 3 ay — 13,99 ₼ · 1 il — 33,99 ₼"
 
 
 def write_llms_txt():
@@ -1166,7 +1168,10 @@ EXAMS = [
          sections=[("İxtisas fənni", 50, None), ("Tədris metodikası və təlim strategiyaları", 10, None)], bank=None,
          bank_note="İxtisas və metodika sualları MİQ bankı ilə paylaşılır.",
          rule="60 sual, 120 dəqiqə; maksimum 60 bal, keçid 30 bal.",
-         variants=("İxtisas", ["Təsviri incəsənət", "Tarix", "İnformatika", "Riyaziyyat", "Fiziki tərbiyə", "Fizika"])),
+         # 0120 (16.12.2026): 6 → 18 ixtisas; yeni 12-si MİQ ixtisas bankını paylaşır (exam_variants, canlı bazada 0120-dən SONRA)
+         variants=("İxtisas", ["Təsviri incəsənət", "Azərbaycan dili və ədəbiyyatı", "Biologiya", "Kimya", "İngilis dili", "Fransız dili",
+                               "Coğrafiya", "Alman dili", "Tarix", "İnformatika", "Riyaziyyat", "Musiqi", "Fiziki tərbiyə", "Fizika",
+                               "İbtidai sinif", "Rus dili (xarici dil)", "Rus dili və ədəbiyyatı", "Texnologiya"])),
     dict(slug="buraxilis", id="buraxilis", title="Buraxılış — 11-ci sinif", accent="#DB2777",
          img=("3d-books.webp", 480, 374, "3D kitab yığını"), fmt=["56 sual", "180 dəqiqə", "3 fənn"],
          desc="Azərbaycan dili, riyaziyyat və xarici dil — DİM buraxılış formatında tam sınaqlar.",
@@ -1260,6 +1265,11 @@ def landing_shell() -> dict:
             "stores": stores, "ga": ga, "resolve": _resolve_store}
 
 
+def _az_lower(t: str) -> str:
+    """Azərbaycan kiçik hərfi: Python .lower() «İ»-ni «i̇» (i + birləşən nöqtə) edir → «i̇xtisas» görünürdü."""
+    return t.replace("İ", "i").replace("I", "ı").lower()
+
+
 def build_exam_pages() -> int:
     """`imtahanlar/<slug>.html` — hər imtahana ayrıca səhifə (cleanUrls → /imtahanlar/<slug>).
     Dizayn (CSS, menyu, altlıq) `site-src/index.html`-dən götürülür, rəqəmlər EXAMS cədvəlindən."""
@@ -1294,7 +1304,7 @@ def build_exam_pages() -> int:
         var = ""
         if e.get("variants"):
             lab, items = e["variants"]
-            var = (f'<div class="ex-sec"><h2>Tətbiqdə seçilən {lab.lower()}</h2><div class="ex-vars">'
+            var = (f'<div class="ex-sec"><h2>Tətbiqdə seçilən {_az_lower(lab)}</h2><div class="ex-vars">'
                    + "".join(f"<span>{html.escape(i)}</span>" for i in items) + "</div></div>")
         blog = ""
         if e.get("blog"):

@@ -65,7 +65,8 @@ Yükləmə: App Store {apple} · Google Play {play}
 
 - Pulsuz: tətbiq qeydiyyatsız işləyir, gündəlik pulsuz sual limiti, səhvlərin təkrarı həmişə pulsuz, offline həll.
 - Keçdim+ (saytda bank kartı ilə, birdəfəlik, avtomatik yenilənmir): {plans}.
-- Keçdim+ tətbiqdə: App Store / Google Play abunəsi, avtomatik yenilənir; qiymət mağazada göstərilir.
+- Keçdim+ tətbiqdə: App Store / Google Play — avtomatik yenilənən abunə və ya imtahana qədər birdəfəlik paket (1 / 3 / 6 ay, sürücülük üçün ayrıca 30 gün; avtomatik yenilənmir); qiymət mağazada göstərilir.
+- «Keçmədim»: real imtahandan keçmədiyini tətbiqdə qeyd edən, əvvəl ödəmiş istifadəçiyə 14 gün ərzində 1 ay yarı qiymətə (180 gündə bir dəfə).
 """]
     out.append("\n# İmtahanlar (tətbiqdəki sınaq formatı)\n")
     for e in exams:
