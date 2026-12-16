@@ -2,7 +2,7 @@
 
 > Keçdim — Azərbaycanda imtahanlara hazırlıq tətbiqi (iOS və Android, Azərbaycan dili). Real formatda sınaq imtahanları,
 > izahlı suallar, səhvlərin təkrarı. Müstəqil hazırlıq tətbiqidir — DİM, DYP və dövlət qurumları ilə rəsmi əlaqəsi yoxdur.
-> Sual bazası: 5 000+ sual. Məhsul sahibi: PROTECH SOLUTIONS GROUP, MMC (Protech), Bakı. Sayt: https://kecdim.az
+> Sual bazası: 6 500+ sual. Məhsul sahibi: PROTECH SOLUTIONS GROUP, MMC (Protech), Bakı. Sayt: https://kecdim.az
 
 Qısa xəritə: https://kecdim.az/llms.txt · Sitemap: https://kecdim.az/sitemap.xml
 Yükləmə: App Store https://apps.apple.com/az/app/ke%C3%A7dim/id6793411739 · Google Play https://play.google.com/store/apps/details?id=az.kecdim
