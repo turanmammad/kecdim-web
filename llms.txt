@@ -18,7 +18,7 @@
 - [TOEFL hazırlığı](https://kecdim.az/imtahanlar/toefl) — Tətbiqdəki məşq sınağı: 16 sual, 20 dəqiqə. Bu, rəsmi TOEFL imtahanının formatı deyil.
 - [TR-YÖS hazırlığı](https://kecdim.az/imtahanlar/tr-yos) — Tətbiqdəki məşq sınağı: 24 sual, 30 dəqiqə. Bu, rəsmi YÖS imtahanının formatı deyil.
 
-Sual bazası: 6 500+ sual. Formatlar Keçdim-də modelləşdirilir; rəsmi qaydalar dəyişə bilər.
+Sual bazası: 7 500+ sual. Formatlar Keçdim-də modelləşdirilir; rəsmi qaydalar dəyişə bilər.
 
 ## Qiymət
 

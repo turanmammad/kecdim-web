@@ -130,7 +130,7 @@ PAGES = {
         "index.html",
         "Keçdim — Azərbaycanın imtahan hazırlığı platforması",
         "Sürücülük, buraxılış, Dövlət Qulluğu, MİQ, sertifikasiya və magistratura "
-        "imtahanlarına real formatda hazırlaş: 6 500+ sual, sınaq imtahanları, fərdi plan.",
+        "imtahanlarına real formatda hazırlaş: 7 500+ sual, sınaq imtahanları, fərdi plan.",
         "website"),
     "Keçdim Bloq.dc.html": (
         "bloq.html",
@@ -766,10 +766,11 @@ PLUS_HOWTO_HTML = (
 #   exam_rules(miq): 60 sual, 9000 s, bölmələr miq_specialty(40×2, min 34) +
 #     miq_pedagogy(20×1, min 6), pass_score 40 — «məntiq» bölməsi YOXDUR
 #   aktiv imtahanlarda aktiv sual: 6580 (canlı DB, 16.12.2026; hamısı 6635) → aşağı yuvarlaq «6 500+»
+#   17.12.2026: aktiv imtahanlarda 7 689 (hamısı 7 744) → «7 500+»; imtahan bankları 10-a aşağı yuvarlaq
 #     (sorğu: questions⋈topics⋈subjects⋈exams, status='active', t.is_active, e.is_active)
 #   offline hamı üçündür — Plus üstünlüyü DEYİL (yalnız «Reklamsız» Plus-dadır).
 # Sual sayı dəyişəndə QUESTIONS_LABEL-i yenilə (aşağı yuvarlaq, uydurma yox).
-QUESTIONS_LABEL = "6 500+"
+QUESTIONS_LABEL = "7 500+"   # 17.12.2026 canlı DB: aktiv imtahanlarda 7 689
 
 FACT_PAIRS = [
     ("20 sual · 20 dəqiqə · keçid 17. Yol nişanları, üstünlük, manevr, cərimələr.",
@@ -1135,7 +1136,7 @@ EXAMS = [
          img=("3d-car.webp", 480, 362, "3D oyuncaq maşın"), fmt=["10 sual", "15 dəqiqə", "ən çox 1 səhv"],
          desc="Yol nişanları, nişanlanma, üstünlük, dayanma və durma, ilk tibbi yardım — hər sualın qayda istinadı ilə izahı.",
          blog=("bloq-dyp-10-sehv", "DYP imtahanında ən çox səhv edilən 10 sual"),
-         sections=[("Yol hərəkəti qaydaları", 10, None)], bank=500,
+         sections=[("Yol hərəkəti qaydaları", 10, None)], bank=960,
          rule="10 sual, 15 dəqiqə; ən çox 1 səhvə icazə var (keçmək üçün ən azı 9 düz cavab).",
          variants=None),
     dict(slug="dovlet-qulluqu", id="civil_service", title="Dövlət Qulluğu", accent="#0D9488",
@@ -1143,14 +1144,14 @@ EXAMS = [
          desc="Qanunvericilik, məntiq, informatika və dil — alt-qrupuna uyğun sual bazası və fənlər üzrə hesabat.",
          blog=("bloq-dq-alt-qruplar", "Dövlət Qulluğu alt-qrupları arasında fərq"),
          sections=[("Qanunvericilik", 40, None), ("Məntiq", 30, None), ("İnformasiya texnologiyaları", 15, None), ("Azərbaycan dili", 15, None)],
-         bank=1200, rule="100 sual, 180 dəqiqə. Sual bölgüsü bütün qruplarda eynidir.",
+         bank=1740, rule="100 sual, 180 dəqiqə. Sual bölgüsü bütün qruplarda eynidir.",
          variants=("Qrup", ["AB qrupu", "AC qrupu", "BA qrupu — rəhbər vəzifələr", "BB qrupu — icraçı vəzifələr"])),
     dict(slug="miq", id="miq", title="MİQ · Müəllim", accent="#4F46E5",
          img=("3d-easel.webp", 250, 480, "3D müəllim lövhəsi"), fmt=["60 sual", "150 dəqiqə", "keçid 40 bal"],
          desc="İxtisas və metodika blokları ayrıca — keçid üçün hər iki şərtə nə qədər yaxın olduğunu görürsən.",
          blog=("bloq-miq-kecid-bali", "MİQ-də keçid balı"),
          sections=[("İxtisas fənni", 40, "hər sual 2 bal, ən azı 34 bal"), ("Tədris metodikası və təlim strategiyaları", 20, "hər sual 1 bal, ən azı 6 bal")],
-         bank=2200, rule="60 sual, 150 dəqiqə; maksimum 100 bal, keçid 40 bal (ixtisas bölməsində ≥34, metodikada ≥6).",
+         bank=3190, rule="60 sual, 150 dəqiqə; maksimum 100 bal, keçid 40 bal (ixtisas bölməsində ≥34, metodikada ≥6).",
          variants=("İxtisas", ["Təsviri incəsənət", "Azərbaycan dili və ədəbiyyatı", "Biologiya", "Kimya", "İngilis dili", "Fransız dili",
                                "Coğrafiya", "Alman dili", "Tarix", "İnformatika", "Riyaziyyat", "Musiqi", "Fiziki tərbiyə", "Fizika",
                                "İbtidai sinif", "Rus dili (xarici dil)", "Rus dili və ədəbiyyatı", "Texnologiya"])),
@@ -1158,7 +1159,7 @@ EXAMS = [
          img=("3d-cap.webp", 480, 253, "3D məzun papağı"), fmt=["95 sual", "210 dəqiqə"],
          desc="Məntiq, informatika və xarici dil — vaxtı bloklara bölməyi sınaqlarda məşq edirsən.",
          blog=("bloq-magistratura-95-sual-210-deqiqe", "95 sual üçün strategiya"),
-         sections=[("Məntiq", 50, None), ("İnformatika", 25, None), ("Xarici dil", 20, None)], bank=190,
+         sections=[("Məntiq", 50, None), ("İnformatika", 25, None), ("Xarici dil", 20, None)], bank=240,
          bank_note="Xarici dil bankı. Məntiq və informatika Dövlət Qulluğu ilə paylaşılan bankdan gəlir.",
          rule="95 sual, 210 dəqiqə (3 saat 30 dəqiqə).", variants=("Dil", ["İngilis dili"])),
     dict(slug="sertifikasiya", id="sertifikasiya", title="Müəllim sertifikasiyası", accent="#0891B2",
@@ -1176,31 +1177,31 @@ EXAMS = [
          img=("3d-books.webp", 480, 374, "3D kitab yığını"), fmt=["56 sual", "180 dəqiqə", "3 fənn"],
          desc="Azərbaycan dili, riyaziyyat və xarici dil — DİM buraxılış formatında tam sınaqlar.",
          blog=("bloq-buraxilis-56-sual-180-deqiqe", "56 sual üzrə plan"),
-         sections=[("Azərbaycan dili", 20, None), ("Xarici dil (ingilis)", 23, None), ("Riyaziyyat", 13, None)], bank=370,
+         sections=[("Azərbaycan dili", 20, None), ("Xarici dil (ingilis)", 23, None), ("Riyaziyyat", 13, None)], bank=430,
          rule="56 sual, 180 dəqiqə (3 saat), 3 fənn.", variants=None),
     dict(slug="taksi", id="taxi", title="Taksi sürücüsü · DİM", accent="#CA8A04",
          img=("3d-car.webp", 480, 362, "3D oyuncaq maşın"), fmt=["20 sual", "60 dəqiqə", "keçid 10 bal"],
          desc="Sərnişin daşımalarını tənzimləyən aktlar və sürücünün etik davranışı üzrə sınaq.",
          blog=None,
-         sections=[("Sərnişin daşımalarını tənzimləyən aktlar", 15, None), ("Sürücünün etik davranışı", 5, None)], bank=220,
+         sections=[("Sərnişin daşımalarını tənzimləyən aktlar", 15, None), ("Sürücünün etik davranışı", 5, None)], bank=350,
          rule="20 sual, 60 dəqiqə; maksimum 20 bal, keçid 10 bal.", variants=None),
     dict(slug="ielts", id="ielts", title="IELTS hazırlığı", accent="#0EA5E9",
          img=("3d-books.webp", 480, 374, "3D kitab yığını"), fmt=["20 sual", "25 dəqiqə", "tətbiqdə sınaq formatı"],
          desc="Oxu və akademik lüğət məşqi: Academic Vocabulary & Grammar və Reading sualları.",
          blog=("bloq-ielts-nedir-format-ve-hazirliq", "IELTS Academic nədir: format, vaxt və hazırlıq planı"),
-         sections=[("Academic Vocabulary & Grammar", 14, None), ("Reading", 6, None)], bank=100,
+         sections=[("Academic Vocabulary & Grammar", 14, None), ("Reading", 6, None)], bank=230,
          rule="Tətbiqdəki məşq sınağı: 20 sual, 25 dəqiqə. Bu, rəsmi IELTS imtahanının formatı deyil.", variants=None),
     dict(slug="toefl", id="toefl", title="TOEFL hazırlığı", accent="#7C3AED",
          img=("3d-cap.webp", 480, 253, "3D məzun papağı"), fmt=["16 sual", "20 dəqiqə", "tətbiqdə sınaq formatı"],
          desc="2026 formatı: oxu və cümlə qurma. Vocabulary & Grammar, Reading, Writing & format bölmələri.",
          blog=("bloq-toefl-2026-yeni-format", "TOEFL iBT 2026: yenilənmiş format nə dəyişdi?"),
-         sections=[("Vocabulary & Grammar", 8, None), ("Reading", 4, None), ("Writing & format", 4, None)], bank=90,
+         sections=[("Vocabulary & Grammar", 8, None), ("Reading", 4, None), ("Writing & format", 4, None)], bank=350,
          rule="Tətbiqdəki məşq sınağı: 16 sual, 20 dəqiqə. Bu, rəsmi TOEFL imtahanının formatı deyil.", variants=None),
     dict(slug="tr-yos", id="yos", title="TR-YÖS hazırlığı", accent="#DC2626",
          img=("3d-easel.webp", 250, 480, "3D lövhə"), fmt=["24 sual", "30 dəqiqə", "tətbiqdə sınaq formatı"],
          desc="Sayısal Yetenek və Temel Matematik bölmələri üzrə sınaq.",
          blog=("bloq-tr-yos-azerbaycanli-telebe", "TR-YÖS: Azərbaycanlı tələbə üçün"),
-         sections=[("Sayısal Yetenek", 12, None), ("Temel Matematik", 12, None)], bank=130,
+         sections=[("Sayısal Yetenek", 12, None), ("Temel Matematik", 12, None)], bank=150,
          rule="Tətbiqdəki məşq sınağı: 24 sual, 30 dəqiqə. Bu, rəsmi YÖS imtahanının formatı deyil.", variants=None),
 ]
 EXAM_N = len(EXAMS)

@@ -2,7 +2,7 @@
 
 > Keçdim — Azərbaycanda imtahanlara hazırlıq tətbiqi (iOS və Android, Azərbaycan dili). Real formatda sınaq imtahanları,
 > izahlı suallar, səhvlərin təkrarı. Müstəqil hazırlıq tətbiqidir — DİM, DYP və dövlət qurumları ilə rəsmi əlaqəsi yoxdur.
-> Sual bazası: 6 500+ sual. Məhsul sahibi: PROTECH SOLUTIONS GROUP, MMC (Protech), Bakı. Sayt: https://kecdim.az
+> Sual bazası: 7 500+ sual. Məhsul sahibi: PROTECH SOLUTIONS GROUP, MMC (Protech), Bakı. Sayt: https://kecdim.az
 
 Qısa xəritə: https://kecdim.az/llms.txt · Sitemap: https://kecdim.az/sitemap.xml
 Yükləmə: App Store https://apps.apple.com/az/app/ke%C3%A7dim/id6793411739 · Google Play https://play.google.com/store/apps/details?id=az.kecdim
@@ -28,7 +28,7 @@ Format: 10 sual; 15 dəqiqə; ən çox 1 səhv.
 Bölmələr:
 - Yol hərəkəti qaydaları: 10 sual
 
-Sual bankı: 500+ sual
+Sual bankı: 960+ sual
 
 ## Dövlət Qulluğu
 https://kecdim.az/imtahanlar/dovlet-qulluqu
@@ -44,7 +44,7 @@ Bölmələr:
 - İnformasiya texnologiyaları: 15 sual
 - Azərbaycan dili: 15 sual
 
-Sual bankı: 1200+ sual
+Sual bankı: 1740+ sual
 
 ## MİQ · Müəllim
 https://kecdim.az/imtahanlar/miq
@@ -58,7 +58,7 @@ Bölmələr:
 - İxtisas fənni: 40 sual (hər sual 2 bal, ən azı 34 bal)
 - Tədris metodikası və təlim strategiyaları: 20 sual (hər sual 1 bal, ən azı 6 bal)
 
-Sual bankı: 2200+ sual
+Sual bankı: 3190+ sual
 
 ## Magistratura
 https://kecdim.az/imtahanlar/magistratura
@@ -73,7 +73,7 @@ Bölmələr:
 - İnformatika: 25 sual
 - Xarici dil: 20 sual
 
-Sual bankı: 190+ sual — Xarici dil bankı. Məntiq və informatika Dövlət Qulluğu ilə paylaşılan bankdan gəlir.
+Sual bankı: 240+ sual — Xarici dil bankı. Məntiq və informatika Dövlət Qulluğu ilə paylaşılan bankdan gəlir.
 
 ## Müəllim sertifikasiyası
 https://kecdim.az/imtahanlar/sertifikasiya
@@ -100,7 +100,7 @@ Bölmələr:
 - Xarici dil (ingilis): 23 sual
 - Riyaziyyat: 13 sual
 
-Sual bankı: 370+ sual
+Sual bankı: 430+ sual
 
 ## Taksi sürücüsü · DİM
 https://kecdim.az/imtahanlar/taksi
@@ -114,7 +114,7 @@ Bölmələr:
 - Sərnişin daşımalarını tənzimləyən aktlar: 15 sual
 - Sürücünün etik davranışı: 5 sual
 
-Sual bankı: 220+ sual
+Sual bankı: 350+ sual
 
 ## IELTS hazırlığı
 https://kecdim.az/imtahanlar/ielts
@@ -128,7 +128,7 @@ Bölmələr:
 - Academic Vocabulary & Grammar: 14 sual
 - Reading: 6 sual
 
-Sual bankı: 100+ sual
+Sual bankı: 230+ sual
 
 ## TOEFL hazırlığı
 https://kecdim.az/imtahanlar/toefl
@@ -143,7 +143,7 @@ Bölmələr:
 - Reading: 4 sual
 - Writing & format: 4 sual
 
-Sual bankı: 90+ sual
+Sual bankı: 350+ sual
 
 ## TR-YÖS hazırlığı
 https://kecdim.az/imtahanlar/tr-yos
@@ -157,7 +157,7 @@ Bölmələr:
 - Sayısal Yetenek: 12 sual
 - Temel Matematik: 12 sual
 
-Sual bankı: 130+ sual
+Sual bankı: 150+ sual
 
 
 # Yol nişanları kataloqu (130 nişan, 6 qrup)
